@@ -67,7 +67,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Artisan Chestplate | armor | legendary (100) | 11 armor, 4 toughness, +10 max health |
 | Artisan Leggings | armor | legendary (100) | 9 armor, 4 toughness, +7 max health |
 | Artisan Boots | armor | legendary (100) | 5 armor, 4 toughness, +4 max health |
-| Workshop Feast | food | common (1) | Two effects of your choice. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Workshop Feast | food | common (1) | Every dish's effect for 2 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 10 Seed and the Hidden Doll 10 are listed on the [Items](Items) page.
 

@@ -38,12 +38,12 @@ The design also asks for 4 rare resources of the current world for an altar rech
 ## Soul Cradle
 
 - Recipe (Matrix Workbench): 4 Oak Planks, 1 Wool Thread, 2 Roots. The surface quest "Fingers in the Doll" also gives one.
-- Place it inside a world: it starts with **3 charges** and becomes your cradle for that world. Placing a new one in the same world replaces the old link (one active cradle per player per world).
+- Place it inside a world: it starts with **3 charges** (1 in the Nightmare and Hardcore modes) and becomes your cradle for that world. Placing a new one in the same world replaces the old link (one active cradle per player per world).
 - Use it while holding a resource of that world: +1 charge for 1 item and 5 souls.
 - After a death in that world, you are moved to the cradle and it loses a charge. Chat tells you how many remain.
 - Beds do not work inside the worlds; the cradle replaces them.
 
-The design restricts cradles in boss arenas and protects them from other groups. Neither restriction exists in 0.1.0.
+Only your group can break your cradle. While a boss is awake within 48 blocks of it, the cradle stays shut and you respawn at your usual spawn point.
 
 ## Breaking a World Block
 

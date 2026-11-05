@@ -68,7 +68,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Diving Chestplate | armor | epic (30) | 9 armor, 2.5 toughness, +5 max health. Resists pressure. (full set needed) |
 | Diving Leggings | armor | epic (30) | 7 armor, 2.5 toughness, +4 max health. Resists pressure. (full set needed) |
 | Diving Boots | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Resists pressure. (full set needed) |
-| Apnea Kelp | food | common (1) | Oxygen +1 minute. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Apnea Kelp | food | common (1) | Oxygen lasts twice as long for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 7 Seed and the Hidden Doll 7 are listed on the [Items](Items) page.
 

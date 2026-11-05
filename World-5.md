@@ -40,7 +40,7 @@ The noise gauge goes from 0 to 100 and is updated once per second.
 - **At 50 or more,** every Matriochka creature within 28 blocks that has no target turns on you.
 - **Darkness:** every 10 seconds you get Darkness for 3 seconds, unless a Solar Lantern is active or you have Night Vision.
 - Blind Prowlers and Colossus Prowlers cannot target a sneaking player.
-- **Silence Balm** clears the gauge. The Mute Mushroom effect is not applied yet.
+- **Silence Balm** clears the gauge. A Mute Mushroom stops the gauge from rising for 5 minutes.
 - Survivor-class gear reduces the gain.
 
 ## Creatures
@@ -69,7 +69,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Nocturnal Chestplate | armor | epic (30) | 8 armor, 1.5 toughness, +2 max health |
 | Nocturnal Leggings | armor | epic (30) | 5 armor, 1.5 toughness, +2 max health |
 | Nocturnal Boots | armor | epic (30) | 3 armor, 1.5 toughness, +1 max health |
-| Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 5 Seed and the Hidden Doll 5 are listed on the [Items](Items) page.
 

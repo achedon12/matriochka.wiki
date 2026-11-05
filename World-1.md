@@ -70,7 +70,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Chitin Chestplate | armor | rare (10) | 6 armor, 0.25 toughness |
 | Chitin Leggings | armor | rare (10) | 4 armor, 0.25 toughness |
 | Chitin Boots | armor | rare (10) | 3 armor, 0.25 toughness |
-| Root Broth | food | common (1) | Slows toxin for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Root Broth | food | common (1) | Slows toxin for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 1 Seed and the Hidden Doll 1 are listed on the [Items](Items) page.
 

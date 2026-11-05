@@ -94,7 +94,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Chitin Chestplate | armor | rare (10) | 6 armor, 0.25 toughness |
 | Chitin Leggings | armor | rare (10) | 4 armor, 0.25 toughness |
 | Chitin Boots | armor | rare (10) | 3 armor, 0.25 toughness |
-| Root Broth | food | common (1) | Slows toxin for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Root Broth | food | common (1) | Slows toxin for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 2: Giant Veins
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -109,7 +109,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Thermal Chestplate | armor | rare (10) | 6 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Leggings | armor | rare (10) | 5 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Boots | armor | rare (10) | 3 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
-| Ice Bread | food | common (1) | Slows heat for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Ice Bread | food | common (1) | Slows heat for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 3: Endless Dungeon
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -124,7 +124,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Jailer Chestplate | armor | rare (10) | 7 armor, 0.75 toughness, +1 max health |
 | Jailer Leggings | armor | rare (10) | 5 armor, 0.75 toughness, +1 max health |
 | Jailer Boots | armor | rare (10) | 3 armor, 0.75 toughness |
-| Cell Ration | food | common (1) | Long-lasting saturation. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Cell Ration | food | common (1) | Long-lasting saturation. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 4: Storm Archipelago
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -139,7 +139,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Celestial Chestplate | armor | rare (10) | 7 armor, 1 toughness, +2 max health |
 | Celestial Leggings | armor | rare (10) | 6 armor, 1 toughness, +1 max health |
 | Celestial Boots | armor | rare (10) | 3 armor, 1 toughness, +1 max health |
-| Cloud Fruit | food | common (1) | Slow falling for 3 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Cloud Fruit | food | common (1) | Slow falling for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 5: Lightless Deep
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -154,7 +154,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Nocturnal Chestplate | armor | epic (30) | 8 armor, 1.5 toughness, +2 max health |
 | Nocturnal Leggings | armor | epic (30) | 5 armor, 1.5 toughness, +2 max health |
 | Nocturnal Boots | armor | epic (30) | 3 armor, 1.5 toughness, +1 max health |
-| Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 6: Upside Realm
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -168,7 +168,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Mirror Chestplate | armor | epic (30) | 8 armor, 2 toughness, +3 max health |
 | Mirror Leggings | armor | epic (30) | 6 armor, 2 toughness, +2 max health |
 | Mirror Boots | armor | epic (30) | 4 armor, 2 toughness, +1 max health |
-| Flipped Apple | food | common (1) | Stability for 30 seconds. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Flipped Apple | food | common (1) | Stability for 30 seconds. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 7: Pressure Ocean
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -182,7 +182,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Diving Chestplate | armor | epic (30) | 9 armor, 2.5 toughness, +5 max health. Resists pressure. (full set needed) |
 | Diving Leggings | armor | epic (30) | 7 armor, 2.5 toughness, +4 max health. Resists pressure. (full set needed) |
 | Diving Boots | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Resists pressure. (full set needed) |
-| Apnea Kelp | food | common (1) | Oxygen +1 minute. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Apnea Kelp | food | common (1) | Oxygen lasts twice as long for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 8: Hastened Seasons
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -196,7 +196,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Seasonal Chestplate | armor | epic (30) | 10 armor, 3 toughness, +6 max health |
 | Seasonal Leggings | armor | epic (30) | 7 armor, 3 toughness, +5 max health |
 | Seasonal Boots | armor | epic (30) | 4 armor, 3 toughness, +2 max health |
-| Season Jam | food | common (1) | Protection from the season. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Season Jam | food | common (1) | Protection from the season for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 9: Restless Ground
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -211,7 +211,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Living Rock Leggings | armor | legendary (100) | 8 armor, 3.5 toughness, +6 max health |
 | Living Rock Boots | armor | legendary (100) | 4 armor, 3.5 toughness, +3 max health |
 | Key of the Last Doll | key | - | World 10 Seed. In code: Dropped by the Heart of the Terrain. Ingredient of the World 10 Seed. |
-| Anchor Bread | food | common (1) | Less knockback for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Anchor Bread | food | common (1) | Steady footing for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 ## World 10: The Giant Workshop
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -223,4 +223,4 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Artisan Chestplate | armor | legendary (100) | 11 armor, 4 toughness, +10 max health |
 | Artisan Leggings | armor | legendary (100) | 9 armor, 4 toughness, +7 max health |
 | Artisan Boots | armor | legendary (100) | 5 armor, 4 toughness, +4 max health |
-| Workshop Feast | food | common (1) | Two effects of your choice. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Workshop Feast | food | common (1) | Every dish's effect for 2 minutes. Food: 6 hunger, 0.8 saturation, always edible. |

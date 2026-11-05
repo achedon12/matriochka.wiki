@@ -68,7 +68,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Living Rock Leggings | armor | legendary (100) | 8 armor, 3.5 toughness, +6 max health |
 | Living Rock Boots | armor | legendary (100) | 4 armor, 3.5 toughness, +3 max health |
 | Key of the Last Doll | key | - | World 10 Seed. In code: Dropped by the Heart of the Terrain. Ingredient of the World 10 Seed. |
-| Anchor Bread | food | common (1) | Less knockback for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Anchor Bread | food | common (1) | Steady footing for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 9 Seed and the Hidden Doll 9 are listed on the [Items](Items) page.
 

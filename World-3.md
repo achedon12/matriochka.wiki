@@ -67,7 +67,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Jailer Chestplate | armor | rare (10) | 7 armor, 0.75 toughness, +1 max health |
 | Jailer Leggings | armor | rare (10) | 5 armor, 0.75 toughness, +1 max health |
 | Jailer Boots | armor | rare (10) | 3 armor, 0.75 toughness |
-| Cell Ration | food | common (1) | Long-lasting saturation. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Cell Ration | food | common (1) | Long-lasting saturation. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 3 Seed and the Hidden Doll 3 are listed on the [Items](Items) page.
 

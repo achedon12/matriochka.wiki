@@ -5,7 +5,7 @@ Matriochka plays the same in singleplayer and on servers. Progression belongs to
 ## Groups
 
 - Every player starts in a group of one.
-- Up to **8 players** per group (hard-coded in 0.1.0; the config value `maxGroupSize` is not read yet).
+- Up to **8 players** per group by default (the config value `maxGroupSize`).
 - A group shares: defeated bosses, unlocked recipes and Seeds, world parcels and World Blocks, class level caps and gates.
 - Each player keeps their own: souls, karma, Doll of Life layers, quests, achievements, journal pages, Soul Cradles, inventory.
 

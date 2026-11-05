@@ -67,7 +67,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Mirror Chestplate | armor | epic (30) | 8 armor, 2 toughness, +3 max health |
 | Mirror Leggings | armor | epic (30) | 6 armor, 2 toughness, +2 max health |
 | Mirror Boots | armor | epic (30) | 4 armor, 2 toughness, +1 max health |
-| Flipped Apple | food | common (1) | Stability for 30 seconds. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Flipped Apple | food | common (1) | Stability for 30 seconds. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 6 Seed and the Hidden Doll 6 are listed on the [Items](Items) page.
 

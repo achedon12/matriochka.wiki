@@ -26,7 +26,7 @@ This page lists the structural blocks of the mod, the thirteen crafting stations
 | --- | --- |
 | World Soil 0 to 9 | Tilled with a hoe, it accepts the next world's Seed. See [Core loop](Core-Loop#world-soil). |
 | Planted Seed | The growing seed. Not obtainable as an item. |
-| World Block | Holds a world. Use it to enter. Breaking it drops a Cracked Doll. Light level 9, immovable by pistons, huge blast resistance. |
+| World Block | Holds a world. Use it to enter. Only its group can break it; breaking it drops a Cracked Doll and leaves the world unstable for 20 minutes (half as many creatures again). A group has one World Block per world: a second Seed of the same world waits until the first block is broken. Light level 9, immovable by pistons, huge blast resistance. |
 | Threshold | The exit platform inside each world. Use it to leave. Unbreakable, light level 12. |
 | Soul Cradle | Respawn point inside a world, 3 charges. See [Doll of Life and death](Doll-of-Life-and-Death#soul-cradle). |
 | Death Chest | Holds your items after a death inside a world. Unbreakable; using it gives everything back and removes it. |

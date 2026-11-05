@@ -43,7 +43,7 @@ The heat gauge goes from 0 to 100 and is updated once per second.
 - **Thermal armor:** each piece cuts the gain by 12.5%, so the full set halves it. Survivor-class gear also helps.
 - **Hits:** each Rock Salamander hit adds 6 heat.
 - **Thresholds:** 50 gives Hunger II, 75 adds Mining Fatigue I, 100 deals 1 fire damage per second.
-- **Cooling Water:** -50 heat. The Ice Bread effect is not applied yet.
+- **Cooling Water:** -50 heat. Ice Bread halves heat gain for 5 minutes.
 
 ## Creatures
 
@@ -71,7 +71,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Thermal Chestplate | armor | rare (10) | 6 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Leggings | armor | rare (10) | 5 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Boots | armor | rare (10) | 3 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
-| Ice Bread | food | common (1) | Slows heat for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Ice Bread | food | common (1) | Slows heat for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 2 Seed and the Hidden Doll 2 are listed on the [Items](Items) page.
 

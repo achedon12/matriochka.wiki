@@ -68,7 +68,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Seasonal Chestplate | armor | epic (30) | 10 armor, 3 toughness, +6 max health |
 | Seasonal Leggings | armor | epic (30) | 7 armor, 3 toughness, +5 max health |
 | Seasonal Boots | armor | epic (30) | 4 armor, 3 toughness, +2 max health |
-| Season Jam | food | common (1) | Protection from the season. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Season Jam | food | common (1) | Protection from the season for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 8 Seed and the Hidden Doll 8 are listed on the [Items](Items) page.
 

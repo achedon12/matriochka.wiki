@@ -67,7 +67,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Celestial Chestplate | armor | rare (10) | 7 armor, 1 toughness, +2 max health |
 | Celestial Leggings | armor | rare (10) | 6 armor, 1 toughness, +1 max health |
 | Celestial Boots | armor | rare (10) | 3 armor, 1 toughness, +1 max health |
-| Cloud Fruit | food | common (1) | Slow falling for 3 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+| Cloud Fruit | food | common (1) | Slow falling for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
 The World 4 Seed and the Hidden Doll 4 are listed on the [Items](Items) page.
 

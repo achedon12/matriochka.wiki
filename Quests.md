@@ -14,7 +14,7 @@ The quest book lives in the Artisan's Journal and holds 64 optional quests: 4 on
 
 The quest descriptions come from the design and sometimes describe a richer task than the objective the code checks; the "Objective as coded" column is what actually completes the quest.
 
-The Doll Peddler of the Surface quest "The Peddler" does not spawn naturally in 0.1.0; an operator can summon it with `/summon matriochka:doll_peddler`.
+The Doll Peddler of the Surface quest "The Peddler" wanders like a trader: every few minutes he may turn up 24 to 40 blocks from a player on the Surface, and he moves on two days later.
 
 ## Surface
 
