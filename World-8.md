@@ -36,7 +36,7 @@ Forest terrain (birch and oak, flowers, pumpkins) with Chrono Grass and Hourston
 
 Hastened time and seasons.
 
-- World 8 runs on its own clock, which advances 3 ticks per game tick. A full day and night lasts 8000 ticks, about 6 minutes 40 seconds (the code comment and the design say 8 minutes).
+- World 8 runs on its own clock, which advances 2.5 ticks per game tick on average. A full day and night lasts 9600 ticks, 8 minutes.
 - **Seasons** follow the game time: each lasts 2400 ticks (2 minutes), in the order spring, summer, autumn, winter.
 - **Summer** gives Hunger I, **winter** gives Slowness I. Spring and autumn have no effect on the player.
 - A **Season Preserve** protects you from season effects for 2 minutes.
