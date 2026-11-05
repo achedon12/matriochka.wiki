@@ -2,6 +2,24 @@
 
 This page lists the structural blocks of the mod, the thirteen crafting stations with their conditions and recipes, and the terrain blocks of each world.
 
+<!-- gui -->
+## The stations in game
+
+![Matrix Workbench](https://achedon12.github.io/matriochka/shots/gui_station_matrix_workbench.png)
+![Spore Vat](https://achedon12.github.io/matriochka/shots/gui_station_spore_vat.png)
+![Ash Foundry](https://achedon12.github.io/matriochka/shots/gui_station_ash_foundry.png)
+![Jailer Table](https://achedon12.github.io/matriochka/shots/gui_station_jailer_table.png)
+![Lightning Forge](https://achedon12.github.io/matriochka/shots/gui_station_lightning_forge.png)
+![Dark Altar](https://achedon12.github.io/matriochka/shots/gui_station_dark_altar.png)
+![Inverter](https://achedon12.github.io/matriochka/shots/gui_station_inverter.png)
+![Abyssal Press](https://achedon12.github.io/matriochka/shots/gui_station_abyssal_press.png)
+![Time Workshop](https://achedon12.github.io/matriochka/shots/gui_station_time_workshop.png)
+![Terrain Anchor](https://achedon12.github.io/matriochka/shots/gui_station_terrain_anchor.png)
+![Final Loom](https://achedon12.github.io/matriochka/shots/gui_station_final_loom.png)
+![Soul Altar](https://achedon12.github.io/matriochka/shots/gui_station_soul_altar.png)
+![Class Table](https://achedon12.github.io/matriochka/shots/gui_station_class_table.png)
+<!-- /gui -->
+
 ## Structural blocks
 
 | Block | What it does |

@@ -2,6 +2,15 @@
 
 This page covers installation and your first half hour: from waking up with the Artisan's Scroll to standing in front of the World 1 Seed.
 
+<!-- gui -->
+## The Scroll and the Journal
+
+![The Artisan's Scroll](https://achedon12.github.io/matriochka/shots/gui_scroll.png)
+![The Journal, objective](https://achedon12.github.io/matriochka/shots/gui_journal_0.png)
+![The Journal, quests](https://achedon12.github.io/matriochka/shots/gui_journal_1.png)
+![The HUD in World 2](https://achedon12.github.io/matriochka/shots/gui_hud_w2.png)
+<!-- /gui -->
+
 ## Requirements
 
 | Requirement | Version |
