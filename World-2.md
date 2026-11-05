@@ -13,6 +13,7 @@ Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You op
 | Core | Titan Core |
 | People | Free Miner |
 | Seed | 1 Queen Core, 8 Sporite, 16 Spores |
+| [Variants](World-Variants-and-Mutations) | Cooling Veins (calm), Erupting Veins (wild) |
 
 ## Opening the world
 
@@ -65,7 +66,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Giant Ore | resource | rare (10) | A whole vein in one block. |
 | Ash Ingot | ingot | rare (10) | Base of World 2 gear. |
 | Cooling Water | consumable | common (1) | Reduces heat by 50. In code: Right-click: heat -50. |
-| Drill | drill | epic (30) | Mines 3x3, burns Blazing Rock. In code: A pickaxe with World 2 tool stats. The 3x3 mining and fuel are not implemented yet. |
+| Drill | drill | epic (30) | Mines 3x3, burns Blazing Rock. In code: mines a 3 x 3 square across the face you look at; one Blazing Rock (taken from your inventory when the tank is empty) feeds 8 squares. Without fuel, or when sneaking, it mines one block like a pickaxe. The tooltip shows the fuel left. |
 | Ash Hammer | weapon | rare (10) | Sword-type weapon, about 9 attack damage. Gets a random class when crafted. |
 | Thermal Helmet | armor | rare (10) | 3 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Chestplate | armor | rare (10) | 6 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
@@ -157,7 +158,7 @@ Available once World 2 is open (that is, once the World 1 boss (Spore Queen) is 
 | Titan Snuffed | progress | Defeat the Ash Titan. | Land the killing blow on Ash Titan. | 5 souls |
 | Deep Miner | explore | Mine a giant vein. | Have Giant Ore in your inventory. | 10 souls |
 | Total Prospecting | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Site Notebooks | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Site Notebooks | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | No Cooling | combat | Defeat a Slag Golem. | Land the killing blow on Slag Golem. | - |
 | Molten Armor | combat | Beat the Titan without touching lava. | Not granted by the code yet. | - |
 | Too Greedy | hidden | Overheat a Foundry. | Have an Ash Foundry explode (3 heat sources, 1 in 4 chance per craft). | - |

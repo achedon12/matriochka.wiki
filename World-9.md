@@ -13,6 +13,7 @@ Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**.
 | Core | Terrain Core |
 | People | Anchored |
 | Seed | 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment |
+| [Variants](World-Variants-and-Mutations) | Dozing Ground (calm), Heaving Ground (wild) |
 
 ## Opening the world
 
@@ -34,13 +35,45 @@ Amplified terrain of Flesh Stone and Living Rock, with dead bushes.
 
 ## The rule: Tremor
 
-The ground moves every 60 seconds.
+The terrain itself is hostile: it moves, it closes, and it carries away whatever is not anchored.
 
-- A warning appears 3 seconds before.
-- A tremor pushes you in a random direction, gives Nausea for 5 seconds and turns up to 4 surface blocks within 6 blocks of you into falling blocks (blocks with hardness under 4, never block entities). Unanchored builds slowly crumble.
-- **Protection:** an **Anchor** (10 minutes, consumed), **Grip Boots** (feet slot), or a placed **Terrain Anchor** within 16 blocks horizontally and 6 vertically.
-- Foundation Eaters eat the block under them unless a Terrain Anchor is within 6 blocks.
+### The shifting zones
+
+The ground is made of **zones of 16 x 16 blocks** (one chunk each). Every **60 seconds** it heaves.
+
+- **3 seconds before**: *"The ground is about to move."*, the ground cracks and puffs dust around you, and the tremor gauge fills up.
+- At the heave, up to **three zones** within two zones of you move, whole, from a few blocks under their lowest surface up to their highest block:
+  - **rise** by 1 to 3 blocks;
+  - **sink** by 1 to 3 blocks;
+  - **slide** 1 or 2 blocks east, west, north or south (what slides out of one edge comes back on the other, so nothing is lost);
+  - **close**: the chasms of the zone fill up with rock to its usual level.
+- Zones that stand high tend to sink and low ones to rise, so the land shifts without drifting away.
+- **Everything on a moving zone rides it**: you, the creatures, the items, and the blocks you placed. You are never crushed: anyone overlapping the ground after a move is lifted to the nearest free spot. Riders feel a short nausea: *"The ground carries you along."*
+- When a build of yours rides the ground, you earn **My Base Walks**.
+
+### What holds the ground
+
+- **Terrain Anchor** (station): no zone within **16 blocks** of it ever moves. Build around one.
+- **Anchor** (consumable): for **10 minutes**, the zone under you, and any zone within **4 blocks** of you, stays still.
+- **Grip Boots**: while you wear them, the zone under you stays still.
+- **Anchor Bread**: 5 minutes of steady footing, like an Anchor.
+- Zones holding a chest, a station or any block entity, an unbreakable block, a boss, the Threshold or the boss stage never move. Very steep zones (more than 96 blocks of relief) stay put too.
+- **Foundation Eaters** eat the block under them unless a Terrain Anchor is within 6 blocks.
 - **Elytra** stop working here until the World 8 boss is beaten.
+
+When you are anchored at the heave: *"Your anchor holds the ground still."*
+
+### Numbers
+
+| | |
+| --- | --- |
+| 60 s | between two heaves |
+| 3 s | of warning |
+| 16 x 16 | blocks per zone |
+| 3 | zones moved around each player per heave |
+| 1 to 3 | blocks of rise or sink, 1 to 2 of slide |
+| 16 | blocks of calm around a Terrain Anchor |
+| 4 | blocks of calm around an anchored player |
 
 ## Creatures
 
@@ -60,8 +93,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | --- | --- | --- | --- |
 | Terrain Fragment | resource | rare (10) | Base of World 9 gear. |
 | Terrain Heart | resource | legendary (100) | World 10 Seed. |
-| Anchor | anchor | rare (10) | Calms the ground (radius 4). In code: Right-click: immune to World 9 tremors for 10 minutes. Consumed. |
-| Grip Boots | boots | epic (30) | No falls from moving ground. In code: Feet slot. Immune to World 9 tremors. |
+| Anchor | anchor | rare (10) | Calms the ground (radius 4). In code: Right-click: for 10 minutes the ground zone under you and any zone within 4 blocks of you stay still. Consumed. |
+| Grip Boots | boots | epic (30) | No falls from moving ground. In code: Feet slot. The ground zone under you stays still while you wear them. |
 | Seismic Mace | weapon | legendary (100) | Sword-type weapon, about 33 attack damage. Gets a random class when crafted. |
 | Living Rock Helmet | armor | legendary (100) | 5 armor, 3.5 toughness, +3 max health |
 | Living Rock Chestplate | armor | legendary (100) | 11 armor, 3.5 toughness, +8 max health |
@@ -76,7 +109,7 @@ The World 9 Seed and the Hidden Doll 9 are listed on the [Items](Items) page.
 
 Stabilizes the ground (radius 16). Crafted at the Matrix Workbench from 1 Anvil (vanilla), 8 Temporal Sand, 1 Season Fragment (World 8 boss defeated).
 
-**How it works:** No condition to craft. Once placed, it protects everything within 16 blocks horizontally and 6 vertically from World 9 tremors, and stops Foundation Eaters within 6 blocks.
+**How it works:** No condition to craft. Once placed, no ground zone within 16 blocks of it ever moves (see [World 9](World-9#the-rule-tremor)), and it stops Foundation Eaters within 6 blocks.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -152,10 +185,10 @@ Available once World 9 is open (that is, once the World 8 boss (Master of Season
 | That Traveler Was You | progress | Defeat the Heart of the Terrain. | Land the killing blow on Heart of the Terrain. | 5 souls |
 | Surveyor | explore | Find a living chasm. | Step inside a Living Chasm. | 10 souls |
 | Unstable Ground | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Displaced Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Displaced Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Mimic Unmasked | combat | Kill a Mimic. | Land the killing blow on Mimic. | - |
 | Anchorless | combat | Beat the Heart without placing an anchor. | Not granted by the code yet. | - |
-| My Base Walks | hidden | See a building moved by the ground. | Be near a block knocked loose by a World 9 tremor. | - |
+| My Base Walks | hidden | See a building moved by the ground. | Be within 64 blocks of a zone that moves while blocks you or other players placed stand on it. | - |
 | Moving Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 9 in your inventory. | - |
 
 Previous: [World 8](World-8) · Next: [World 10](World-10)

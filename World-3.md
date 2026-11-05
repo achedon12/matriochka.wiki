@@ -13,6 +13,7 @@ Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. Y
 | Core | Jailer Core |
 | People | Prisoner |
 | Seed | 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock |
+| [Variants](World-Variants-and-Mutations) | Drowsy Dungeon (calm), Grinding Dungeon (wild) |
 
 ## Opening the world
 
@@ -39,7 +40,47 @@ World 3 has no gauge. Its rule is the locks.
 - Every dungeon-type structure (maze, cell, crypt, vault, library and lab layouts) has a **Sealed Door** at its entrance. Sealed Doors and Sealed Brick cannot be broken.
 - A **Dungeon Key** opens a door (and every sealed door block within 2 blocks horizontally and 3 vertically). The key is consumed.
 - A **Lockpick Kit** has a 50% chance to open a door. It is consumed either way.
-- Every 5 minutes the message "The halls are about to move..." appears 10 seconds ahead. The halls do not actually move yet (see [Roadmap](Roadmap)).
+- And the halls move: see below.
+
+### The moving halls
+
+Every **5 minutes** the dungeon rearranges itself around every player.
+
+- **10 seconds before**, the message *"The halls are about to move..."* appears, the walls grind, and dust falls from the parts of the dungeon that are about to move. Watch the dust: it shows you exactly which halls will change.
+- The dungeon is cut into **hall sections** of 8 x 8 blocks, 16 blocks tall (from 5 blocks under your feet to 10 above your head).
+- When the shift comes, up to **four pairs** of sections swap places, each pair turned a quarter, a half or three quarters on the way, and up to **two more** sections turn on themselves. They are picked **16 to 40 blocks** from you.
+- Passages that led somewhere now end in a wall; walls that blocked you now open on a new hall. Creatures standing in a moving section travel with it.
+- The message *"The halls have moved around you."* confirms the shift.
+
+### What never moves
+
+The halls move, the rooms do not. A section stays where it is when it holds, or sits next to:
+
+- **a player** (no section within 6 blocks of anyone moves, and the ring around you starts two sections away, so the ground under your feet and the hall you stand in are never touched);
+- **a block entity**: chests, barrels, stations, the **Jailer's Table**, Soul Cradles, death chests;
+- **an unbreakable block**: Sealed Bricks, **Sealed Doors**, altars, the Threshold;
+- **a fluid**;
+- **a block you placed**: your torches, walls, bridges and builds keep the halls around them still;
+- **any part of a structure**: arenas, courts, cells, vaults, mazes and their locks stay whole, so a key always finds its door;
+- **a boss**, the boss stage and the area around the Threshold.
+
+If anything ever ends up overlapping you after a shift, you are moved to the nearest free spot.
+
+### Tips
+
+- Build to keep a route: a single block you placed in a hall pins that hall in place.
+- Light your way with your own torches: they also mark the halls as yours.
+- A Labyrinth Map still finds the structures: they never move.
+
+### Numbers
+
+| | |
+| --- | --- |
+| 5 min | between two rearrangements |
+| 10 s | of warning, with falling dust on the moving halls |
+| 8 x 8 x 16 | blocks per hall section |
+| 16 to 40 | blocks from you: where the halls move |
+| 4 + 2 | swaps and turns per player per shift |
 
 ## Creatures
 
@@ -89,6 +130,7 @@ Reproduce the lock pattern. Crafted at the Matrix Workbench from 1 Smithing Tabl
 | Jailer Chestplate | 8 Sealed Fragment | Always |
 | Jailer Leggings | 7 Sealed Fragment | Always |
 | Jailer Boots | 4 Sealed Fragment | Always |
+| Sealed Shackle | 6 Sealed Fragment, 1 Dungeon Key, 2 Iron Chain (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -154,7 +196,7 @@ Available once World 3 is open (that is, once the World 2 boss (Ash Titan) is de
 | Empty Cell | progress | Defeat the Grand Jailer. | Land the killing blow on Grand Jailer. | 5 souls |
 | Full Plan | explore | Craft a labyrinth map. | Have Labyrinth Map in your inventory. | 10 souls |
 | Guided Tour | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Prison Register | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Prison Register | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Trap Returned | combat | Trap a mob with a portable trap. | Use a Portable Trap on a mob. | - |
 | Open Cell | combat | Defeat an Executioner. | Land the killing blow on Executioner. | - |
 | It Won't Open | hidden | Try a key on a living lock. | Walk up to a hidden Living Lock until it reveals itself. | - |

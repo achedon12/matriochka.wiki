@@ -13,6 +13,7 @@ Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You
 | Core | Double Core |
 | People | Free Reflection |
 | Seed | 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment |
+| [Variants](World-Variants-and-Mutations) | Steady Realm (calm), Spinning Realm (wild) |
 
 ## Opening the world
 
@@ -34,13 +35,46 @@ Amplified terrain with cherry trees, Prism Moss and Inverted Stone.
 
 ## The rule: Gravity
 
-Gravity flips every 90 seconds.
+Up, down and falls are no longer reliable.
 
-- A warning appears 5 seconds before.
-- A flip gives Levitation II for 6 seconds, then Slow Falling for 12 seconds, so you rise and drift back down.
-- **Gravity Boots** (feet slot) or an active **Stabilizer** (30 seconds) make you immune. The Flipped Apple is checked by the code but eating it does not set its effect yet.
-- An Unstable Sphere also gives Levitation II for 3 seconds to everyone within 6 blocks when it dies.
+### The flipped columns
+
+The realm is cut into columns of **32 x 32 blocks**. At any time about **a third** of them are **flipped**, and every **90 seconds** the pattern changes.
+
+- **Inside a flipped column gravity points up.** You, the creatures and the items on the ground fall toward the sky.
+- Under an overhang, in a cave or below a bridge, you land on the **ceiling** and walk on it. Jumping pushes you away from it, downward.
+- In the open, the pull reaches **16 blocks above the column's ground**. Past that height it fades and you hang there, bobbing, until you leave the column or it turns back.
+- **Purple sparks** draw curtains along the borders between flipped and normal columns around you; inside a flipped column, white motes drift upward.
+- **5 seconds before** the pattern changes: *"Gravity is about to flip."*
+- When the column you were falling up in turns back, you drift down slowly for 12 seconds. Walk off a ceiling into a normal column, though, and you simply fall.
+- The 48 blocks around the Threshold and the boss stage are never flipped.
+
+### Protection
+
+- **Gravity Boots**: your gravity never flips.
+- **Stabilizer**: 30 seconds of normal gravity.
+- **Flipped Apple**: 30 seconds of normal gravity.
+
+### Also
+
+- An **Unstable Sphere** still gives Levitation II for 3 seconds to everyone within 6 blocks when it dies.
 - **Elytra** stop working here until the World 8 boss is beaten.
+
+### Achievements
+
+- **Ceiling Walk**: be caught by a flipped column (or stand near a dying Unstable Sphere).
+- **Vertigo** (hidden): fall upward for 10 seconds without touching anything.
+
+### Numbers
+
+| | |
+| --- | --- |
+| 32 x 32 | blocks per gravity column |
+| about 1 in 3 | columns flipped at a time |
+| 90 s | between two changes of the pattern |
+| 5 s | of warning |
+| 16 | blocks above the ground: how high a flipped column pulls |
+| 12 s | of slow fall when your column turns back |
 
 ## Creatures
 
@@ -60,8 +94,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | --- | --- | --- | --- |
 | Unstable Alloy | ingot | rare (10) | Base of World 6 gear. |
 | Inverted Crystal | gem | epic (30) | Inverter and World 7 Seed. |
-| Gravity Boots | boots | epic (30) | Ignore gravity flips. In code: Feet slot. Makes you immune to World 6 gravity flips. |
-| Stabilizer | consumable | common (1) | Cancels an inversion. In code: Right-click: immune to gravity flips for 30 s. |
+| Gravity Boots | boots | epic (30) | Ignore gravity flips. In code: Feet slot. Your gravity never flips in a flipped column. |
+| Stabilizer | consumable | common (1) | Cancels an inversion. In code: Right-click: 30 s of normal gravity, even in a flipped column. |
 | Mirror Blade | weapon | epic (30) | Sword-type weapon, about 19 attack damage. Gets a random class when crafted. |
 | Mirror Helmet | armor | epic (30) | 4 armor, 2 toughness, +1 max health |
 | Mirror Chestplate | armor | epic (30) | 8 armor, 2 toughness, +3 max health |
@@ -75,7 +109,7 @@ The World 6 Seed and the Hidden Doll 6 are listed on the [Items](Items) page.
 
 Every gain comes with a flaw. Crafted at the Matrix Workbench from 2 Observer (vanilla), 6 Shadow Shard (World 5 boss defeated).
 
-**How it works:** Every gain has a flaw: anything with durability comes out already 25% worn.
+**How it works:** Every gain has a flaw: anything with durability comes out already 25% worn. The Inverter also swaps properties: place two pieces of the **same kind** (two armor pieces, two weapons or two tools) in the two sockets of its niche and press **Invert**. They trade their class, class level and enchantments; each loses a quarter of its durability and counts one more class change (Chance Doll rerolls cost more), and an enchantment the other piece cannot carry is lost.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -149,12 +183,12 @@ Available once World 6 is open (that is, once the World 5 boss (Light Eater) is 
 | Upside Down | progress | Open World 6. | Enter World 6. | 5 souls |
 | Feet on the Ground | progress | Craft gravity boots. | Have Gravity Boots in your inventory. | 5 souls |
 | Face to Face | progress | Defeat Your Double. | Land the killing blow on Your Double. | 5 souls |
-| Ceiling Walk | explore | Live through a gravity flip. | Get caught by a gravity flip without protection, or stand near a dying Unstable Sphere. | 10 souls |
+| Ceiling Walk | explore | Live through a gravity flip. | Be caught by a flipped gravity column without protection, or stand near a dying Unstable Sphere. | 10 souls |
 | Impossible Geometry | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Reading Backwards | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Reading Backwards | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Return to Sender | combat | Kill a Reflection. | Land the killing blow on Reflection. | - |
 | No Copy | combat | Beat the Double with different gear each phase. | Not granted by the code yet. | - |
-| Vertigo | hidden | Fall upward for 10 seconds. | Get caught by a gravity flip without protection. | - |
+| Vertigo | hidden | Fall upward for 10 seconds. | Fall upward in a flipped column for 10 seconds without touching anything. | - |
 | Flipped Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 6 in your inventory. | - |
 
 Previous: [World 5](World-5) · Next: [World 7](World-7)

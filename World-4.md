@@ -13,6 +13,7 @@ Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. Y
 | Core | Storm King Core |
 | People | Lighthouse Folk |
 | Seed | 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment |
+| [Variants](World-Variants-and-Mutations) | Becalmed Archipelago (calm), Thundering Archipelago (wild) |
 
 ## Opening the world
 
@@ -75,18 +76,20 @@ The World 4 Seed and the Hidden Doll 4 are listed on the [Items](Items) page.
 
 Needs a lightning strike or storm essence. Crafted at the Matrix Workbench from 2 Lightning Rod (vanilla), 4 Ash Ingot, 4 Sealed Fragment (World 3 boss defeated).
 
-**How it works:** Stores charge: +1 every 10 seconds during a thunderstorm when the sky is open above it, up to 8. Each craft uses 1 charge. The design mentions Storm Essence as an alternative charge, but the code does not accept it.
+**How it works:** Stores charge, up to 8: +1 every 10 seconds during a thunderstorm when the sky is open above it, or +2 for each **Storm Essence** you hold against it. Each craft uses 1 charge; crafting with an empty forge burns a Storm Essence from your inventory automatically, so the forge shows as ready when you carry one. It also makes **Lacquer Layers** for layered armor (see [Nesting systems](Nesting-Systems#layered-armor)).
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
 | Glider | 8 Ray Membrane, 4 Stick (vanilla), 2 Storm Essence | Always |
 | Grappling Hook | 2 Celestial Crystal, 8 String (vanilla), 3 Iron Ingot (vanilla) | Always |
 | Cloud Fruit x2 | 2 Apple (vanilla), 1 Storm Essence | Always |
+| Lacquer Layer x2 | 1 Celestial Crystal, 1 Storm Essence, 2 Honeycomb (vanilla) | Always |
 | Lightning Lance | 8 Celestial Crystal, 1 Stick (vanilla) | Always |
 | Celestial Helmet | 5 Celestial Crystal | Always |
 | Celestial Chestplate | 8 Celestial Crystal | Always |
 | Celestial Leggings | 7 Celestial Crystal | Always |
 | Celestial Boots | 4 Celestial Crystal | Always |
+| Storm Censer | 4 Storm Essence, 2 Celestial Crystal, 2 Ray Membrane | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -151,7 +154,7 @@ Available once World 4 is open (that is, once the World 3 boss (Grand Jailer) is
 | Fallen King | progress | Defeat the Storm King. | Land the killing blow on Storm King. | 5 souls |
 | Wind Mapper | explore | Find the Storm Lighthouse. | Step inside a Storm Lighthouse. | 10 souls |
 | View from Above | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Flying Paper | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Flying Paper | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Misplaced | combat | Pull a mob into the void with the hook. | Not granted by the code yet. | - |
 | Under the Lightning | combat | Beat the King without being struck. | Not granted by the code yet. | - |
 | One Way | hidden | Fall from the highest island. | Fly with elytra anywhere, or rise above y 220 in World 4. | - |

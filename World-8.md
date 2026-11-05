@@ -13,6 +13,7 @@ Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**
 | Core | Seasons Core |
 | People | Ephemeral |
 | Seed | 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt |
+| [Variants](World-Variants-and-Mutations) | Lingering Seasons (calm), Racing Seasons (wild) |
 
 ## Opening the world
 
@@ -88,6 +89,7 @@ Accepts recipes at dawn and dusk. Crafted at the Matrix Workbench from 2 Clock (
 | Seasonal Chestplate | 8 Temporal Sand | Always |
 | Seasonal Leggings | 7 Temporal Sand | Always |
 | Seasonal Boots | 4 Temporal Sand | Always |
+| Wreath of Seasons | 2 Season Fragment, 6 Temporal Sand, 1 Season Preserve | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -152,7 +154,7 @@ Available once World 8 is open (that is, once the World 7 boss (Pressure Leviath
 | End of Season | progress | Defeat the Master of Seasons. | Land the killing blow on Master of Seasons. | 5 souls |
 | Every Season | explore | See the 4 seasons. | Spend time in World 8 during all four seasons. | 10 souls |
 | Lost Hours | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Old Papers | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Old Papers | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Right on Time | combat | Defeat an Hour Keeper. | Land the killing blow on Hour Keeper. | - |
 | Four Times Victor | combat | Hit the Master in every season. | Not granted by the code yet. | - |
 | Grandpa | hidden | Watch a Child of Minutes grow old. | Let a Child of Minutes that targets you grow to full size. | - |

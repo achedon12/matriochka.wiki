@@ -13,6 +13,7 @@ Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You
 | Core | Light Eater Core |
 | People | Silent One |
 | Seed | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal |
+| [Variants](World-Variants-and-Mutations) | Glimmering Deep (calm), Starving Deep (wild) |
 
 ## Opening the world
 
@@ -31,17 +32,47 @@ A roofed world with no light at all: ambient light 0, fog at 24 blocks, Umbral S
 | Umbral Moss | Soft (shovel) | itself |
 | Faint Glow | Light level 13 | itself |
 | Diamond Fragment Ore | Ore (pickaxe, correct tool needed) | Diamond Fragment |
+| Spent Glow | What a glowing block you placed becomes once its light burns out | itself |
 
 ## The rule: Noise
 
-The noise gauge goes from 0 to 100 and is updated once per second.
+No light, and a noise gauge that goes from 0 to 100, updated once per second. And every light you bring dies.
 
 - **Sprinting:** +4 per second. **Walking:** +0.6. **Standing still:** -1.5. **Sneaking:** -3.
 - **At 50 or more,** every Matriochka creature within 28 blocks that has no target turns on you.
-- **Darkness:** every 10 seconds you get Darkness for 3 seconds, unless a Solar Lantern is active or you have Night Vision.
+- **Darkness:** when you stand in the dark (block light under 4), every 10 seconds you get Darkness for 3 seconds, unless a Solar Lantern is lit or you have Night Vision.
 - Blind Prowlers and Colossus Prowlers cannot target a sneaking player.
 - **Silence Balm** clears the gauge. A Mute Mushroom stops the gauge from rising for 5 minutes.
 - Survivor-class gear reduces the gain.
+
+### The lights burn out
+
+Any light **you place** in World 5 lasts **one minute**.
+
+- For its **last 5 seconds** it smokes and gutters: that is your warning.
+- Then it dies:
+  - **torches** (normal, soul, copper) crumble into a **stick**;
+  - **campfires and candles** are snuffed. Relight them and the minute starts again;
+  - **glowing blocks** (glowstone, sea lanterns, shroomlights, froglights, jack o'lanterns, the glowing blocks of other worlds) turn into **Spent Glow**;
+  - **anything else that shines** (lanterns, end rods, sea pickles...) falls back as an item.
+- The first time it happens, the chat reminds you: *"A light you brought gutters out. Here only the Solar Lantern and the Deep's own glow last."*
+
+What lasts:
+
+- **The Deep's own light**: Faint Glow and every World 5 block never burn out, even when you place them yourself. Mine Faint Glow and carry it.
+- **The Solar Lantern**: lit, it gives 20 minutes of light that moves with you (a light level 14 glow at your eyes) and keeps the darkness from your sight.
+- Lights the world built itself (in structures) are not yours and keep burning.
+- Redstone (torches, lamps, ores, anything powered) and block entities such as furnaces are not touched.
+
+### Numbers
+
+| | |
+| --- | --- |
+| 60 s | how long a brought light lasts |
+| 5 s | of smoke before it dies |
+| 20 min | of moving light from a Solar Lantern |
+| 4 | block light under which the darkness presses on you |
+| 50 | noise, and everything comes for you |
 
 ## Creatures
 
@@ -61,7 +92,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | --- | --- | --- | --- |
 | Shadow Shard | resource | rare (10) | Base of World 5 gear. |
 | Diamond Fragment | gem | epic (30) | 4 fragments make 1 diamond. In code: 4 fragments make 1 Diamond at the Dark Altar. |
-| Solar Lantern | lantern | epic (30) | 20 minutes of light. In code: Right-click: 20 minutes of Night Vision and protection from the World 5 darkness pulses. 60 s cooldown, not consumed. |
+| Solar Lantern | lantern | epic (30) | 20 minutes of light. In code: Right-click: 20 minutes of Night Vision, a light (level 14) that moves with you and protection from the World 5 darkness pulses. 60 s cooldown, not consumed. |
 | Sonar | sonar | rare (10) | Reveals nearby creatures. In code: Right-click: every creature within 32 blocks glows for 8 s. 10 s cooldown. |
 | Silence Balm | consumable | common (1) | Clears your noise. In code: Right-click: noise -100. |
 | Shadow Blade | weapon | epic (30) | Sword-type weapon, about 16 attack damage. Gets a random class when crafted. |
@@ -155,7 +186,7 @@ Available once World 5 is open (that is, once the World 4 boss (Storm King) is d
 | End of the Feast | progress | Defeat the Light Eater. | Land the killing blow on Light Eater. | 5 souls |
 | First Glint | explore | Find a diamond fragment. | Have Diamond Fragment in your inventory. | 10 souls |
 | Groping Around | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Written in the Dark | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Written in the Dark | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Total Silence | combat | Kill a Blind Prowler without being spotted. | Not granted by the code yet. | - |
 | Flameless | combat | Beat the Eater without artificial light. | Not granted by the code yet. | - |
 | It Was You | hidden | Get lured by an Echo. | Stand within 4 blocks of an Echo when it mimics a sound. | - |

@@ -13,6 +13,7 @@ Toxic Jungle is world 1 of 10, in the learning tier. Its rule is **Toxin**. You 
 | Core | Queen Core |
 | People | Gatherer |
 | Seed | 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla) |
+| [Variants](World-Variants-and-Mutations) | Withered Jungle (calm), Overgrown Jungle (wild) |
 
 ## Opening the world
 
@@ -78,7 +79,7 @@ The World 1 Seed and the Hidden Doll 1 are listed on the [Items](Items) page.
 
 Result depends on fermentation time. Crafted at the Matrix Workbench from 1 Cauldron (vanilla), 4 Iron Ingot (vanilla) (Block Guardian defeated).
 
-**How it works:** Always ready. The vat ferments one step per second, up to 600 (10 minutes). The Filter Mask needs at least 60 steps (one minute) and every craft empties the vat. Other recipes ignore the fermentation.
+**How it works:** Always ready. The vat ferments one step per second, up to 600 (10 minutes), and every craft empties it. What a brew yields depends on how long it fermented: fresh (under 1 minute) gives the normal amount, ripe (1 to 5 minutes) half as much again, aged (5 minutes and more) twice as much. This counts for antidotes, dishes and other brews; gear is not brewed and always comes out one piece. The Filter Mask needs at least one minute of fermentation.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -156,7 +157,7 @@ Available once World 1 is open (that is, once the Block Guardian is defeated). S
 | Fallen Queen | progress | Defeat the Spore Queen. | Land the killing blow on Spore Queen. | 5 souls |
 | Living Frescoes | explore | Find a fresco of the world. | Step inside a Root Temple. | 10 souls |
 | Botanist | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Every Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Every Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Broken Shield | combat | Defeat a Chitin Guard. | Land the killing blow on Chitin Guard. | - |
 | Short of Breath | combat | Beat the Queen without a mask. | Not granted by the code yet. | - |
 | Friend of Flowers | hidden | Get caught by a Snare Flower. | Get pulled 10 times by Snare Flowers. | - |

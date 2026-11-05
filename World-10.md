@@ -13,6 +13,7 @@ The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synt
 | Core | Unfinished Core |
 | People | Old Apprentice |
 | Seed | 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll |
+| [Variants](World-Variants-and-Mutations) | Tidy Workshop (calm), Cluttered Workshop (wild) |
 
 ## Opening the world
 
@@ -23,7 +24,7 @@ The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synt
 
 ## Terrain
 
-Large-biome terrain with Workshop Felt and Giant Planks. The giant scale described in the design is not built yet.
+Large-biome terrain with Workshop Felt and Giant Planks, seen at doll scale.
 
 | Block | Type | Drops |
 | --- | --- | --- |
@@ -31,6 +32,29 @@ Large-biome terrain with Workshop Felt and Giant Planks. The giant scale describ
 | Workshop Felt | Soft (shovel) | itself |
 | Lacquer Glow | Light level 13 | itself |
 | Thread Spool | Ore (pickaxe, correct tool needed) | Artisan's Thread |
+
+## At doll scale
+
+World 10 is the Artisan's workshop seen by a doll. On its felt floor lie things many times your height. They are scenery: no chest, no page, and they do not count for the "visit the structures" achievements.
+
+| Prop | What it is |
+| --- | --- |
+| Giant Spool | A wooden spool wound with coloured thread, standing or on its side, its loose end trailing on the floor |
+| Giant Nail | A nail driven into the floor at a slant, its head a platform, or one lying on its side; a little rust |
+| Giant Pin | A dressmaker's pin with a round coloured head |
+| Giant Button | A flat button with four holes, sometimes still sewn through |
+| Giant Thimble | A dimpled thimble with a dent you can walk in by, lit inside |
+| Wood Offcuts | Boards cut off the Artisan's work, lying across each other under felt scraps |
+| Giant Scissors | A pair of scissors left open |
+| Giant Pencil | A sharpened yellow pencil with its eraser |
+
+## The Titanic Workbench and the Maquette
+
+The Titanic Workbench is a carpenter's bench as tall as a house: four great legs, a 33-block top reached by a ladder up one leg, the Artisan's hammer, saw, rule, spool and nails on it, and hidden chests in its drawer, on the spool and under it.
+
+At the centre of its top, a birch board in a gold frame holds the **Maquette**: a scale model of your own base. When your group's World 10 Seed hatches, the 64 x 32 x 64 blocks around it (8 below, 24 above) are sampled at a quarter scale, each 4 x 4 x 4 cube becoming its most common solid block. The first time someone of your group comes to the workbench, the 16 x 8 x 16 model is built there with real blocks. Water shows as light blue glass, lava as orange glass, falling blocks as sandstone or cobblestone, chests and other block entities as spruce planks, and your World Block as gold.
+
+A World 10 opened before the Maquette existed uses the group's first World Block, its bed or the world spawn instead, sampled from a member of the owning group.
 
 ## The rule: Synthesis
 
@@ -42,7 +66,7 @@ Synthesis: the world is cut into square zones of 256 x 256 blocks arranged in a 
 | 1 | World 2 heat | World 5 noise | World 8 seasons |
 | 2 | World 3 locks | World 6 gravity | World 9 tremors |
 
-Every countermeasure from the earlier worlds works in its zone. The HUD shows the toxin gauge under the Synthesis label.
+Every countermeasure from the earlier worlds works in its zone. The lights of the World 5 zone burn out, the World 6 zone has its flipped gravity columns and the World 9 zone its moving ground, as in their own worlds; the World 3 zone only gives the warning, its halls do not move. The HUD shows the toxin gauge under the Synthesis label.
 
 ## Creatures
 
@@ -84,6 +108,7 @@ Weaves materials from every world. Crafted at the Matrix Workbench from 1 Loom (
 | Artisan Chestplate | 8 Artisan's Thread, 1 Celestial Chestplate | Always |
 | Artisan Leggings | 7 Artisan's Thread, 1 Diving Leggings | Always |
 | Artisan Boots | 4 Artisan's Thread, 1 Gravity Boots | Always |
+| Unfinished Effigy | 6 Artisan's Thread, 1 Artisan's Shard, 4 Wool Thread | Always |
 | Workshop Feast | 1 Root Broth, 1 Ice Bread, 1 Cloud Fruit, 1 Season Jam | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
@@ -112,7 +137,7 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Collapsed Doll | combat | large | rare | cocoon | about one per 42 x 42 chunks | a mob spawner (a regular creature of the world) and a loot chest |
 | Giant Chest | exploration | large | rare | vault | about one per 42 x 42 chunks | two loot chests |
 | Colossal Library | exploration | large | unique | library | about one per 72 x 72 chunks | two loot chests |
-| Titanic Workbench | exploration | large | unique | arena | about one per 72 x 72 chunks | two loot chests |
+| Titanic Workbench | exploration | large | unique | arena | about one per 72 x 72 chunks | hidden chests in its drawer, on its spool and under it, and the Maquette of your base |
 | Artisan's Giant Workshop | story | large | unique | temple | about one per 72 x 72 chunks | a chest with a Journal Page, and a painted frieze |
 | Block Gate | story | medium | unique | shrine | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | City of Giants | utility | large | rare | city | about one per 42 x 42 chunks | a member of the world's people |
@@ -149,10 +174,10 @@ Available once World 10 is open (that is, once the World 9 boss (Heart of the Te
 | Last Thread | progress | Defeat the Unfinished. | Land the killing blow on The Unfinished. | 5 souls |
 | A Crumb | explore | Find your base, seen from the giant world. | Not granted by the code yet. | 10 souls |
 | Full Workshop | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
-| Last Letter | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Last Letter | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Ten Shells | combat | Break the 10 shells in one attempt. | Not granted by the code yet. | - |
 | All the Way | combat | Use gear from every world against the Unfinished. | Not granted by the code yet. | - |
-| Every Doll | hidden | Gather the 10 hidden dolls. | Carry the 10 Hidden Dolls at the same time. | - |
-| Set Down the Tools | hidden | Reach the third ending. | Not granted by the code yet. | - |
+| Every Doll | hidden | Gather the 10 hidden dolls. | Carry the 10 Hidden Dolls at the same time, or close the Whole Matryoshka. | - |
+| Set Down the Tools | hidden | Leave the work unfinished in World 0. | Reach the third ending in [World 0](World-0). | - |
 
-Previous: [World 9](World-9)
+Previous: [World 9](World-9) · Next: [World 0](World-0)
