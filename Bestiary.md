@@ -2,7 +2,7 @@
 
 Fifty creatures live in the ten worlds, five per world, one of them an elite. This page lists their stats and the behavior the code actually gives them (`MatrioMob.java`). The design descriptions from `tools/content.py` show up as in-game tooltips; where the code does less, the table says so.
 
-On top of the behavior below, every creature fights with three or four moves of its own: see [Creature movesets](Creature-Movesets).
+On top of the behavior below, every creature fights with three or four attacks of its own: see [Creature attacks](Creature-Movesets).
 
 ## Common rules
 

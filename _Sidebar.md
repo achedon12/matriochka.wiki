@@ -24,7 +24,7 @@
 **Reference**
 - [Bosses](Bosses)
 - [Bestiary](Bestiary)
-- [Creature movesets](Creature-Movesets)
+- [Creature attacks](Creature-Movesets)
 - [Items](Items)
 - [Blocks and stations](Blocks-and-Stations)
 - [Quests](Quests)
