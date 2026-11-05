@@ -6,10 +6,10 @@ Every weapon, tool and armor piece receives a random class when it is crafted, w
 
 | Class | Can appear on | Design intent | What the code gives (at level L, multiplier m = 1 + bonus) |
 | --- | --- | --- | --- |
-| Guardian | Armor | Armor, knockback resistance | Armor + max(1, 15% of the piece's armor) x m; knockback resistance + 0.04 x m |
+| Guardian | Armor | Armor, knockback resistance | Armor + max(1, 15% of the piece's armor) x m; knockback resistance + 0.04 x m; one extra armor layer, half as sturdy again (see [Nesting systems](Nesting-Systems#layered-armor)) |
 | Berserker | Weapons, armor | Damage, attack speed | Weapon: attack damage + max(1, 8% of its damage) x m, attack speed + 0.08 x m. Armor: +3% x m attack damage |
-| Prowler | Weapons, armor | Movement speed, dodge | +3% x m movement speed (no dodge yet) |
-| Reaper | Weapons, armor | Life steal, soul gain | Luck + 0.5 x m, and life steal: each Reaper item heals you for 3% x m of the damage you deal. Killing a creature also heals a share of its health. No extra soul gain yet |
+| Prowler | Weapons, armor | Movement speed, dodge | +3% x m movement speed, and a chance to dodge a blow: 2.5% per piece, more with the level, at most 30%. A dodge shows a puff of air and "Dodged" |
+| Reaper | Weapons, armor | Life steal, soul gain | Luck + 0.5 x m, and life steal: each Reaper item heals you for 3% x m of the damage you deal. Killing a creature also heals a share of its health. Extra souls: 5% per piece (more with the level) of every kill's souls, and even creatures worth no soul may yield one |
 | Survivor | Weapons, armor | World effect resistance, recovery | Max health + 1 x m, and each Survivor item reduces gauge changes (toxin, heat, noise) by 6% x m, capped at 60% in total |
 | Prospector | Tools | Mining speed, ore luck | Mining efficiency + 3 x m, luck + 0.5 x m |
 
@@ -17,15 +17,15 @@ Pools: armor rolls among Guardian, Berserker, Prowler, Reaper and Survivor; weap
 
 ## Levels
 
-| Level | Bonus | Upgrade cost (souls) | Allowed once |
-| --- | --- | --- | --- |
-| 1 | +0% | - | Start |
-| 2 | +10% | 10 | World 2 boss defeated |
-| 3 | +20% | 30 | World 4 boss defeated |
-| 4 | +35% | 90 | World 6 boss defeated |
-| 5 | +50% | 270 | World 8 boss defeated |
+| Level | Bonus | Upgrade cost (souls) | Shell Shards | Allowed once |
+| --- | --- | --- | --- | --- |
+| 1 | +0% | - | - | Start |
+| 2 | +10% | 10 | 1 | World 2 boss defeated |
+| 3 | +20% | 30 | 1 | World 4 boss defeated |
+| 4 | +35% | 90 | 2 | World 6 boss defeated |
+| 5 | +50% | 270 | 2 | World 8 boss defeated |
 
-Going from level 1 to level 5 costs 400 souls in total (10 + 30 + 90 + 270). The level cap follows your group's highest defeated boss: level 2 after World 2, 3 after World 4, 4 after World 6, 5 after World 8. Creative players ignore the cap. The design also asks for a boss material per upgrade; the code only charges souls.
+Going from level 1 to level 5 costs 400 souls in total (10 + 30 + 90 + 270). The level cap follows your group's highest defeated boss: level 2 after World 2, 3 after World 4, 4 after World 6, 5 after World 8. Creative players ignore the cap. Every upgrade also costs **Shell Shards**, the boss material: 6 from level 1 to level 5. Every boss leaves 2 Shell Shards to each player who fought it, and a mutated boss 2 more.
 
 ## Rerolling
 
@@ -41,8 +41,20 @@ The **Reroll** button of the Class Table consumes one Chance Doll and souls, and
 
 The Chance Doll is crafted at the Matrix Workbench (2 Oak Planks, 1 Red Dye, 2 Gold Ingots) or bought from the Doll Peddler for 6 Emeralds.
 
-Tools only have one class, so they cannot be rerolled. In 0.1.0 the table still takes the doll and the souls if you try (see [Roadmap](Roadmap)).
+Tools only have one class, so they cannot be rerolled: the table refuses and takes nothing.
+
+## Inverting
+
+The [Inverter](Blocks-and-Stations#inverter-world-6) of World 6 swaps the class, class level and enchantments of two pieces of the same kind (two armor pieces, two weapons or two tools). Each loses a quarter of its durability and counts one more class change, and an enchantment the other piece cannot carry is lost.
+
+## Armor layers
+
+Armor pieces can carry Lacquer Layers laid at the Class Table. A piece holds 1 layer, plus one at class level 3, one at level 5 and one for Guardian gear. See [Nesting systems](Nesting-Systems#layered-armor).
+
+## The newest world's gear
+
+The gear of your group's newest world can only be crafted by players who took part in its last boss fight. See [Multiplayer and groups](Multiplayer-and-Groups#taking-part-in-the-last-boss).
 
 ## Stored data
 
-Each item stores its class, level and number of changes in a `matriochka:gear` component, which survives repairs and trades.
+Each item stores its class, level and number of changes in a `matriochka:gear` component, which survives repairs and trades. Levels read from the component are bounded, so an edited item cannot go past level 5. Gear from other mods or vanilla shows its class and layers in its tooltip too.

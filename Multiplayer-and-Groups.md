@@ -4,38 +4,55 @@ Matriochka plays the same in singleplayer and on servers. Progression belongs to
 
 ## Groups
 
-- Every player starts in a group of one.
+- Every player starts in a group of one, and leads it.
 - Up to **8 players** per group by default (the config value `maxGroupSize`).
-- A group shares: defeated bosses, unlocked recipes and Seeds, world parcels and World Blocks, class level caps and gates.
-- Each player keeps their own: souls, karma, Doll of Life layers, quests, achievements, journal pages, Soul Cradles, inventory.
+- A group shares: defeated bosses, unlocked recipes and Seeds, world parcels and World Blocks, world variants, the [Refuge Doll](Refuge-Doll) room, the cycle, class level caps and gates.
+- Each player keeps their own: souls, karma, Doll of Life layers, quests, achievements, Journal pages, endings, Soul Cradles, inventory.
 
 ## Commands
 
 | Command | Who | Effect |
 | --- | --- | --- |
-| `/matriochka group info` | everyone | Members count and defeated bosses (as a bit field, bit 0 = Block Guardian) |
-| `/matriochka group invite <player>` | everyone | Sends an invitation to your current group |
-| `/matriochka group join` | everyone | Accepts the last invitation you received |
-| `/matriochka group leave` | everyone | Leaves your group and puts you back in a group of one |
+| `/matriochka group info` | anyone | Members, leader, bosses beaten (as a bit field, bit 0 = Block Guardian) |
+| `/matriochka group leader` | anyone | Who leads |
+| `/matriochka group invite <player>` | leader | Invites a player |
+| `/matriochka group join` | invited | Joins the inviting group, if it is not full |
+| `/matriochka group leave` | anyone | Back to a group of one |
+| `/matriochka group kick <player>` | leader | Sends a member out |
+| `/matriochka group transfer <player>` | leader | Hands over the lead |
+| `/matriochka group disband` | leader | Dissolves the group |
 
-Any member can invite. There is no kick, no leader command and no dissolution yet; the stored leader only changes when the leader leaves.
+- When the leader leaves, the oldest member leads.
+- A player who leaves or is kicked keeps their gear, quests and achievements, but loses the group's worlds and refuge: if they stand in one, they are sent out. They get a refuge room of their own.
+- A disbanded group's worlds are kept for 30 days, then an administrator may reset them (`/matriochka world list` shows which). See [Commands](Commands).
 
 ## What joining or leaving does
 
-- **Joining** moves you into the other group: you now use its progression, its parcels and its World Blocks. Your own souls, karma, doll and quests come with you.
+- **Joining** moves you into the other group: you now use its progression, its parcels and its World Blocks. Your own souls, karma, doll and quests come with you. If you stand in your old group's world, you are sent out.
 - **Leaving** sends you back to your personal group, with whatever progression that personal group had before. You keep your items.
 - World Blocks check the group of their owner. A player from another group cannot use your World Block (creative players can).
 
 ## Bosses in multiplayer
 
-- Boss health is multiplied by 1 + 0.6 x (players - 1), counting players within 48 blocks of the altar when the boss is summoned.
-- Every player within 64 blocks when the boss dies gets the kill, 100 souls, the doll layer and marks the boss as defeated for their own group. Players from different groups can fight together and all progress.
-- The design's attack speed scaling and the rule that a new member must take part in the last boss to get the next world's gear are not implemented.
+| Players | Boss health | Attack speed |
+| --- | --- | --- |
+| 1 | x1 | x1 |
+| 2 | x1.6 | x1.05 |
+| 4 | x2.8 | x1.15 |
+| 8 | x5.2 | x1.35 |
+
+- Health is multiplied by 1 + 0.6 x (players - 1), counting the players within 48 blocks when the boss wakes.
+- Attack speed is multiplied by 1 + 0.05 x (players - 1), recounted during the fight from the players within 48 blocks.
+- Every player within 64 blocks when the boss dies gets the kill, 100 souls, 2 Shell Shards, the doll layer and marks the boss as defeated for their own group. Players from different groups can fight together and all progress.
+
+## Taking part in the last boss
+
+World progression belongs to the group, but the **gear of the group's newest world** can only be crafted by players who took part in its last boss fight (being near the boss at any time during the fight counts, even if you fell before the end). Older gear stays open to everyone. A newcomer earns it at the next fight: lairs re-arm, offerings can be made again.
 
 ## Parcels
 
 Each group gets its own 3000 x 3000 block parcel in each of the ten worlds, so two groups never meet inside a world. The parcel of a group has the same index in every world.
 
-## Design ideas not implemented yet
+## Inside and outside
 
-The design imagines a player staying "giant" outside to protect the block while friends explore inside, with the block shaking at the surface during a boss fight and the outside player able to shake it on purpose. Effects between the inside and the outside of a World Block are not implemented in 0.1.0.
+A player can stay outside to watch the World Block while friends explore inside. The block shakes and cracks on the Surface while a boss fight rages inside, and what the outside player does around it (water, ice, redstone, lights, a Terrain Anchor) softens or strengthens the rule inside. Moving the block makes the world inside quake. See [Effects between the scales](Effects-Between-the-Scales).

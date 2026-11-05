@@ -28,11 +28,14 @@ The multipliers apply to a creature the first time it thinks after spawning, and
 
 ## Difficulty modes
 
-| Mode | Creature and boss damage | Soul Cradles | Doll of Life |
-| --- | --- | --- | --- |
-| `story` | x0.7 | 3 charges | Saves you |
-| `normal` | x1 | 3 charges | Saves you |
-| `nightmare` | x1.3 | 1 charge | Saves you |
-| `hardcore` | x1.3 | 1 charge | Never saves you |
+| Mode | Creature and boss damage | Death | Soul Cradles | Doll of Life | World Blocks |
+| --- | --- | --- | --- | --- | --- |
+| `story` | x0.7 | The inventory and experience are kept | 3 charges | Saves you | A broken block leaves a Cracked Doll |
+| `normal` | x1 | Death chest in the worlds | 3 charges | Saves you | A broken block leaves a Cracked Doll |
+| `nightmare` | x1.3 | Death chest in the worlds | 1 charge | Saves you | A broken block leaves a Cracked Doll |
+| `hardcore` | x1.3 | Permanent: you come back as a spectator | 1 charge | Never saves you | A broken block deletes its world for the group |
 
-The difficulty multiplies with `mobDamageMultiplier`. Cracked Dolls can be placed whatever the value of `progressionGates`.
+- **Story:** on death, nothing drops. Your inventory and experience wait on your player until you respawn, so a server stop in between loses nothing.
+- **Hardcore:** a death is final for that player (creative players excepted).
+
+The difficulty multiplies with `mobDamageMultiplier`. In a [New Cycle](Endings-and-New-Cycle#new-cycle), creatures and bosses also gain +50% health and +25% damage per cycle, on top of these settings. Cracked Dolls can be placed whatever the value of `progressionGates`.

@@ -6,7 +6,8 @@ Matriochka is open source under the MIT License (code only; models, textures and
 
 - Java 25 (the Gradle build targets release 25).
 - Python 3 for the content generator.
-- The extracted vanilla 26.3 data folder for world generation templates, pointed to by the `MC_DATA` environment variable (default `~/mcsrc/res/data/minecraft`).
+- The vanilla world generation templates ship in `tools/vanilla`; `MC_DATA` can point to another extracted 26.3 data folder.
+- For the sounds only: numpy and ffmpeg with libvorbis, needed only when a sound recipe changed (see [Sounds](Sounds#changing-a-sound)).
 
 ## Project layout
 
@@ -18,6 +19,9 @@ tools/              content table and generators
   models.py         GeckoLib model and animation generator
   paint.py          procedural texture painter
   gui.py            interface sprites
+  sound.py          sound table: ids, subtitles, world music and ambience
+  sfx.py, music.py, synth.py   sound recipes, the folk composer and the synthesizer
+  site.py           website data (English and French)
 src/main/java       server and common logic: worlds, rules, bosses, stations, karma, classes
 src/client/java     renderers, HUD, Journal and station screens
 src/gametest/java   showcase client game test
@@ -42,6 +46,10 @@ Hand-written logic lives in Java: recipes in `content/Recipes.java`, world rules
 ./gradlew build              # builds the mod jar into build/libs
 ./gradlew runClient          # starts a development client
 ./gradlew runClientGameTest  # showcase test: visits every world, wakes every boss, saves screenshots
+./gradlew runClientGameTest -Prules   # the moving worlds: halls, burning lights, gravity columns, shifting ground
+./gradlew runClientGameTest -Pstory   # hidden dolls, World 0, endings and the New Cycle
+./gradlew runClientGameTest -Pscale   # variants, mutations, effects between the scales and the Maquette
+./gradlew runClient -Pjei            # a development client with Just Enough Items
 ```
 
 The showcase test creates a creative world, opens the Scroll and Journal, opens five stations, then enters worlds 1 to 10 and summons each boss, saving 1920 x 1080 screenshots. It doubles as a smoke test.

@@ -40,6 +40,7 @@ Planting is checked by the server: the soil must be the right one, tilled, with 
 - While the condition is met, the planted seed builds up progress, one step per tick. It needs 200 steps (10 seconds). Progress pauses, but is not lost, when the condition stops; smoke puffs show that it is waiting.
 - If the soil under it stops being tilled World Soil, the seed pops back out as an item.
 - At 200 steps the seed turns into a World Block owned by the player who planted it, the soil under it is untilled, and a short ritual of particles and sounds plays.
+- While it waits or hatches, the planter's group can feed the Seed: calm offerings (flowers, honey, berries, moss) or wild ones (gunpowder, blaze powder, rotten flesh, bones, spider eyes, magma cream), together with the blocks within 3 of it, decide the world's variant. At karma +100 the world is Hallowed, at -100 Cursed. See [World variants and mutations](World-Variants-and-Mutations).
 
 ## World Block
 
@@ -48,6 +49,8 @@ Planting is checked by the server: the soil must be the right one, tilled, with 
 - Breaking it expels every member of the breaker's group who is inside that world, without harm, and drops a **Cracked Doll** tied to that world and owner.
 - Right-click a block face with the Cracked Doll to put the World Block back anywhere, with no soil needed. The world inside is unchanged.
 - Every World Block of a given number leads to the same place for your group, so re-crafting a Seed reopens the same world.
+- A small turning island of its world floats above it, tinted by its variant. The block leaks its world within 8 blocks, shakes during a boss fight inside, and what you build around it changes the rule inside: see [Effects between the scales](Effects-Between-the-Scales).
+- After a [New Cycle](Endings-and-New-Cycle#new-cycle), the World Blocks of the old cycle crumble when used.
 
 ## Parcels
 
@@ -55,7 +58,7 @@ Each world is a fixed dimension shared by all groups. Every group gets its own 3
 
 ## Threshold and arena
 
-- The first time a group enters a world, the mod builds a 7 x 7 platform of Lacquer Blocks and Painted Wood with a Threshold in the middle and four lanterns. Roofed worlds (3 and 5) get a ceiling; it is built at y 48 there, and at y 151 or above in World 7.
+- The first time a group enters a world, the mod builds a 7 x 7 platform of Lacquer Blocks and Painted Wood with a Threshold in the middle and four lanterns. Roofed worlds (3 and 5) get a ceiling; it is built at y 48 there. In World 7 you arrive in a diving chamber on the sea floor instead: an air-filled glass dome around the Threshold (see [World 7](World-7#opening-the-world)).
 - The boss arena is built at the same time, 160 blocks south (positive Z) of the Threshold: a round floor of radius 18 made of the world's stone, eight pillars topped with lanterns and the Arena Altar in the middle. A line of lantern posts leads to it in the open worlds (not in worlds 3, 4, 5 and 7).
 - Use the Threshold to leave. You return to the World Block you entered from.
 
@@ -65,7 +68,7 @@ Crafted at the Matrix Workbench (2 Wool Thread and 1 Ender Pearl give 2), or bou
 
 ## Cracked Doll
 
-See [World Block](#world-block) above. Note: in 0.1.0 the Cracked Doll can only be placed while `progressionGates` is enabled in the config, because its placement shares the same event hook (see [Roadmap](Roadmap)).
+See [World Block](#world-block) above. Setting a Cracked Doll down somewhere else moves the World Block, and the world inside quakes for ten seconds (see [Effects between the scales](Effects-Between-the-Scales)). In the hardcore mode a broken World Block deletes its world instead.
 
 ## Cores
 

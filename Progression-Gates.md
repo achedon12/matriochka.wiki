@@ -4,7 +4,8 @@ Matriochka slows down vanilla shortcuts so that each world stays meaningful. The
 
 | Content | Unlocked after | How it is enforced | Controlled by `progressionGates` |
 | --- | --- | --- | --- |
-| Diamonds | World 5 | Diamond ore features are removed from overworld generation. Diamonds come from 4 Diamond Fragments (World 5 ore) at the Dark Altar | No, always on |
+| Diamonds | World 5 | Diamond ore features are removed from overworld generation and diamonds from vanilla loot chests. Diamonds come from 4 Diamond Fragments (World 5 ore) at the Dark Altar | No, always on |
+| Villager diamond trades | World 5 boss | Villager offers that involve diamonds (diamonds, diamond tools and armor) are put aside, and come back as soon as a player whose group has beaten World 5 trades with that villager | Yes |
 | Enchanting and anvils | World 2 boss | Using an enchanting table or any anvil fails with "The runes stay silent. Finish World 2 first." | Yes |
 | The Nether | World 2 boss | Entering the Nether sends you back to the overworld spawn with "The portal rejects you. The Nether opens after World 2." | Yes |
 | The End | World 8 boss | Same as the Nether: "The End opens after World 8." | Yes |
@@ -19,5 +20,5 @@ Creative players bypass the enchanting, Nether, End, recipe and class gates.
 ## Notes
 
 - Iron is the top vanilla material before World 5; netherite still requires diamonds, so it follows naturally.
-- The design also replaces diamonds in vanilla chests and villager trades until World 5. That is not implemented; diamonds can still come from loot chests and trades.
+- Karma also changes villager prices and reactions on the Surface (see [Souls and karma](Souls-and-Karma)).
 - Existing diamond ore in chunks generated before the mod was installed stays in place.

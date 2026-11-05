@@ -6,8 +6,8 @@ Dying in Matriochka is meant to teach, not to wipe hours of progress. Three syst
 
 When you take a fatal hit:
 
-1. If your Doll of Life has a layer and your last revival was at least 60 seconds ago, a layer breaks and you stay alive.
-2. Otherwise you die. Inside a Matriochka world (and unless `keepInventory` is on), your inventory goes into a death chest.
+1. If your Doll of Life has a layer and your last revival was at least 60 seconds ago, a layer breaks and you stay alive (never in the hardcore mode).
+2. Otherwise you die. Inside a Matriochka world (and unless `keepInventory` is on), your inventory goes into a death chest. In the story mode nothing drops: your inventory and experience come back when you respawn. In the hardcore mode the death is final and you come back as a spectator (see [Configuration](Configuration#difficulty-modes)).
 3. You respawn at your normal spawn point. If you died inside a world where you placed a Soul Cradle with charges left, you are moved to the cradle.
 
 ## Doll of Life
@@ -25,6 +25,8 @@ When you take a fatal hit:
 - Only one revival per 60 seconds, so two fatal hits in a row still kill you.
 - The HUD shows your layers as small dolls next to your souls. The Journal shows "Doll of Life: x / y layers".
 - The Life Doll item in the creative tab has no use; the doll is a player state.
+- A [New Cycle](Endings-and-New-Cycle#new-cycle) takes the layers of the doll away: they grow back with the bosses of the new cycle.
+- When the doll breaks you hear it: the shell cracks and a bell and a music box arpeggio bloom.
 
 The design also asks for 4 rare resources of the current world for an altar recharge; the code only charges 50 souls.
 

@@ -1,46 +1,53 @@
 # Roadmap and known limitations
 
-Matriochka is an alpha. All ten worlds, their rules, creatures, bosses, stations and progression are playable, but a lot of the design document is still ahead. This page lists honestly what is missing and what is known to misbehave.
+Matriochka is an alpha. The whole story can be played from the Surface to the third ending: the ten worlds with their moving rules, World 0, the three endings and the New Cycle. This page lists what is in the game now, and honestly what is still missing or simpler than the design.
 
-## Art and sound
-
-- Every creature and boss has its own model, built part by part in `tools/mobs_hd` and `tools/bosses_hd.py`, with its own animations and one animation per attack. The GeckoLib files in `src/main/resources/assets/matriochka/geckolib` open directly in Blockbench.
-- Block and item textures and the interface sprites are painted by code (`tools/paint.py`, `tools/gui.py`).
-- There is no custom music or sound yet; the mod reuses vanilla sounds.
-
-## Not implemented yet
+## In the game now
 
 **Story and endgame**
 
-- World 0, the nesting of the ten Hidden Dolls, and the three endings (Seal, Absorb, Set down the tools).
-- New Cycle (replaying with stronger enemies after an ending).
-- Journal page texts: pages exist as items but have no content.
-- Boss mutations driven by karma or world variants.
+- [World 0](World-0), opened by the ten [hidden dolls](Hidden-Dolls) nested in order, with its Obsession rule and the Artisan's Shadow.
+- The three [endings](Endings-and-New-Cycle) (Sealed, Absorbed, Set Down the Tools), each with a crawl on the Scroll, the credits and an advancement, and the New Cycle with stronger worlds.
+- The fifty Journal pages, in English and French, with the coded pages in the Artisan's cipher (see [The Artisan's Journal](Artisans-Journal)).
+- [World variants](World-Variants-and-Mutations) chosen while a Seed hatches, the karma variants at +100 and -100, and boss mutations from World 6.
 
 **Worlds**
 
-- The miniature world preview inside a World Block, and the scale model of your base on the Titanic Workbench in World 10. World 10 is not built at giant scale yet.
-- Effects between the inside and the outside of a World Block (heat leaking out, a moved block causing a quake inside, redstone opening doors, and so on).
-- World variants chosen while a Seed hatches, and karma variants at +100 / -100.
-- World 3 halls do not move: only the warning message is shown.
-- World 5 lights do not burn out; the darkness comes from periodic Darkness pulses.
-- World 6 gravity is a levitation pulse, not a real change of gravity direction by zone.
-- World 9 tremors loosen surface blocks around the player; whole 16 x 16 zones do not move or close.
+- World 3 halls really move, World 5 lights burn out, World 6 gravity changes by zone, World 9 ground zones rise, sink, slide and close.
+- World 7 is entirely under water, with snorkel helmets, a diving chamber and sea wildlife.
+- World 10 at doll scale, with the giant props and the Maquette of your base on the Titanic Workbench.
+- The miniature of its world over every World Block, and the [effects between the scales](Effects-Between-the-Scales) in both directions.
 
 **Systems**
 
-- The refuge doll: the `matriochka:refuge` dimension is registered, but there is no item or way to enter it and no interior.
-- Layered armor and nesting chests that hold smaller chests (the Nesting Chest is a plain 27-slot chest).
-- The Drill mines one block at a time and burns no fuel.
-- Storm Essence as an alternative charge for the Lightning Forge; fermentation-dependent results at the Spore Vat; property swapping at the Inverter.
-- Karma: black markets, pact and mutual-help quests, villager reactions on the Surface. Only prices and refusals react to karma.
-- Soul gain bonus for Reaper gear, dodge for Prowler gear, boss materials for class upgrades.
-- Multiplayer attack-speed scaling for bosses, the "take part in the last boss" rule, group leader commands, kicks and dissolution.
-- Diamond removal from villager trades (diamonds are already gone from surface ores and vanilla loot chests).
-- Accessibility options, the "inventory kept" rule of the Story mode and permanent death in Hardcore (see [Configuration](Configuration) for what the modes do today).
-- Recipe viewer integration (EMI or JEI) and station automation.
-- Dynamic music, cinematics and screen effects.
-- Admin commands to list, repair, move or reset worlds, and to reset bosses.
+- The [Refuge Doll](Refuge-Doll), [nesting chests and layered armor](Nesting-Systems).
+- The Drill's 3 x 3 mining and fuel, Storm Essence for the Lightning Forge, the Spore Vat's fermentation yields, the Inverter's property swap.
+- Karma on the Surface, black markets and the Karma Paths quests (see [Souls and karma](Souls-and-Karma)).
+- Reaper soul gain, Prowler dodge, Shell Shards for class upgrades (see [Equipment classes](Equipment-Classes)).
+- Boss attack speed that grows with the players, the "take part in the last boss" rule, group leader commands (see [Multiplayer and groups](Multiplayer-and-Groups)).
+- Administrator commands to list, repair, move and reset worlds and to reset bosses (see [Commands](Commands)).
+- The story and hardcore difficulty modes (see [Configuration](Configuration)).
+- Villager diamond trades held back until World 5.
+- The mod's own [sounds and music](Sounds), synthesized from seeded recipes.
+- Recipe pages in Just Enough Items (optional). EMI has no build for Minecraft 26.3, so there is no EMI support.
+
+## Art
+
+- Every creature and boss has its own model, built part by part in `tools/mobs_hd` and `tools/bosses_hd.py`, with its own animations and one animation per attack. The GeckoLib files in `src/main/resources/assets/matriochka/geckolib` open directly in Blockbench.
+- Block and item textures and the interface sprites are painted by code (`tools/paint.py`, `tools/gui.py`). None of it is hand-drawn yet.
+
+## Still missing
+
+- **Accessibility and comfort options.** The config has no switch for screen effects (shakes, nausea, Darkness pulses), no karma or soul options and no limit on active groups or parcels, all of which the design lists.
+- **Station automation.** Stations only craft by hand from the player's inventory; hoppers and pipes cannot feed them.
+- **Cinematics and screen effects.** Beyond the endings' crawl and credits there are no cutscenes, camera shakes or slow motion.
+- **Adaptive music.** Each world has its theme and bosses have a fight theme that turns fiercer below a third of their health, but the music does not otherwise follow what happens.
+- **Shaking the block on purpose.** A player outside sees the World Block shake during a boss fight and can change the rule inside with what surrounds the block, but cannot shake it on purpose to help or hinder those inside, as the design imagines.
+- **Doll of Life recharge.** The Soul Altar rebuilds a layer for 50 souls; the design's extra cost of 4 rare resources of the current world is not charged.
+- **Souls from structure chests.** The design's balance counts about 100 souls per world from structure chests; chests give items, not souls.
+- **Quest objectives.** Several quests check a simpler objective than their description (for example carrying items instead of visiting places). The [Quests](Quests) page lists what each one really checks.
+- **The Unfinished's timings.** The shortest timing tier defined for bosses is never used, because the Unfinished borrows the timings of the world its shell copies.
+- **A modpack version**, which the design plans for after the standalone mod.
 
 ## Known issues
 
@@ -52,4 +59,4 @@ No known bug is open. Report anything odd on the [issue tracker](https://github.
 2. Closed beta up to World 10.
 3. Public 1.0 with the ten worlds, published on Modrinth and CurseForge for Fabric, tested on Lunar Client, with a trailer, this wiki and a Discord.
 
-The design's priorities: P0 proves the concept on World 1 (done in code), P1 builds the reusable systems (attack system, stations, gates, classes, karma), P2 finishes the game (World 0, endings, variants, mutations, layered armor, nesting chests, miniature preview, New Cycle, difficulty modes, accessibility, music). Much of P0 and P1 is in 0.1.0; most of P2 is not.
+The design's priorities: P0 proves the concept on World 1, P1 builds the reusable systems (attack system, stations, gates, classes, karma), P2 finishes the game (World 0, endings, variants, mutations, layered armor, nesting chests, miniature preview, New Cycle, difficulty modes, accessibility, music). P0 and P1 are done; of P2, accessibility, station automation and cinematics remain. Modrinth and CurseForge listings are still in review.

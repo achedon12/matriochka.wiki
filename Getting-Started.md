@@ -20,6 +20,7 @@ This page covers installation and your first half hour: from waking up with the 
 | Fabric API | any build for 26.3 |
 | GeckoLib | 5.5.7 or newer |
 | Java | 25 |
+| Just Enough Items (optional) | any build for 26.3: every station gets a recipe page |
 
 The mod must be installed on the server and on every client. Singleplayer works the same way, since the logic runs on the integrated server.
 
@@ -52,7 +53,7 @@ Install the Fabric server launcher for 26.3, drop the three jars in the server `
 4. **Wake the Block Guardian.** Use the Guardian's Altar. The boss has 300 health and teaches the attack pattern of every boss: announce, execute, opening (see [Bosses](Bosses)).
 5. **Collect the rewards.** The Guardian drops its Guardian Core, a Matrix Workbench and 4 World Soil 0. Everyone in the fight gets 100 souls, and your Scroll becomes the Artisan's Journal, which holds the quest book.
 6. **Craft the World 1 Seed** at the Matrix Workbench: Guardian Core, 16 Iron Ingots, 16 Oak Logs. Ingredients are taken straight from your inventory.
-7. **Plant it.** Place World Soil 0, till it with a hoe, and use the Seed on it. The World 1 Seed needs water within 4 blocks. When the condition is met it charges for 10 seconds, then becomes a World Block.
+7. **Plant it.** Place World Soil 0, till it with a hoe, and use the Seed on it. The World 1 Seed needs water within 4 blocks. When the condition is met it charges for 10 seconds, then becomes a World Block. What you feed the planted Seed and what lies around it decide its variant, calm or wild (see [World variants](World-Variants-and-Mutations)), and where you plant it matters: a World Block stays linked to the 8 blocks around it (see [Effects between the scales](Effects-Between-the-Scales)).
 8. **Enter.** Use the World Block. You arrive on a Threshold platform inside World 1. Use the Threshold (or a Return Thread) to come back.
 
 ## Tips for the first world
@@ -61,5 +62,7 @@ Install the Fabric server launcher for 26.3, drop the three jars in the server `
 - The boss arena is 160 blocks south (positive Z) of the Threshold. A path of lanterns leads to it.
 - Craft a Soul Cradle (4 Oak Planks, 1 Wool Thread, 2 Roots) and place it inside the world, so a death sends you back in rather than out.
 - You have no Doll of Life layer yet. Your first layer comes from the World 1 boss.
+- Keep the Journal pages you find in structure chests: they are read in the Journal's Pages tab, and they tell the story (see [The Artisan's Journal](Artisans-Journal)).
+- Water placed around the World 1 Block slows the toxin inside for 5 minutes.
 
 Next: [Core loop](Core-Loop).
