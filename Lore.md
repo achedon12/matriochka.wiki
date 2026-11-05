@@ -1,6 +1,6 @@
 # Lore
 
-Matriochka tells its story through boss revelations, the Artisan's Scroll and Journal, and the places you explore. The first part of this page is spoiler-free. Everything after the "Spoilers" heading reveals the whole plot, including the ending planned for World 0.
+Matriochka tells its story through boss revelations, the Artisan's Scroll and Journal, and the places you explore. The first part of this page is spoiler-free. Everything after the "Spoilers" heading reveals the whole plot, including World 0 and the three endings.
 
 ## What you know at the start
 
@@ -91,22 +91,24 @@ These are the lines the game prints when each boss dies.
 | 9 | They learn who they are | The Journal's handwriting is their own |
 | 10 | They must choose | The Unfinished offers to end the cycle |
 
-### Journal pages (design)
+### Journal pages
 
-Each world is meant to hold five pages, fifty in total: a site note explaining the world, a portrait of the apprentice who became its boss, an observation with a combat or survival tip, a coded page holding part of the path to World 0, and a letter to the traveler. In 0.1.0 pages are found in story and secret structures but carry no text yet.
+Each world holds five pages, fifty in total, in English and French: a site note explaining the world, a portrait of the apprentice who became its boss, an observation with a combat or survival tip, a coded page holding part of the path to World 0, and a letter to the traveller. The coded page stays in the Artisan's cipher until you carry that world's core or your group beats its boss. See [The Artisan's Journal](Artisans-Journal).
 
-### The three endings (design)
+### The three endings
 
 | Ending | Condition | Scene | Consequence |
 | --- | --- | --- | --- |
-| Seal | Positive karma | The player closes the ten worlds on the Unfinished | Peace returns, but one day they will wake up with a new Scroll |
-| Absorb | Negative karma | The player absorbs the creature | They become the next monster, and the worlds become theirs |
-| Set down the tools | World 0 completed | The player accepts not finishing | The cycle stops and the final Scroll is blank |
+| Sealed | Beat the Unfinished with a karma of 0 or more | The player closes the ten worlds on the Unfinished | Two more hearts, for good. Peace returns, but one day they will wake up with a new Scroll |
+| Absorbed | Beat the Unfinished with a negative karma | The player absorbs the creature | Strikes deal 25% more damage, but karma falls to -100 and can never rise again. They become the next monster |
+| Set Down the Tools | Finish World 0 | The player accepts not finishing | The cycle stops and the final Scroll is blank: the Blank Scroll |
 
-### World 0 (design)
+Each ending plays a crawl on the Artisan's Scroll, then the credits. After an ending, the Journal can begin a New Cycle. See [Endings and the New Cycle](Endings-and-New-Cycle).
 
-World 0 lies in the smallest doll, the one the Artisan hid across the ten worlds: the ten Hidden Dolls, nested in the right order, are meant to open it. It is the smallest, most dangerous and best hidden world. It holds the Artisan's room, intact, with the first Scroll and an empty, human-sized doll. There the player learns that the Unfinished did not exist before them: it is the part of the Artisan that refused to finish his work. The third ending is to set down the tools, leave the work unfinished and break the cycle.
+### World 0
 
-### What is in the game today
+World 0 lies in the smallest doll, the one the Artisan hid across the ten worlds: the ten [Hidden Dolls](Hidden-Dolls), nested in the right order, open it once the Unfinished has fallen. It is the smallest, most dangerous and best hidden world. It holds the Artisan's room, intact, with the first Scroll and an empty, human-sized doll. There the player learns that the Unfinished did not exist before them: it is the part of the Artisan that refused to finish his work. The third ending is to set down the tools, leave the work unfinished and break the cycle. See [World 0](World-0).
 
-In 0.1.0 the story is carried by the Scroll, the boss revelation lines, the World 10 objective ("The ten prisons are open. The Unfinished is gone, or is it you?") and the names of places and items. The endings, World 0 and the journal page texts are planned (see [Roadmap](Roadmap)).
+### Where the story is told
+
+The Scroll, the fifty Journal pages, the boss revelation lines, what each world's people say when you show them their hidden doll, the Carver's Notes beside the dolls, the World 10 objective ("The ten prisons are open. The Unfinished is gone, or is it you?"), the Doll Peddler's memory of the previous cycle, the endings' crawls and the names of places and items.

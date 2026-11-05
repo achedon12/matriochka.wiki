@@ -1,6 +1,6 @@
 # Achievements
 
-Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten per tab. Each tab has 3 progress, 3 exploration, 2 combat and 2 hidden achievements. The tab of a world appears when you craft or find its Seed, or enter it.
+Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten per tab. Each tab has 3 progress, 3 exploration, 2 combat and 2 hidden achievements. The tab of a world appears when you craft or find its Seed, or enter it. A separate **Endings** tab, which appears when the Unfinished falls, holds four more advancements (see [below](#endings)).
 
 ## Rewards
 
@@ -15,7 +15,7 @@ Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten
 
 - **Journal pages:** in every world, the three exploration structures hold pages 1 to 3, the two story structures pages 4 and 5, and the secret structure a random one. Every "Find the 5 Journal pages" achievement can be earned.
 - **Boss challenges** ("beat the boss without...") are judged over the whole fight, for every player within 48 blocks of the boss when it dies.
-- Some triggers are simpler than their description (for example "Vertigo" is granted by any unprotected gravity flip). The "How it unlocks" column gives the real condition.
+- Some triggers are simpler than their description. The "How it unlocks" column gives the real condition.
 
 ## World 1: Toxic Jungle
 
@@ -94,25 +94,25 @@ Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten
 | Upside Down | progress | Open World 6. | Enter World 6. | 5 souls |
 | Feet on the Ground | progress | Craft gravity boots. | Have Gravity Boots in your inventory. | 5 souls |
 | Face to Face | progress | Defeat Your Double. | Land the killing blow on Your Double. | 5 souls |
-| Ceiling Walk | explore | Live through a gravity flip. | Get caught by a gravity flip without protection, or stand near a dying Unstable Sphere. | 10 souls |
+| Ceiling Walk | explore | Live through a gravity flip. | Be caught by a flipped gravity column without protection, or stand near a dying Unstable Sphere. | 10 souls |
 | Impossible Geometry | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Reading Backwards | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Return to Sender | combat | Kill a Reflection. | Land the killing blow on Reflection. | - |
 | No Copy | combat | Beat the Double with different gear each phase. | Wear a different set of weapon and armor at the end of each phase of the Double. | - |
-| Vertigo | hidden | Fall upward for 10 seconds. | Get caught by a gravity flip without protection. | - |
+| Vertigo | hidden | Fall upward for 10 seconds. | Fall upward in a flipped column for 10 seconds without touching anything. | - |
 | Flipped Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 6 in your inventory. | - |
 ## World 7: Pressure Ocean
 
 | Achievement | Type | Description | How it unlocks in the code | Reward |
 | --- | --- | --- | --- | --- |
 | Great Depth | progress | Open World 7. | Enter World 7. | 5 souls |
-| Pressurized | progress | Craft a diving helmet. | Have Diving Helmet in your inventory. | 5 souls |
+| Pressurized | progress | Breathe through a snorkel helmet. | Breathe from a helmet's tank under water. | 5 souls |
 | Silence of the Trenches | progress | Defeat the Leviathan. | Land the killing blow on Pressure Leviathan. | 5 souls |
 | Extreme Dive | explore | Reach the deepest trench. | Swim below y 30 in World 7. | 10 souls |
 | Open Sea | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Wet Paper | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | School Scattered | combat | Kill 5 Blade Schools. | Land the killing blow on Blade School. | - |
-| Last Breath | combat | Beat the Leviathan with under 5% oxygen. | Be near the Pressure Leviathan when it dies with under 5% oxygen. | - |
+| Last Breath | combat | Beat the Leviathan with under 5% oxygen left in your helmet or your lungs. | When the Leviathan dies: the helmet's tank (or your breath without air in a helmet) is under 5%. | - |
 | Forgotten Plate | hidden | Search a sunken wreck. | Step inside a Wreck. | - |
 | Drowned Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 7 in your inventory. | - |
 ## World 8: Hastened Seasons
@@ -141,7 +141,7 @@ Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten
 | Displaced Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Mimic Unmasked | combat | Kill a Mimic. | Land the killing blow on Mimic. | - |
 | Anchorless | combat | Beat the Heart without placing an anchor. | Be near the Heart of the Terrain when it dies without having been anchored (Anchor, Grip Boots or a Terrain Anchor nearby) during the fight. | - |
-| My Base Walks | hidden | See a building moved by the ground. | Be near a block knocked loose by a World 9 tremor. | - |
+| My Base Walks | hidden | See a building moved by the ground. | Be within 64 blocks of a zone that moves while blocks you or other players placed stand on it. | - |
 | Moving Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 9 in your inventory. | - |
 ## World 10: The Giant Workshop
 
@@ -155,5 +155,16 @@ Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten
 | Last Letter | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Ten Shells | combat | Break the 10 shells in one attempt. | Be near the Unfinished when it dies without having died during the fight. | - |
 | All the Way | combat | Use gear from every world against the Unfinished. | Hold or wear gear from each of the ten worlds during the fight against the Unfinished. | - |
-| Every Doll | hidden | Gather the 10 hidden dolls. | Carry the 10 Hidden Dolls at the same time. | - |
-| Set Down the Tools | hidden | Defeat the Unfinished with the 10 hidden dolls on you. | Be near the Unfinished when it dies with the 10 hidden dolls in your inventory. | - |
+| Every Doll | hidden | Gather the 10 hidden dolls. | Carry the 10 Hidden Dolls at the same time, or close the Whole Matryoshka. | - |
+| Set Down the Tools | hidden | Leave the work unfinished in World 0. | Reach the third ending in [World 0](World-0). | - |
+
+## Endings
+
+| Advancement | Description | How it unlocks |
+| --- | --- | --- |
+| Sealed | Lock the Unfinished away again. | Be present when the Unfinished falls with a karma of 0 or more. |
+| Absorbed | Take the Unfinished's hunger for yourself. | Be present when the Unfinished falls with a negative karma. |
+| The Smallest Doll | Open the Whole Matryoshka and enter World 0. | Enter [World 0](World-0). |
+| Once More | Begin a New Cycle. | Start a [New Cycle](Endings-and-New-Cycle#new-cycle) from the Journal. |
+
+The third ending, Set Down the Tools, is the hidden achievement of World 10.

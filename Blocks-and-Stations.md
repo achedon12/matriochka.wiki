@@ -26,11 +26,14 @@ This page lists the structural blocks of the mod, the thirteen crafting stations
 | --- | --- |
 | World Soil 0 to 9 | Tilled with a hoe, it accepts the next world's Seed. See [Core loop](Core-Loop#world-soil). |
 | Planted Seed | The growing seed. Not obtainable as an item. |
-| World Block | Holds a world. Use it to enter. Only its group can break it; breaking it drops a Cracked Doll and leaves the world unstable for 20 minutes (half as many creatures again). A group has one World Block per world: a second Seed of the same world waits until the first block is broken. Light level 9, immovable by pistons, huge blast resistance. |
+| World Block | Holds a world. Use it to enter. Only its group can break it; breaking it drops a Cracked Doll and leaves the world unstable for 20 minutes (half as many creatures again). A group has one World Block per world: a second Seed of the same world waits until the first block is broken. Light level 9, immovable by pistons, huge blast resistance. A small turning island of its world floats above it, and it stays linked to its surroundings within 8 blocks (see [Effects between the scales](Effects-Between-the-Scales)). In the hardcore mode, breaking it deletes its world for the group. |
 | Threshold | The exit platform inside each world. Use it to leave. Unbreakable, light level 12. |
 | Soul Cradle | Respawn point inside a world, 3 charges. See [Doll of Life and death](Doll-of-Life-and-Death#soul-cradle). |
 | Death Chest | Holds your items after a death inside a world. Unbreakable; using it gives everything back and removes it. |
-| Nesting Chest | A 27-slot chest (World 2 boss). Its contents drop when it is broken. Nesting one chest in another is not implemented. |
+| Nesting Chest | Three rows. Holds the two smaller nesting chests with their contents. See [Nesting systems](Nesting-Systems#nesting-chests). |
+| Middle Nesting Chest | Two rows. Fits in a Nesting Chest, holds a Little one. |
+| Little Nesting Chest | One row. Fits in the two larger nesting chests. |
+| Lair Heart | Wakes the boss of its lair when someone comes close. See [Bosses](Bosses). |
 | Guardian's Altar | Wakes the Block Guardian. Found in the Guardian's Sanctuary. Unbreakable. |
 | Arena Altar | Wakes the world's boss. Found in the middle of each boss arena. Unbreakable. |
 | Sealed Door | World 3 dungeon door. Unbreakable; opens with a Dungeon Key (always) or a Lockpick Kit (50%). |
@@ -39,7 +42,7 @@ This page lists the structural blocks of the mod, the thirteen crafting stations
 
 ## Stations
 
-All stations share one screen: the recipe list on the left (only the recipes you have unlocked), the station's condition (Ready / Not ready) and a craft button. Ingredients are taken from your inventory; creative players craft for free and ignore conditions.
+All stations share one screen: the recipe list on the left (only the recipes you have unlocked), the station's condition (Ready / Not ready) and a craft button. Ingredients are taken from your inventory; creative players craft for free and ignore conditions. Every station works with a sound of its own (see [Sounds](Sounds)). With Just Enough Items installed, every station has a recipe page with the station as catalyst, and recipes that open with a boss say which one.
 
 | Station | World | Mechanic | How to get it |
 | --- | --- | --- | --- |
@@ -81,6 +84,9 @@ The base crafting station. It makes Seeds, the other stations and the utility it
 | Class Table | 1 Smithing Table (vanilla), 6 Iron Ingot (vanilla) | Block Guardian defeated |
 | Soul Altar | 4 Crying Obsidian (vanilla), 4 Gold Ingot (vanilla) | Block Guardian defeated |
 | Nesting Chest | 2 Chest (vanilla), 2 Ash Ingot | World 2 boss defeated |
+| Middle Nesting Chest | 1 Chest (vanilla), 1 Ash Ingot | World 2 boss defeated |
+| Little Nesting Chest x2 | 1 Chest (vanilla), 2 Wool Thread | World 2 boss defeated |
+| Refuge Doll | 8 Painted Wood, 4 Sealed Fragment, 2 Gold Ingot (vanilla) | World 3 boss defeated |
 | Painted Wood x8 | 8 Oak Planks (vanilla), 1 Red Dye (vanilla) | Always |
 | Lacquer Block x4 | 4 Painted Wood, 1 Honeycomb (vanilla) | Always |
 | Spore Vat | 1 Cauldron (vanilla), 4 Iron Ingot (vanilla) | Block Guardian defeated |
@@ -106,7 +112,7 @@ The base crafting station. It makes Seeds, the other stations and the utility it
 
 ### Class Table
 
-Place a weapon, tool or armor piece in its slot, then **Upgrade class** (costs souls) or **Reroll** (costs a Chance Doll and souls). An item without a class gets one for free on its first upgrade. Details: [Equipment classes](Equipment-Classes).
+Place a weapon, tool or armor piece in its slot, then **Upgrade class** (costs souls and Shell Shards), **Reroll** (costs a Chance Doll and souls) or **Add a layer** (lays a Lacquer Layer on an armor piece). An item without a class gets one for free on its first upgrade. Details: [Equipment classes](Equipment-Classes) and [Nesting systems](Nesting-Systems#layered-armor).
 
 ### Soul Altar
 
@@ -116,7 +122,7 @@ Place an item, then **Purify** (+karma) or **Devour** (-karma), or buy back a Do
 
 #### Spore Vat (World 1)
 
-Always ready. The vat ferments one step per second, up to 600 (10 minutes). The Filter Mask needs at least 60 steps (one minute) and every craft empties the vat. Other recipes ignore the fermentation.
+Always ready. The vat ferments one step per second, up to 600 (10 minutes), and every craft empties it. What a brew yields depends on how long it fermented: fresh (under 1 minute) gives the normal amount, ripe (1 to 5 minutes) half as much again, aged (5 minutes and more) twice as much. This counts for antidotes, dishes and other brews; gear is not brewed and always comes out one piece. The Filter Mask needs at least one minute of fermentation.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -162,21 +168,24 @@ A three-pin lock pattern (pins 0 to 3) is rolled for the table. Press the pins i
 | Jailer Chestplate | 8 Sealed Fragment | Always |
 | Jailer Leggings | 7 Sealed Fragment | Always |
 | Jailer Boots | 4 Sealed Fragment | Always |
+| Sealed Shackle | 6 Sealed Fragment, 1 Dungeon Key, 2 Iron Chain (vanilla) | Always |
 
 #### Lightning Forge (World 4)
 
-Stores charge: +1 every 10 seconds during a thunderstorm when the sky is open above it, up to 8. Each craft uses 1 charge. The design mentions Storm Essence as an alternative charge, but the code does not accept it.
+Stores charge, up to 8: +1 every 10 seconds during a thunderstorm when the sky is open above it, or +2 for each **Storm Essence** you hold against it. Each craft uses 1 charge; crafting with an empty forge burns a Storm Essence from your inventory automatically, so the forge shows as ready when you carry one. It also makes **Lacquer Layers** for layered armor (see [Nesting systems](Nesting-Systems#layered-armor)).
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
 | Glider | 8 Ray Membrane, 4 Stick (vanilla), 2 Storm Essence | Always |
 | Grappling Hook | 2 Celestial Crystal, 8 String (vanilla), 3 Iron Ingot (vanilla) | Always |
 | Cloud Fruit x2 | 2 Apple (vanilla), 1 Storm Essence | Always |
+| Lacquer Layer x2 | 1 Celestial Crystal, 1 Storm Essence, 2 Honeycomb (vanilla) | Always |
 | Lightning Lance | 8 Celestial Crystal, 1 Stick (vanilla) | Always |
 | Celestial Helmet | 5 Celestial Crystal | Always |
 | Celestial Chestplate | 8 Celestial Crystal | Always |
 | Celestial Leggings | 7 Celestial Crystal | Always |
 | Celestial Boots | 4 Celestial Crystal | Always |
+| Storm Censer | 4 Storm Essence, 2 Celestial Crystal, 2 Ray Membrane | Always |
 
 #### Dark Altar (World 5)
 
@@ -197,7 +206,7 @@ Works only in complete darkness: the light level above the altar must be 0.
 
 #### Inverter (World 6)
 
-Every gain has a flaw: anything with durability comes out already 25% worn.
+Every gain has a flaw: anything with durability comes out already 25% worn. The Inverter also swaps properties: place two pieces of the **same kind** (two armor pieces, two weapons or two tools) in the two sockets of its niche and press **Invert**. They trade their class, class level and enchantments; each loses a quarter of its durability and counts one more class change (Chance Doll rerolls cost more), and an enchantment the other piece cannot carry is lost.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -212,7 +221,7 @@ Every gain has a flaw: anything with durability comes out already 25% worn.
 
 #### Abyssal Press (World 7)
 
-Must be deep underwater: water directly above the press and 8 blocks above it.
+Must be deep underwater: water directly above the press and 8 blocks above it. Its **Refill** button fills a snorkel helmet's tank to the brim (the one on your head, otherwise the emptiest one you carry).
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -220,11 +229,14 @@ Must be deep underwater: water directly above the press and 8 blocks above it.
 | Thruster | 2 Pressure Pearl, 4 Unstable Alloy | Always |
 | Pressure Pearl | 6 Abyssal Salt, 2 Prismarine Crystals (vanilla) | Always |
 | Apnea Kelp x3 | 3 Dried Kelp (vanilla), 1 Abyssal Salt | Always |
+| Salt Snorkel Helmet | 5 Abyssal Salt, 2 Glass Pane (vanilla), 2 Kelp (vanilla) | Always |
+| Nacre Snorkel Helmet | 5 Nacre, 2 Glass Pane (vanilla), 2 Kelp (vanilla) | Always |
+| Cobalt Snorkel Helmet | 5 Abyssal Cobalt, 2 Glass Pane (vanilla), 2 Kelp (vanilla) | Always |
+| Pearl Snorkel Helmet | 5 Pressure Pearl, 2 Glass Pane (vanilla), 2 Kelp (vanilla) | Always |
 | Trench Trident | 8 Abyssal Salt, 1 Stick (vanilla) | Always |
-| Diving Helmet | 5 Abyssal Salt | Always |
-| Diving Chestplate | 8 Abyssal Salt | Always |
-| Diving Leggings | 7 Abyssal Salt | Always |
-| Diving Boots | 4 Abyssal Salt | Always |
+| Diving Chestplate | 8 Abyssal Cobalt | Always |
+| Diving Leggings | 7 Abyssal Cobalt | Always |
+| Diving Boots | 4 Abyssal Cobalt | Always |
 
 #### Time Workshop (World 8)
 
@@ -240,10 +252,11 @@ Accepts recipes only at dawn (time 22500 to 1500) or dusk (11500 to 13500) on th
 | Seasonal Chestplate | 8 Temporal Sand | Always |
 | Seasonal Leggings | 7 Temporal Sand | Always |
 | Seasonal Boots | 4 Temporal Sand | Always |
+| Wreath of Seasons | 2 Season Fragment, 6 Temporal Sand, 1 Season Preserve | Always |
 
 #### Terrain Anchor (World 9)
 
-No condition to craft. Once placed, it protects everything within 16 blocks horizontally and 6 vertically from World 9 tremors, and stops Foundation Eaters within 6 blocks.
+No condition to craft. Once placed, no ground zone within 16 blocks of it ever moves (see [World 9](World-9#the-rule-tremor)), and it stops Foundation Eaters within 6 blocks.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
@@ -267,6 +280,7 @@ No condition. It combines the final materials with gear from earlier worlds.
 | Artisan Chestplate | 8 Artisan's Thread, 1 Celestial Chestplate | Always |
 | Artisan Leggings | 7 Artisan's Thread, 1 Diving Leggings | Always |
 | Artisan Boots | 4 Artisan's Thread, 1 Gravity Boots | Always |
+| Unfinished Effigy | 6 Artisan's Thread, 1 Artisan's Shard, 4 Wool Thread | Always |
 | Workshop Feast | 1 Root Broth, 1 Ice Bread, 1 Cloud Fruit, 1 Season Jam | Always |
 
 ## Terrain blocks
@@ -313,6 +327,7 @@ Ores need the correct tool. Stone, brick and station blocks are mined with a pic
 | Umbral Moss | Soft (shovel) | itself |
 | Faint Glow | Light level 13 | itself |
 | Diamond Fragment Ore | Ore (pickaxe, correct tool needed) | Diamond Fragment |
+| Spent Glow | What a glowing block you placed becomes once its light burns out | itself |
 ### World 6: Upside Realm
 
 | Block | Type | Drops |
@@ -328,7 +343,11 @@ Ores need the correct tool. Stone, brick and station blocks are mined with a pic
 | Abyssal Sand | Soft (shovel) | itself |
 | Trench Rock | Stone (pickaxe) | itself |
 | Pressure Coral | Light level 13 | itself |
-| Abyssal Salt Ore | Ore (pickaxe, correct tool needed) | Abyssal Salt |
+| Abyssal Salt Ore | Ore (pickaxe, correct tool needed), y -50 to 200 | Abyssal Salt |
+| Nacre Vein | Ore, in the reefs and the upper floor (y 110 to 220) | Nacre |
+| Abyssal Cobalt Ore | Ore, deeper down (y -20 to 110) | Abyssal Cobalt |
+| Pearl Bed | Ore, in the deep rock and sand (y -50 to 60), rare | Pressure Pearl |
+| Air Vent | On the sea floor, light level 6; breathes out air that refills a snorkel helmet | itself |
 ### World 8: Hastened Seasons
 
 | Block | Type | Drops |

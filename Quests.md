@@ -1,6 +1,6 @@
 # Quests
 
-The quest book lives in the Artisan's Journal and holds 64 optional quests: 4 on the Surface and 6 per world. No quest is needed to open a world or finish the game.
+The quest book lives in the Artisan's Journal and holds 70 optional quests: 4 on the Surface, 6 per world and the 6 quests of the Karma Paths chapter. No quest is needed to open a world or finish the game.
 
 ## How quests work
 
@@ -10,7 +10,7 @@ The quest book lives in the Artisan's Journal and holds 64 optional quests: 4 on
 - **"Carry" objectives** are checked every 5 seconds from your inventory and count every increase. Nothing is taken from you.
 - **Crafting** counts both station crafts and vanilla crafting.
 - **Karma quests** show Help and Betray buttons in the Journal. Help adds karma, Betray removes it; both give the soul reward.
-- **Titles** are stored on your player. They are not displayed anywhere yet.
+- **Titles** are stored on your player and shown on the Journal's Objective page.
 
 The quest descriptions come from the design and sometimes describe a richer task than the objective the code checks; the "Objective as coded" column is what actually completes the quest.
 
@@ -88,7 +88,7 @@ The Doll Peddler of the Surface quest "The Peddler" wanders like a trader: every
 
 | Quest | Type | Description | Objective as coded | Reward |
 | --- | --- | --- | --- | --- |
-| Under Pressure | Guide | Craft a diving suit. | Craft Diving Chestplate | 8 Oxygen Capsule |
+| Under Pressure | Guide | Craft a Salt Snorkel Helmet at the Abyssal Press. | Craft Salt Snorkel Helmet | 8 Oxygen Capsule |
 | Compress | Guide | Press something at the Abyssal Press. | Craft Pressure Pearl | 40 souls |
 | The Silent Station | People | Repair 3 station cables. | Carry 6 Abyssal Salt (counted from your inventory, not taken) | 1 Thruster |
 | The Wreck's Crew | People | Recover 3 crew plates. | Kill 10 Blade School | 40 souls |
@@ -124,3 +124,16 @@ The Doll Peddler of the Surface quest "The Peddler" wanders like a trader: every
 | Every Tool | People | Use a tool from every world. | Kill 1 Colossus Prowler | 1 Journal Page |
 | The Last Pardon | Karma | Spare an apprentice (+10) or take their core (-10). | Choose Help (+10 karma) or Betray (-10 karma) in the Journal | 100 souls |
 | All at Once | Challenge | Defeat the Unfinished without losing a layer. | Kill 1 The Unfinished | Title: Seamless |
+
+## Karma Paths
+
+A chapter after the ten worlds. Mutual-help quests open at karma +50, pact quests at karma -50 (see [Souls and karma](Souls-and-Karma#karma-paths-quests)). Completing a help quest adds 3 karma, a pact quest takes 3.
+
+| Quest | Type | Description | Objective as coded | Reward |
+| --- | --- | --- | --- | --- |
+| A Light for Others | Help | Free 100 souls at the Soul Altar. | Purify items worth 100 souls | 1 Chance Doll |
+| Many Hands | Help | Trade 10 times with the peoples of the worlds. | Trade 10 times with the world peoples | 40 souls |
+| A Warm Hearth | Help | Gather 16 wool threads for the cradles of the lost. | Carry 16 Wool Thread (counted from your inventory, not taken) | 1 Soul Cradle |
+| Hunger | Pact | Absorb 100 souls at the Soul Altar. | Devour items worth 100 souls | 60 souls |
+| The Price of Silence | Pact | Buy 3 goods on a black market. | Buy 3 black-market offers | 2 Shell Shard |
+| No Witnesses | Pact | Silence 3 innocents, on the Surface or in the worlds. | Kill 3 villagers or world people | 2 Diamond Fragment |

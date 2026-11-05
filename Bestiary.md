@@ -15,6 +15,7 @@ On top of the behavior below, every creature fights with three or four attacks o
 - **Hidden creatures** (Root Creeper, Living Lock, Crawling Block, Mimic) stay invisible until you get within 3.5 blocks or hit them.
 - **Spawning:** natural spawns use the monster category of each world's biome, with weight 60 for swarms (groups of 2 to 4), 40 for regular creatures (1 to 3) and 10 for elites (alone). Combat structures add spawners of the world's regular creatures.
 - World 2 creatures and Ash Titanids are fire immune. Flying creatures take no fall damage.
+- **Variants and cycles:** a calm world has fewer and weaker creatures, a wild or cursed one more and stronger ones with richer drops, a hallowed one slightly fewer creatures and richer drops (see [World variants](World-Variants-and-Mutations)); every New Cycle adds +50% health and +25% damage (see [Endings and the New Cycle](Endings-and-New-Cycle)).
 
 ## World 1: Toxic Jungle
 
@@ -72,13 +73,25 @@ On top of the behavior below, every creature fights with three or four attacks o
 | Broken Mirror | 179 | 17.4 | elite, nesting | Returns 30% of the damage it takes to the attacker. Nesting: on death splits into 2 smaller copies (60% size, 40% health, 30% faster) that drop nothing. | Inverted Crystal (100%, 1-2) |
 ## World 7: Pressure Ocean
 
+Every creature of World 7 swims, never drowns and spawns in open water.
+
 | Creature | Health | Damage | Traits | Behavior (as coded) | Drops |
 | --- | --- | --- | --- | --- | --- |
 | Abyssal Hunter | 157 | 20.9 | aquatic | Swims straight at you. | Abyssal Salt (60%) |
-| Blade School | 73 | 11.9 | aquatic | Fast swimmer. Drains 3 oxygen per second when within 3 blocks. | Abyssal Salt (60%) |
-| Pressure Jelly | 121 | 14.9 | aquatic | Within 7 blocks: Slowness II, Mining Fatigue II and -2 oxygen per second. | Pressure Pearl (60%) |
-| Bell Crab | 242 | 17.9 | nesting | Plain melee attacker. Nesting: on death splits into 2 smaller copies (60% size, 40% health, 30% faster) that drop nothing. | Pressure Pearl (60%) |
+| Blade School | 73 | 11.9 | aquatic | Fast swimmer. Drains 3 breath per second when within 3 blocks. | Abyssal Salt (60%) |
+| Pressure Jelly | 121 | 14.9 | aquatic | Within 7 blocks: Slowness II, Mining Fatigue II and -2 breath per second. | Pressure Pearl (60%) |
+| Bell Crab | 242 | 17.9 | aquatic, nesting | Plain melee attacker. Nesting: on death splits into 2 smaller copies (60% size, 40% health, 30% faster) that drop nothing. | Pressure Pearl (60%) |
 | Trench Eel | 182 | 23.9 | elite, aquatic | Every 3.5 s at close range: Slowness VII (2.5 s) and Wither I (2 s). | Pressure Pearl (100%, 1-2) |
+
+### World 7 wildlife
+
+Harmless creatures fill the sea. They never attack.
+
+| Creature | Health | Behavior | Drops |
+| --- | --- | --- | --- |
+| Lantern Shoal | 6 | A school of tiny glowing fish that darts away from swimmers. | Raw Cod |
+| Glow Jelly | 8 | A small jellyfish that drifts slowly and lights the deep. | Glow Ink Sac |
+
 ## World 8: Hastened Seasons
 
 | Creature | Health | Damage | Traits | Behavior (as coded) | Drops |

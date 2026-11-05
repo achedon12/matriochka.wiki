@@ -34,7 +34,9 @@ The final boss uses a base of 1000 health: 1000 x 1.35^9 = 14894 health spread o
 - **Health and damage** are baked into the values in `tools/content.py` (the bestiary lists the values at the default settings). The config multipliers and the difficulty mode scale them at runtime: see [Configuration](Configuration).
 - **Attack speed** is applied at runtime to regular creatures: their melee interval is max(6, 20 / multiplier) ticks.
 - **Bosses** do not use the attack-speed multiplier. Their pace comes from the tier windows (telegraph 30 / 20 / 15 ticks, opening 60 / 50 / 40 ticks for worlds 1-3 / 4-6 / 7-9) and from cooldowns that shrink with each phase. See [Bosses](Bosses#timing-windows).
-- **Multiplayer:** boss health x (1 + 0.6 x (players - 1)).
+- **Multiplayer:** boss health x (1 + 0.6 x (players - 1)), boss attack speed x (1 + 0.05 x (players - 1)).
+- **World variant:** creature and boss health and damage x 0.85 (calm), x 1.25 (wild), x 1 (hallowed), x 1.4 (cursed), and the rule's strength x 0.75, 1.25, 0.8 or 1.3. See [World variants](World-Variants-and-Mutations).
+- **Cycle:** creature and boss health x (1 + 0.5 x c) and damage x (1 + 0.25 x c), where c is the number of New Cycles begun (cycle 2: x1.5 and x1.25). See [Endings and the New Cycle](Endings-and-New-Cycle).
 
 ## Tiers
 

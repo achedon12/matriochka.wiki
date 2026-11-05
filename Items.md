@@ -26,7 +26,7 @@ Weapons are sword-type items; armor comes in sets of four. Toughness is spread e
 | World 9 | 33 | 5 / 11 / 8 / 4 | 28 | 14 | 20 | netherite |
 | World 10 | 40 | 5 / 11 / 9 / 5 | 30 | 16 | 24 | netherite |
 
-Weapons need 8 of the world's base resource and a stick; a full armor set needs 24 (5 + 8 + 7 + 4). The Spore Vat has a second sword recipe that uses 8 Sporite and 1 Roots.
+Weapons need 8 of the world's base resource and a stick; a full armor set needs 24 (5 + 8 + 7 + 4). World 7 is the exception: the Diving suit has no helmet (the head slot belongs to the snorkel helmets) and is made of Abyssal Cobalt. The Spore Vat has a second sword recipe that uses 8 Sporite and 1 Roots.
 
 ## Cores
 
@@ -65,20 +65,29 @@ Seeds stack to 16 and are fire resistant. Recipes: [Core loop](Core-Loop#seeds).
 
 ## Hidden Dolls
 
-There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 they are collectibles: carrying all ten at once unlocks the hidden achievement "Every Doll". Nesting them to open World 0 is not implemented (see [Roadmap](Roadmap)).
+There are ten Hidden Dolls, one in the vault chest of each world's secret structure, beside a Carver's Note. The tooltip of each tells how many notches are carved under its base. Nested together from the smallest to the largest, they become the Whole Matryoshka, the key to [World 0](World-0). See [Hidden Dolls](Hidden-Dolls).
+
+| Item | Kind | Rarity (souls) | Effect |
+| --- | --- | --- | --- |
+| Hidden Doll 1 to 10 | secret | - | One per world. Hold the smallest in your main hand and the next in the other hand, then use it. The Soul Altar refuses them. |
+| Nested Dolls | secret | - | The nest being built (2 / 10 to 9 / 10). Hold it in your main hand and the next hidden doll in the other, then use it. |
+| The Whole Matryoshka | secret | legendary | The ten dolls closed together. Use it once your group has beaten the Unfinished to enter World 0. |
+| Blank Scroll | secret | - | Given by the third ending, Set Down the Tools. Nothing is written on it. |
 
 ## Surface and common items
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Artisan's Scroll | guide | - | Explains the mod. Becomes the Journal. In code: Right-click opens the Scroll (5 pages). Given once on first join. Replaced by the Journal when the Block Guardian dies. |
-| Artisan's Journal | guide | - | Story, objectives, quests and karma. In code: Right-click opens the Journal: objective, quests, karma, worlds, scroll pages. |
+| Artisan's Journal | guide | - | Story, objectives, quests and karma. In code: Right-click opens the Journal: objective, quests, karma, worlds, scroll and Journal pages. See [The Artisan's Journal](Artisans-Journal). |
 | Life Doll | doll | legendary (100) | Breaks a layer instead of letting you die. In code: Creative tab icon only. Your doll layers are stored on the player, not in this item. |
 | Return Thread | consumable | common (1) | Brings you back to the world block. In code: Right-click inside a world: teleports you to the world block you entered from. Consumed. |
 | Chance Doll | consumable | rare (10) | Rerolls the class of an item. In code: Consumed by the Class Table to reroll a class. |
 | Cracked Doll | doll | - | Holds the access to a broken world. In code: Right-click a block face to put the broken World Block back. Keeps its world and owner. |
-| Journal Page | page | - | A lost page of the Artisan's Journal. In code: Pages found in structure chests are recorded when they are in your inventory. |
+| Journal Page | page | - | A lost page of the Artisan's Journal. In code: Pages found in structure chests are recorded in the Journal's Pages tab when they are in your inventory. Fifty pages, five per world. |
 | Wool Thread | resource | common (1) | Used for cradles and threads. |
+| Shell Shard | resource | epic (30) | Left by a fallen boss: 2 for every player in the fight, 2 more from a mutated boss. Every class upgrade needs some (see [Equipment classes](Equipment-Classes)). |
+| Mutated Scale | gem | epic (30) | Shed by a mutated boss (1 or 2). Rich in soul. See [World variants and mutations](World-Variants-and-Mutations). |
 ## World 1: Toxic Jungle
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -103,7 +112,7 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Giant Ore | resource | rare (10) | A whole vein in one block. |
 | Ash Ingot | ingot | rare (10) | Base of World 2 gear. |
 | Cooling Water | consumable | common (1) | Reduces heat by 50. In code: Right-click: heat -50. |
-| Drill | drill | epic (30) | Mines 3x3, burns Blazing Rock. In code: A pickaxe with World 2 tool stats. The 3x3 mining and fuel are not implemented yet. |
+| Drill | drill | epic (30) | Mines 3x3, burns Blazing Rock. In code: mines a 3 x 3 square across the face you look at; one Blazing Rock (taken from your inventory when the tank is empty) feeds 8 squares. Without fuel, or when sneaking, it mines one block like a pickaxe. The tooltip shows the fuel left. |
 | Ash Hammer | weapon | rare (10) | Sword-type weapon, about 9 attack damage. Gets a random class when crafted. |
 | Thermal Helmet | armor | rare (10) | 3 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Chestplate | armor | rare (10) | 6 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
@@ -125,6 +134,8 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Jailer Leggings | armor | rare (10) | 5 armor, 0.75 toughness, +1 max health |
 | Jailer Boots | armor | rare (10) | 3 armor, 0.75 toughness |
 | Cell Ration | food | common (1) | Long-lasting saturation. Food: 6 hunger, 0.8 saturation, always edible. |
+| Sealed Shackle | offering | epic (30) | Held at the arena altar, it wakes the Grand Jailer. |
+| Refuge Doll | doll | legendary (100) | A pocket base for your group. Given to every player who fights the Grand Jailer; can be crafted again at the Matrix Workbench. See [Refuge Doll](Refuge-Doll). |
 ## World 4: Storm Archipelago
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -140,13 +151,15 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Celestial Leggings | armor | rare (10) | 6 armor, 1 toughness, +1 max health |
 | Celestial Boots | armor | rare (10) | 3 armor, 1 toughness, +1 max health |
 | Cloud Fruit | food | common (1) | Slow falling for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Lacquer Layer | layer | rare (10) | Laid on armor at the Class Table. When the outer layer breaks, the next takes over. See [Nesting systems](Nesting-Systems#layered-armor). |
+| Storm Censer | offering | epic (30) | Held at the arena altar, it wakes the Storm King. |
 ## World 5: Lightless Deep
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Shadow Shard | resource | rare (10) | Base of World 5 gear. |
 | Diamond Fragment | gem | epic (30) | 4 fragments make 1 diamond. In code: 4 fragments make 1 Diamond at the Dark Altar. |
-| Solar Lantern | lantern | epic (30) | 20 minutes of light. In code: Right-click: 20 minutes of Night Vision and protection from the World 5 darkness pulses. 60 s cooldown, not consumed. |
+| Solar Lantern | lantern | epic (30) | 20 minutes of light. In code: Right-click: 20 minutes of Night Vision, a light (level 14) that moves with you and protection from the World 5 darkness pulses. 60 s cooldown, not consumed. |
 | Sonar | sonar | rare (10) | Reveals nearby creatures. In code: Right-click: every creature within 32 blocks glows for 8 s. 10 s cooldown. |
 | Silence Balm | consumable | common (1) | Clears your noise. In code: Right-click: noise -100. |
 | Shadow Blade | weapon | epic (30) | Sword-type weapon, about 16 attack damage. Gets a random class when crafted. |
@@ -161,8 +174,8 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | --- | --- | --- | --- |
 | Unstable Alloy | ingot | rare (10) | Base of World 6 gear. |
 | Inverted Crystal | gem | epic (30) | Inverter and World 7 Seed. |
-| Gravity Boots | boots | epic (30) | Ignore gravity flips. In code: Feet slot. Makes you immune to World 6 gravity flips. |
-| Stabilizer | consumable | common (1) | Cancels an inversion. In code: Right-click: immune to gravity flips for 30 s. |
+| Gravity Boots | boots | epic (30) | Ignore gravity flips. In code: Feet slot. Your gravity never flips in a flipped column. |
+| Stabilizer | consumable | common (1) | Cancels an inversion. In code: Right-click: 30 s of normal gravity, even in a flipped column. |
 | Mirror Blade | weapon | epic (30) | Sword-type weapon, about 19 attack damage. Gets a random class when crafted. |
 | Mirror Helmet | armor | epic (30) | 4 armor, 2 toughness, +1 max health |
 | Mirror Chestplate | armor | epic (30) | 8 armor, 2 toughness, +3 max health |
@@ -173,16 +186,21 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
-| Abyssal Salt | dust | rare (10) | Protects gear from pressure. |
-| Pressure Pearl | gem | epic (30) | Diving suit and World 8 Seed. |
-| Oxygen Capsule | consumable | common (1) | Refills oxygen. In code: Right-click: oxygen +60. |
-| Thruster | thruster | epic (30) | Speeds you up underwater. In code: Right-click underwater: dash in the direction you look. 0.75 s cooldown. |
+| Abyssal Salt | dust | rare (10) | Salt Snorkel Helmet and World 8 Seed. |
+| Nacre | gem | rare (10) | Nacre Snorkel Helmet. |
+| Abyssal Cobalt | ingot | rare (10) | Cobalt Snorkel Helmet and the Diving suit. |
+| Pressure Pearl | gem | epic (30) | Pearl Snorkel Helmet and World 8 Seed. |
+| Oxygen Capsule | consumable | common (1) | Right-click: fills half of a worn snorkel helmet's tank, or +60 breath. |
+| Thruster | thruster | epic (30) | Right-click underwater: dash in the direction you look. 0.75 s cooldown. |
 | Trench Trident | weapon | epic (30) | Sword-type weapon, about 23 attack damage. Gets a random class when crafted. |
-| Diving Helmet | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Resists pressure. (full set needed) |
-| Diving Chestplate | armor | epic (30) | 9 armor, 2.5 toughness, +5 max health. Resists pressure. (full set needed) |
-| Diving Leggings | armor | epic (30) | 7 armor, 2.5 toughness, +4 max health. Resists pressure. (full set needed) |
-| Diving Boots | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Resists pressure. (full set needed) |
-| Apnea Kelp | food | common (1) | Oxygen lasts twice as long for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Salt, Nacre, Cobalt and Pearl Snorkel Helmets | snorkel | rare or epic | See [Snorkel helmets](World-7#snorkel-helmets). |
+| Diving Chestplate | armor | epic (30) | 9 armor, 2.5 toughness, +5 max health. Each piece lets you dive 22 blocks deeper. |
+| Diving Leggings | armor | epic (30) | 7 armor, 2.5 toughness, +4 max health. Each piece lets you dive 22 blocks deeper. |
+| Diving Boots | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Each piece lets you dive 22 blocks deeper. |
+| Apnea Kelp | food | common (1) | Oxygen lasts twice as long for 5 minutes, and +30 breath. |
+
+The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
+
 ## World 8: Hastened Seasons
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -197,14 +215,15 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Seasonal Leggings | armor | epic (30) | 7 armor, 3 toughness, +5 max health |
 | Seasonal Boots | armor | epic (30) | 4 armor, 3 toughness, +2 max health |
 | Season Jam | food | common (1) | Protection from the season for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Wreath of Seasons | offering | epic (30) | Held at the arena altar, it wakes the Master of Seasons. |
 ## World 9: Restless Ground
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Terrain Fragment | resource | rare (10) | Base of World 9 gear. |
 | Terrain Heart | resource | legendary (100) | World 10 Seed. |
-| Anchor | anchor | rare (10) | Calms the ground (radius 4). In code: Right-click: immune to World 9 tremors for 10 minutes. Consumed. |
-| Grip Boots | boots | epic (30) | No falls from moving ground. In code: Feet slot. Immune to World 9 tremors. |
+| Anchor | anchor | rare (10) | Calms the ground (radius 4). In code: Right-click: for 10 minutes the ground zone under you and any zone within 4 blocks of you stay still. Consumed. |
+| Grip Boots | boots | epic (30) | No falls from moving ground. In code: Feet slot. The ground zone under you stays still while you wear them. |
 | Seismic Mace | weapon | legendary (100) | Sword-type weapon, about 33 attack damage. Gets a random class when crafted. |
 | Living Rock Helmet | armor | legendary (100) | 5 armor, 3.5 toughness, +3 max health |
 | Living Rock Chestplate | armor | legendary (100) | 11 armor, 3.5 toughness, +8 max health |
@@ -224,3 +243,4 @@ There are ten Hidden Dolls, one in the secret structure of each world. In 0.1.0 
 | Artisan Leggings | armor | legendary (100) | 9 armor, 4 toughness, +7 max health |
 | Artisan Boots | armor | legendary (100) | 5 armor, 4 toughness, +4 max health |
 | Workshop Feast | food | common (1) | Every dish's effect for 2 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Unfinished Effigy | offering | epic (30) | Held at the arena altar, it wakes the Unfinished. |

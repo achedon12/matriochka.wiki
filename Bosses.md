@@ -53,7 +53,7 @@ The telegraph and opening lengths depend on the world tier.
 | 4 to 6 | 20 ticks (1 s) | 40 ticks | 10 ticks | 50 ticks | 25 ticks |
 | 7 to 9 | 15 ticks | 30 ticks | 7 ticks | 40 ticks | 20 ticks |
 
-The Unfinished uses the timings of the world its current shell copies, so the shortest tier (12-tick telegraph, 30-tick opening) defined in the code is never used in 0.1.0.
+The Unfinished uses the timings of the world its current shell copies, so the shortest tier (12-tick telegraph, 30-tick opening) defined in the code is never used.
 
 ## Phases
 
@@ -69,6 +69,7 @@ When a boss dies, every player within 64 blocks:
 - marks the boss as defeated for their group (this unlocks the next Seed, recipes and gates);
 - gets 100 souls and the kill for quests;
 - gets one Doll of Life layer back, and one extra maximum layer after the bosses of worlds 1, 5 and 8 (see [Doll of Life and death](Doll-of-Life-and-Death));
+- gets 2 Shell Shards, the material of class upgrades;
 - reads the boss's revelation line in chat.
 
 The boss drops its core and 4 World Soil of its world (World 10 drops no soil). The Block Guardian drops a Matrix Workbench and 4 World Soil 0 instead, and turns every Artisan's Scroll it finds in nearby inventories into the Journal. The World 9 boss also drops the Key of the Last Doll. Each boss gives 200 experience.
@@ -86,7 +87,9 @@ Health is multiplied by **1 + 0.6 x (players - 1)**, counting the players within
 | 6 | x4.0 | 2000 |
 | 8 | x5.2 | 2600 |
 
-The design document also scales attack speed by 1 + 0.05 x (players - 1). That part is not implemented: only health scales.
+Attack speed is multiplied by **1 + 0.05 x (players - 1)** (x1.05 with 2 players, x1.15 with 4, x1.35 with 8). It is recounted every five seconds from the players within 48 blocks of the boss, so it follows the fight as players arrive or fall.
+
+In a [New Cycle](Endings-and-New-Cycle#new-cycle) bosses also gain +50% health and +25% damage per cycle, and the [variant](World-Variants-and-Mutations) of their world scales their danger too.
 
 ## Bosses
 
@@ -162,7 +165,7 @@ World 6 · 2242 health · 29.9 damage · summoned at the Arena Altar of [World 6
 | Final phase: It adopts your play style | Phase change only. |
 ### Pressure Leviathan
 
-World 7 · 3027 health · 35.8 damage · summoned at the Arena Altar of [World 7](World-7). It swims and ignores gravity.
+World 7 · 3027 health · 35.8 damage · sleeps in its lair, the sunken trench temple of [World 7](World-7). It swims, never drowns and does not float up.
 
 | Attack (name shown on screen) | What the code does |
 | --- | --- |
@@ -200,6 +203,24 @@ World 10 · 14894 health · 61.9 damage · summoned at the Arena Altar of [World
 | Medium: Shell Attack | The medium attack of the world its current shell copies. |
 | Signature: Shell Attack | The signature attack of the world its current shell copies. |
 | Final phase: A tiny final form | Ten shells: at 90%, 80% ... 10% of its health a shell breaks and it switches to the attacks (and timings) of the next world, from World 1 up to World 9. |
+
+## Mutations
+
+From World 6 on, the boss of a wild, hallowed or cursed world wakes **mutated**. The mutation adds to its fight without replacing it, and its name follows the boss's in the boss bar.
+
+| Mutation | Comes from | Effect |
+| --- | --- | --- |
+| Echoing | Wild World 6 and 9 | Every big attack is followed by a second shockwave a moment later |
+| Frenzied | Wild World 7 and 10 | Below half health it heals a little, then moves and attacks faster |
+| Searing | Wild World 8 | Its attacks set you on fire; a ring of flames follows every big attack |
+| Radiant | Hallowed worlds | Every 15 seconds a pulse of light blinds, slows and outlines those around it |
+| Hollow | Cursed worlds | Every 20 seconds two creatures of its world come out of its shell |
+
+A mutated boss drops one or two Mutated Scales and two more Shell Shards. See [World variants and mutations](World-Variants-and-Mutations).
+
+## The Artisan's Shadow (World 0)
+
+9000 health, 55 damage. It waits in the Artisan's room in [World 0](World-0), borrows the law of a different prison every fifteen seconds and cannot be finished: brought near death, it stitches itself back together. Its attacks are Unfinished Stroke, Borrowed Law and Ten Prisons at Once. The way to end the encounter is on the World 0 page.
 
 ## How to meet each boss
 
