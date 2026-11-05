@@ -76,7 +76,7 @@ The World 8 Seed and the Hidden Doll 8 are listed on the [Items](Items) page.
 
 Accepts recipes at dawn and dusk. Crafted at the Matrix Workbench from 2 Clock (vanilla), 6 Abyssal Salt, 1 Pressure Pearl (World 7 boss defeated).
 
-**How it works:** Accepts recipes only at dawn (time 22500 to 1500) or dusk (11500 to 13500) on the clock of the world it stands in. Inside World 8 that clock runs three times faster.
+**How it works:** Accepts recipes only at dawn (time 22500 to 1500) or dusk (11500 to 13500) on the clock of the world it stands in. Inside World 8 that clock runs two and a half times faster.
 
 | Output | Ingredients | Unlocked |
 | --- | --- | --- |
