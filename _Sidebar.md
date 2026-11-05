@@ -27,6 +27,7 @@
 - [Creature attacks](Creature-Movesets)
 - [Items](Items)
 - [Blocks and stations](Blocks-and-Stations)
+- [Structures](Structures)
 - [Quests](Quests)
 - [Achievements](Achievements)
 - [Difficulty formulas](Difficulty-Formulas)
