@@ -1,0 +1,50 @@
+# Doll of Life and death
+
+Dying in Matriochka is meant to teach, not to wipe hours of progress. Three systems soften it: the Doll of Life, the death chest and the Soul Cradle.
+
+## Order of resolution
+
+When you take a fatal hit:
+
+1. If your Doll of Life has a layer and your last revival was at least 60 seconds ago, a layer breaks and you stay alive.
+2. Otherwise you die. Inside a Matriochka world (and unless `keepInventory` is on), your inventory goes into a death chest.
+3. You respawn at your normal spawn point. If you died inside a world where you placed a Soul Cradle with charges left, you are moved to the cradle.
+
+## Doll of Life
+
+| Event | Effect |
+| --- | --- |
+| World 1 boss defeated | maximum layers 1 |
+| World 5 boss defeated | maximum layers 2 |
+| World 8 boss defeated | maximum layers 3 |
+| Any boss defeated | +1 layer, up to your maximum |
+| Soul Altar | +1 layer for 50 souls |
+
+- Layers belong to each player, not to the group. You must be within 64 blocks of the boss when it dies to gain the maximum layer.
+- A revival restores 50% of your health and gives Resistance V and Regeneration II for 5 seconds.
+- Only one revival per 60 seconds, so two fatal hits in a row still kill you.
+- The HUD shows your layers as small dolls next to your souls. The Journal shows "Doll of Life: x / y layers".
+- The Life Doll item in the creative tab has no use; the doll is a player state.
+
+The design also asks for 4 rare resources of the current world for an altar recharge; the code only charges 50 souls.
+
+## Death chest
+
+- Only inside the ten worlds. On the Surface, normal vanilla death rules apply.
+- It holds up to 54 stacks: your whole inventory except the Artisan's Scroll and Journal, which you keep.
+- It appears where you died. If you died in a boss arena, it is moved to the arena's entrance side (22 blocks from the centre toward the Threshold) so you can reach it.
+- Chat gives its coordinates. It cannot be broken; using it returns everything and removes the chest. It never despawns.
+
+## Soul Cradle
+
+- Recipe (Matrix Workbench): 4 Oak Planks, 1 Wool Thread, 2 Roots. The surface quest "Fingers in the Doll" also gives one.
+- Place it inside a world: it starts with **3 charges** and becomes your cradle for that world. Placing a new one in the same world replaces the old link (one active cradle per player per world).
+- Use it while holding a resource of that world: +1 charge for 1 item and 5 souls.
+- After a death in that world, you are moved to the cradle and it loses a charge. Chat tells you how many remain.
+- Beds do not work inside the worlds; the cradle replaces them.
+
+The design restricts cradles in boss arenas and protects them from other groups. Neither restriction exists in 0.1.0.
+
+## Breaking a World Block
+
+Breaking a World Block is not a death: everyone of your group inside that world is sent out unharmed, and you get a Cracked Doll that puts the block back (see [Core loop](Core-Loop#world-block)).

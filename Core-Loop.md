@@ -1,0 +1,72 @@
+# Core loop
+
+Matriochka repeats one loop ten times: make a Seed, hatch a world, survive its rule, beat its boss, take its core. This page explains each piece and the exact rules the code applies.
+
+## The loop
+
+1. Gather the ingredients of the next Seed.
+2. Craft the Seed at the Matrix Workbench. The recipe stays hidden until your group has beaten the previous boss.
+3. Till World Soil of the previous world, plant the Seed and give it its condition.
+4. Enter the World Block and discover the world's rule.
+5. Build the world's station and gear, explore its structures.
+6. Beat the boss in the arena. It drops its core and World Soil for the next Seed.
+
+## Seeds
+
+| Seed | Ingredients (Matrix Workbench) | Plant on | Hatching condition |
+| --- | --- | --- | --- |
+| World 1 | 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla) | World Soil 0 | Water (any water block) within 4 blocks horizontally and 1 block vertically of the seed. |
+| World 2 | 1 Queen Core, 8 Sporite, 16 Spores | World Soil 1 | Lava, a magma block or a campfire within 3 blocks horizontally and 1 block vertically. |
+| World 3 | 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock | World Soil 2 | A redstone signal powering the seed or the World Soil under it. |
+| World 4 | 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment | World Soil 3 | The open sky directly above the seed. |
+| World 5 | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal | World Soil 4 | Darkness: the light level at the seed must be 3 or lower. |
+| World 6 | 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment | World Soil 5 | Height: the seed must be at y 100 or higher. |
+| World 7 | 1 Double Core, 8 Unstable Alloy, 4 Inverted Crystal | World Soil 6 | Water within 4 blocks horizontally and 1 block vertically, as for World 1. |
+| World 8 | 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt | World Soil 7 | Dawn or dusk on the overworld clock: time 22500 to 1500, or 11500 to 13500. |
+| World 9 | 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment | World Soil 8 | A redstone signal powering the seed or the World Soil under it, as for World 3. |
+| World 10 | 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll | World Soil 9 | No condition. The seed hatches on its own. |
+
+Planting is checked by the server: the soil must be the right one, tilled, with air above it, and your group must have defeated the boss of the previous world (the Block Guardian for World 1). A Seed received from someone in another group cannot be planted unless your group has the same progression.
+
+## World Soil
+
+- There is one World Soil per world, numbered 0 to 9. World Soil 0 comes from the Block Guardian; World Soil n comes from the World n boss (4 per kill).
+- It can also be crafted at the Matrix Workbench once the matching boss is beaten: 4 Dirt and 1 Bone Meal (Soil 0) or 1 Spores (Soils 1 to 9) give 4 soil.
+- Till it with any hoe. Tilled soil goes back to normal if a block other than a Seed is placed on it, or if something lands on it from a fall of more than 1 block.
+- The World n Seed only grows on World Soil n - 1. The wrong soil gives the message "This Seed needs tilled World Soil n".
+
+## Hatching
+
+- While the condition is met, the planted seed builds up progress, one step per tick. It needs 200 steps (10 seconds). Progress pauses, but is not lost, when the condition stops; smoke puffs show that it is waiting.
+- If the soil under it stops being tilled World Soil, the seed pops back out as an item.
+- At 200 steps the seed turns into a World Block owned by the player who planted it, the soil under it is untilled, and a short ritual of particles and sounds plays.
+
+## World Block
+
+- Use it to enter its world. Only members of the owner's group (and creative players) can enter.
+- It has a huge blast resistance and cannot be pushed by pistons, but it can be mined.
+- Breaking it expels every member of the breaker's group who is inside that world, without harm, and drops a **Cracked Doll** tied to that world and owner.
+- Right-click a block face with the Cracked Doll to put the World Block back anywhere, with no soil needed. The world inside is unchanged.
+- Every World Block of a given number leads to the same place for your group, so re-crafting a Seed reopens the same world.
+
+## Parcels
+
+Each world is a fixed dimension shared by all groups. Every group gets its own 3000 x 3000 block parcel in each world; parcels are 13000 blocks apart along the X axis. Walking past the edge of your parcel pushes you back with the message "The edge of your parcel. The doll holds you back."
+
+## Threshold and arena
+
+- The first time a group enters a world, the mod builds a 7 x 7 platform of Lacquer Blocks and Painted Wood with a Threshold in the middle and four lanterns. Roofed worlds (3 and 5) get a ceiling; it is built at y 48 there, and at y 151 or above in World 7.
+- The boss arena is built at the same time, 160 blocks south (positive Z) of the Threshold: a round floor of radius 18 made of the world's stone, eight pillars topped with lanterns and the Arena Altar in the middle. A line of lantern posts leads to it in the open worlds (not in worlds 3, 4, 5 and 7).
+- Use the Threshold to leave. You return to the World Block you entered from.
+
+## Return Thread
+
+Crafted at the Matrix Workbench (2 Wool Thread and 1 Ender Pearl give 2), or bought from the Doll Peddler. Right-click it inside a world to go back to your World Block from anywhere. It is consumed.
+
+## Cracked Doll
+
+See [World Block](#world-block) above. Note: in 0.1.0 the Cracked Doll can only be placed while `progressionGates` is enabled in the config, because its placement shares the same event hook (see [Roadmap](Roadmap)).
+
+## Cores
+
+Each boss drops one core. The core is the key ingredient of the next Seed; the World 10 core is only a trophy. Cores cannot be purified or devoured at the Soul Altar.

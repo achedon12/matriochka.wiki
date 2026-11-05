@@ -1,0 +1,164 @@
+# World 5: Lightless Deep
+
+Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You open it with the World 5 Seed, made from the core of the World 4 boss (Storm King).
+
+## At a glance
+
+| | |
+| --- | --- |
+| Tier | Mastery |
+| Rule | Noise |
+| Station | Dark Altar |
+| Boss | Light Eater (1661 health, 24.9 damage) |
+| Core | Light Eater Core |
+| People | Silent One |
+| Seed | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal |
+
+## Opening the world
+
+- **Seed recipe** (Matrix Workbench, after the World 4 boss (Storm King) is defeated): 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal.
+- **Soil:** tilled World Soil 4.
+- **Hatching condition:** Darkness: the light level at the seed must be 3 or lower.
+- **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
+
+## Terrain
+
+A roofed world with no light at all: ambient light 0, fog at 24 blocks, Umbral Stone and Umbral Moss.
+
+| Block | Type | Drops |
+| --- | --- | --- |
+| Umbral Stone | Stone (pickaxe) | itself |
+| Umbral Moss | Soft (shovel) | itself |
+| Faint Glow | Light level 13 | itself |
+| Diamond Fragment Ore | Ore (pickaxe, correct tool needed) | Diamond Fragment |
+
+## The rule: Noise
+
+The noise gauge goes from 0 to 100 and is updated once per second.
+
+- **Sprinting:** +4 per second. **Walking:** +0.6. **Standing still:** -1.5. **Sneaking:** -3.
+- **At 50 or more,** every Matriochka creature within 28 blocks that has no target turns on you.
+- **Darkness:** every 10 seconds you get Darkness for 3 seconds, unless a Solar Lantern is active or you have Night Vision.
+- Blind Prowlers and Colossus Prowlers cannot target a sneaking player.
+- **Silence Balm** clears the gauge. The Mute Mushroom effect is not applied yet.
+- Survivor-class gear reduces the gain.
+
+## Creatures
+
+Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms in groups of 2 to 4, elites alone and rarer) and from spawners in combat structures. See the [Bestiary](Bestiary) for all fifty.
+
+| Creature | Health | Damage | Traits | Behavior (as coded) | Drops |
+| --- | --- | --- | --- | --- | --- |
+| Blind Prowler | 86 | 14.5 | - | Cannot pick a sneaking player as a target. Speed 0.30. | Shadow Shard (60%) |
+| Glow Devourer | 73 | 8.3 | - | Every 2 s breaks torches, soul torches and lanterns within 4 blocks, and gives you Darkness (5 s) within 8 blocks. | Shadow Shard (60%) |
+| Echo | 53 | 10.4 | - | Every 6 s plays a player-hurt sound to lure you. | Diamond Fragment (60%) |
+| Eyeless Watcher | 100 | 12.4 | - | Frozen while you sneak or stand still. Moves and strikes as soon as you move normally. | Diamond Fragment (60%) |
+| Shadow Mother | 146 | 14.5 | elite, nesting | Plain melee attacker. Nesting: on death splits into 2 smaller copies (60% size, 40% health, 30% faster) that drop nothing. | Shadow Shard (100%, 1-2) |
+
+## Items
+
+| Item | Kind | Rarity (souls) | Effect |
+| --- | --- | --- | --- |
+| Shadow Shard | resource | rare (10) | Base of World 5 gear. |
+| Diamond Fragment | gem | epic (30) | 4 fragments make 1 diamond. In code: 4 fragments make 1 Diamond at the Dark Altar. |
+| Solar Lantern | lantern | epic (30) | 20 minutes of light. In code: Right-click: 20 minutes of Night Vision and protection from the World 5 darkness pulses. 60 s cooldown, not consumed. |
+| Sonar | sonar | rare (10) | Reveals nearby creatures. In code: Right-click: every creature within 32 blocks glows for 8 s. 10 s cooldown. |
+| Silence Balm | consumable | common (1) | Clears your noise. In code: Right-click: noise -100. |
+| Shadow Blade | weapon | epic (30) | Sword-type weapon, about 16 attack damage. Gets a random class when crafted. |
+| Nocturnal Helmet | armor | epic (30) | 4 armor, 1.5 toughness, +1 max health |
+| Nocturnal Chestplate | armor | epic (30) | 8 armor, 1.5 toughness, +2 max health |
+| Nocturnal Leggings | armor | epic (30) | 5 armor, 1.5 toughness, +2 max health |
+| Nocturnal Boots | armor | epic (30) | 3 armor, 1.5 toughness, +1 max health |
+| Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. In code: Food: 6 hunger, 0.8 saturation, always edible. The special effect is not applied yet. |
+
+The World 5 Seed and the Hidden Doll 5 are listed on the [Items](Items) page.
+
+## Station: Dark Altar
+
+Works only in complete darkness. Crafted at the Matrix Workbench from 4 Obsidian (vanilla), 4 Celestial Crystal, 2 Storm Essence (World 4 boss defeated).
+
+**How it works:** Works only in complete darkness: the light level above the altar must be 0.
+
+| Output | Ingredients | Unlocked |
+| --- | --- | --- |
+| Solar Lantern | 4 Storm Essence, 1 Lantern (vanilla), 2 Gold Ingot (vanilla) | Always |
+| Sonar | 4 Shadow Shard, 2 Amethyst Shard (vanilla) | Always |
+| Silence Balm x3 | 1 Shadow Shard, 1 Honey Bottle (vanilla) | Always |
+| Diamond (vanilla) | 4 Diamond Fragment | Always |
+| Mute Mushroom x2 | 2 Brown Mushroom (vanilla), 1 Shadow Shard | Always |
+| Shadow Blade | 8 Shadow Shard, 1 Stick (vanilla) | Always |
+| Nocturnal Helmet | 5 Shadow Shard | Always |
+| Nocturnal Chestplate | 8 Shadow Shard | Always |
+| Nocturnal Leggings | 7 Shadow Shard | Always |
+| Nocturnal Boots | 4 Shadow Shard | Always |
+
+Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
+
+## Boss: Light Eater
+
+1661 health, 24.9 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Light Eater Core, 4 World Soil 5, and every player within 64 blocks gets 100 souls and credit for the kill.
+
+| Attack | What the code does |
+| --- | --- |
+| Light: Claw in the Dark | Frontal strike: 60% damage within 3.2 blocks. |
+| Medium: Lights Out | Lights out: Darkness for 8 seconds within 24 blocks, and breaks torches and lanterns within 10 blocks. |
+| Signature: Silent Charge | Silent charge: dashes at you, 90% damage within 2.5 blocks of you. |
+| Final phase: Track it by sound only | Phase change only. |
+
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+
+## Structures
+
+Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+
+| Structure | Role | Size | Rarity | Layout | Frequency | Contents |
+| --- | --- | --- | --- | --- | --- | --- |
+| Prowler Nest | combat | medium | common | nest | about one per 18 x 18 chunks | a mob spawner (a regular creature of the world) and a loot chest |
+| Echo Cemetery | combat | medium | common | crypt | about one per 18 x 18 chunks | a mob spawner (a regular creature of the world) and a loot chest |
+| Black Cathedral | combat | large | rare | cathedral | about one per 42 x 42 chunks | a mob spawner (a regular creature of the world) and a loot chest |
+| Dark Tower | exploration | medium | common | tower | about one per 18 x 18 chunks | two loot chests |
+| Bottomless Mine | exploration | large | rare | mine | about one per 42 x 42 chunks | two loot chests |
+| Light Well | exploration | medium | rare | well | about one per 34 x 34 chunks | two loot chests |
+| Blind Sanctuary | story | medium | unique | shrine | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
+| Fresco Gallery | story | medium | unique | library | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
+| Silent Village | utility | large | rare | village | about one per 42 x 42 chunks | a member of the world's people |
+| Artisan's Shelter | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+
+## People: Silent One
+
+A guide and a night keeper who speak in signs, never aloud. They spawn naturally in small numbers and one stands in every utility structure of the world. Prices drop by 10% at karma +25 and rise by 10% at karma -25; at karma -50 or lower they refuse to trade one time in three (see [Souls and karma](Souls-and-Karma)).
+
+| They want | They give |
+| --- | --- |
+| Shadow Shard x2 | Silence Balm x3 |
+| Torch x16 | Mute Mushroom x2 |
+
+## Quests
+
+Available once World 5 is open (that is, once the World 4 boss (Storm King) is defeated). See [Quests](Quests).
+
+| Quest | Type | Description | Objective as coded | Reward |
+| --- | --- | --- | --- | --- |
+| A Lasting Light | Guide | Craft a Solar Lantern. | Craft Solar Lantern | 16 Silence Balm |
+| Hear the Danger | Guide | Spot 3 mobs with the sonar. | Use Sonar 3 time(s) | 30 souls |
+| The Signs | People | Learn 5 signs of the Silent Ones. | Carry 5 Shadow Shard (counted from your inventory, not taken) | 30 souls |
+| The Night Light | People | Escort the keeper (6 Glow Devourers). | Kill 6 Glow Devourer | Title: Glow |
+| The Last Fire | Karma | Relight the village (+5) or steal its flame (-5). | Choose Help (+5 karma) or Betray (-5 karma) in the Journal | 50 souls |
+| Pitch Black | Challenge | Defeat a Shadow Mother. | Kill 1 Shadow Mother | Title: Closed Eyes |
+
+## Achievements
+
+| Achievement | Type | Description | How it unlocks in the code | Reward |
+| --- | --- | --- | --- | --- |
+| Pitch Darkness | progress | Open World 5. | Enter World 5. | 5 souls |
+| A Glimmer | progress | Craft a Solar Lantern. | Have Solar Lantern in your inventory. | 5 souls |
+| End of the Feast | progress | Defeat the Light Eater. | Land the killing blow on Light Eater. | 5 souls |
+| First Glint | explore | Find a diamond fragment. | Have Diamond Fragment in your inventory. | 10 souls |
+| Groping Around | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
+| Written in the Dark | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. Not reachable yet: see [Achievements](Achievements). | 10 souls |
+| Total Silence | combat | Kill a Blind Prowler without being spotted. | Not granted by the code yet. | - |
+| Flameless | combat | Beat the Eater without artificial light. | Not granted by the code yet. | - |
+| It Was You | hidden | Get lured by an Echo. | Stand within 4 blocks of an Echo when it mimics a sound. | - |
+| Shadow Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 5 in your inventory. | - |
+
+Previous: [World 4](World-4) · Next: [World 6](World-6)
