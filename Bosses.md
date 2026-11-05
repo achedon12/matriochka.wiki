@@ -200,3 +200,91 @@ World 10 · 14894 health · 61.9 damage · summoned at the Arena Altar of [World
 | Medium: Shell Attack | The medium attack of the world its current shell copies. |
 | Signature: Shell Attack | The signature attack of the world its current shell copies. |
 | Final phase: A tiny final form | Ten shells: at 90%, 80% ... 10% of its health a shell breaks and it switches to the attacks (and timings) of the next world, from World 1 up to World 9. |
+
+## How to meet each boss
+
+Two ways: altar bosses are summoned at the arena altar with their offering, lair bosses sleep in their own lair and wake when you walk up to the lair heart. Arenas and lairs sit 160 blocks south of each world's Threshold.
+
+### Block Guardian (altar boss, The Guardian's Sanctuary)
+
+1. Follow your Scroll's sketch to the Guardian's Sanctuary on the Surface.
+2. Use the sanctuary altar: the Block Guardian rises. No offering needed.
+3. Sneak while using the altar to fight it again.
+
+### Spore Queen (lair boss, The Hive)
+
+1. Walk 160 blocks south of the Threshold to its lair gate.
+2. Come within 10 blocks of the lair heart at the centre of the chamber.
+3. It wakes after a three-second tremor. Beat it and the treasure alcove opens: three chests of the world's best loot.
+4. The heart wakes again ten minutes later, for a second fight.
+
+### Ash Titan (lair boss, The Forge-Hall)
+
+1. Walk 160 blocks south of the Threshold to its lair gate.
+2. Come within 10 blocks of the lair heart at the centre of the chamber.
+3. It wakes after a three-second tremor. Beat it and the treasure alcove opens: three chests of the world's best loot.
+4. The heart wakes again ten minutes later, for a second fight.
+
+### Grand Jailer (altar boss, The arena altar)
+
+1. Craft a Sealed Shackle at the Jailer's Table.
+2. Walk 160 blocks south of the Threshold to the arena.
+3. Hold the offering and use the altar on its dais: a three-second ritual summons the boss.
+4. Every fight, the first and the next ones, costs one offering.
+
+Offering: **Sealed Shackle**, made at the Jailer's Table from 6 Sealed Fragment, 1 Dungeon Key, 2 Iron Chain.
+
+### Storm King (altar boss, The arena altar)
+
+1. Craft a Storm Censer at the Lightning Forge.
+2. Walk 160 blocks south of the Threshold to the arena.
+3. Hold the offering and use the altar on its dais: a three-second ritual summons the boss.
+4. Every fight, the first and the next ones, costs one offering.
+
+Offering: **Storm Censer**, made at the Lightning Forge from 4 Storm Essence, 2 Celestial Crystal, 2 Ray Membrane.
+
+### Light Eater (lair boss, The Lightless Pit)
+
+1. Walk 160 blocks south of the Threshold to its lair gate.
+2. Come within 10 blocks of the lair heart at the centre of the chamber.
+3. It wakes after a three-second tremor. Beat it and the treasure alcove opens: three chests of the world's best loot.
+4. The heart wakes again ten minutes later, for a second fight.
+
+### Your Double (lair boss, The Hall of Mirrors)
+
+1. Walk 160 blocks south of the Threshold to its lair gate.
+2. Come within 10 blocks of the lair heart at the centre of the chamber.
+3. It wakes after a three-second tremor. Beat it and the treasure alcove opens: three chests of the world's best loot.
+4. The heart wakes again ten minutes later, for a second fight.
+
+### Pressure Leviathan (lair boss, The Sunken Trench Temple)
+
+1. Walk 160 blocks south of the Threshold to its lair gate.
+2. Come within 10 blocks of the lair heart at the centre of the chamber.
+3. It wakes after a three-second tremor. Beat it and the treasure alcove opens: three chests of the world's best loot.
+4. The heart wakes again ten minutes later, for a second fight.
+
+### Master of Seasons (altar boss, The arena altar)
+
+1. Craft a Wreath of Seasons at the Time Workshop.
+2. Walk 160 blocks south of the Threshold to the arena.
+3. Hold the offering and use the altar on its dais: a three-second ritual summons the boss.
+4. Every fight, the first and the next ones, costs one offering.
+
+Offering: **Wreath of Seasons**, made at the Time Workshop from 2 Season Fragment, 6 Temporal Sand, 1 Season Preserve.
+
+### Heart of the Terrain (lair boss, The Living Cavern)
+
+1. Walk 160 blocks south of the Threshold to its lair gate.
+2. Come within 10 blocks of the lair heart at the centre of the chamber.
+3. It wakes after a three-second tremor. Beat it and the treasure alcove opens: three chests of the world's best loot.
+4. The heart wakes again ten minutes later, for a second fight.
+
+### The Unfinished (altar boss, The arena altar)
+
+1. Craft a Unfinished Effigy at the Final Loom.
+2. Walk 160 blocks south of the Threshold to the arena.
+3. Hold the offering and use the altar on its dais: a three-second ritual summons the boss.
+4. Every fight, the first and the next ones, costs one offering.
+
+Offering: **Unfinished Effigy**, made at the Final Loom from 6 Artisan's Thread, 1 Artisan's Shard, 4 Wool Thread.
