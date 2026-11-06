@@ -31,7 +31,7 @@ Health and damage values already include the world multipliers (see [Difficulty 
 Each boss has three attacks, a light one, a medium one and a signature one, and cycles through three states.
 
 1. **Chase.** The boss walks (or flies, or swims) toward its target and picks an attack when one is off cooldown, after at least half a second of chasing.
-2. **Telegraph.** It stops, plays its charge or strike animation and a world-specific sound, and the attack name appears above your hotbar (gold for medium, red for the signature). For medium and signature attacks a ring of particles marks the area it aimed at (radius 3, or 5 for the signature, with flames).
+2. **Telegraph.** It stops, plays the attack's own windup animation (each one shows what is coming, see [Boss attacks](Boss-Attacks)) and a world-specific sound, and the attack name appears above your hotbar (gold for medium, red for the signature). For medium and signature attacks a ring of particles marks the area it aimed at (radius 3, or 5 for the signature, with flames).
 3. **Execution.** The attack fires. The aim point is locked when the telegraph starts, so moving away during the telegraph is the main way to dodge.
 4. **Opening.** After a medium or signature attack the boss rests. During this window it takes **150%** damage; the rest of the time it takes only **75%**. Light attacks have no opening.
 
@@ -53,7 +53,17 @@ The telegraph and opening lengths depend on the world tier.
 | 4 to 6 | 20 ticks (1 s) | 40 ticks | 10 ticks | 50 ticks | 25 ticks |
 | 7 to 9 | 15 ticks | 30 ticks | 7 ticks | 40 ticks | 20 ticks |
 
-The Unfinished uses the timings of the world its current shell copies, so the shortest tier (12-tick telegraph, 30-tick opening) defined in the code is never used.
+The Unfinished borrows the attacks of the world its current shell copies but always keeps the shortest tier, World 10 (12-tick telegraph, 30-tick opening), on every shell: the final fight tests everything at the fastest pace. A World Block shaken from outside to help makes a boss stagger and stay open for 3 seconds (see [Effects between the scales](Effects-Between-the-Scales#shaking-the-block-on-purpose)).
+
+## Animations and cinematics
+
+- **Every attack has its own animation**: a windup held during the telegraph (the Guardian heaves a torn block overhead, the Queen's egg sac swells, the Titan lifts its hammer, the Jailer spreads its arms like walls, the Light Eater sinks low to stalk...), the strike, then a spent pose that lasts exactly as long as the opening. Each boss also has its own phase change (the Guardian rebuilds itself, the Queen folds into her cocoon, the Jailer turns its key, the Unfinished paints a new face) and its own fall, which plays out for two seconds. Shots and contact sheets of all of them: [Boss attacks](Boss-Attacks).
+- **Introduction.** When a boss wakes, letterbox bars slide in, the camera turns toward it with a slow push-in and a framed title card shows its name and title. The fight does not wait for it.
+- **Attack subtitles.** While a boss winds up, the attack's name shows in large letters on a lacquer cartouche, red for the signature, with a line that shrinks until it lands.
+- **Phase break.** A freeze-frame flash and the shell's number; heavy blows shake the camera.
+- **World particles.** Attacks spray their world's particles where they land and around their warning ring.
+- All of these can be softened or turned off in the [comfort options](Accessibility). The bosses of the [Trials](Trials) skip the introduction.
+- Bosses are not hurt by their own toxic cloud, nor struck by the lightning they call down (a player's lightning still hits them). The Jailer's floor cage only closes on the fighters, not on spectators or creative players watching.
 
 ## Phases
 
@@ -69,7 +79,7 @@ When a boss dies, every player within 64 blocks:
 - marks the boss as defeated for their group (this unlocks the next Seed, recipes and gates);
 - gets 100 souls and the kill for quests;
 - gets one Doll of Life layer back, and one extra maximum layer after the bosses of worlds 1, 5 and 8 (see [Doll of Life and death](Doll-of-Life-and-Death));
-- gets 2 Shell Shards, the material of class upgrades;
+- gets 3 Shell Shards, the material of class upgrades and of the last [talents](Talents) of each branch;
 - reads the boss's revelation line in chat.
 
 The boss drops its core and 4 World Soil of its world (World 10 drops no soil). The Block Guardian drops a Matrix Workbench and 4 World Soil 0 instead, and turns every Artisan's Scroll it finds in nearby inventories into the Journal. The World 9 boss also drops the Key of the Last Doll. Each boss gives 200 experience.
@@ -202,7 +212,7 @@ World 10 · 14894 health · 61.9 damage · summoned at the Arena Altar of [World
 | Light: Shell Attack | Frontal strike: 60% damage within 3.2 blocks. |
 | Medium: Shell Attack | The medium attack of the world its current shell copies. |
 | Signature: Shell Attack | The signature attack of the world its current shell copies. |
-| Final phase: A tiny final form | Ten shells: at 90%, 80% ... 10% of its health a shell breaks and it switches to the attacks (and timings) of the next world, from World 1 up to World 9. |
+| Final phase: A tiny final form | Ten shells: at 90%, 80% ... 10% of its health a shell breaks and it switches to the attacks of the next world, from World 1 up to World 9, always on the shortest timings. |
 
 ## Mutations
 
