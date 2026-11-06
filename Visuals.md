@@ -1,0 +1,124 @@
+# Visuals
+
+Matriochka paints all of its art in code, so it stays consistent and can be regenerated at any size. This page covers the hand-painted textures, the light and fog of every world, the particles, the optional HD pack and shader packs.
+
+## Hand-painted textures
+
+The items and blocks you look at most are drawn by `tools/craft.py` in the vanilla style: a dark outline taken from the colour it closes, three or four tones lit from the top left, shadows that lean toward violet-blue and highlights that lean toward warm yellow, and a few highlights where the form faces the light.
+
+Each world has its palette, and its objects share it: a lacquer body, a painted second colour, a light colour and a small glyph.
+
+| World | Palette | Glyph |
+| --- | --- | --- |
+| Surface | Red lacquer, gold leaf | A bouquet of berries |
+| 1 | Jungle green, toxic violet, acid green | A toadstool |
+| 2 | Charcoal, molten orange | A flame |
+| 3 | Slate, steel, cold blue | A keyhole plate |
+| 4 | Sky blue, cloud white, storm yellow | A lightning bolt |
+| 5 | Midnight, black, deep blue | An open eye |
+| 6 | Magenta, teal, pearl white | Two mirrored triangles |
+| 7 | Deep sea, turquoise, foam | Bubbles over a wave |
+| 8 | Ochre, burnt orange, frost | A leaf |
+| 9 | Rust, clay, ember | A heart of stone |
+| 10 | Workshop red, thread blue, gold | A thread spool |
+| 0 | Dark red lacquer, gold, ivory | The Artisan's star |
+
+What is hand-painted:
+
+- **The dolls**: the ten hidden dolls (each in its world's lacquer and glyph, and taller the further out it sits in the nest), the Nested Dolls (an opened doll with the next one inside), the Whole Matryoshka, the Life, Chance, Cracked and Refuge Dolls.
+- **The eleven cores**: a lacquered shell in the world's colour, caged in gold, its heart glowing through a window.
+- **The ten Seeds**: a lacquered kernel with the world's painted bands, set in a gold cup, sprouting.
+- **The gear**: every armor piece of the ten sets, with its own detail (chitin plates, glowing thermal seams, jailer rivets, a celestial star, nocturnal glints, a mirror band, diving portholes, season leaves, living rock cracks, artisan gold), and the ten world weapons.
+- **The four snorkel helmets**: salt, nacre, cobalt and pearl.
+- **Writings and offerings**: the Artisan's Scroll, the Blank Scroll, the Journal, the Journal Page, the Sealed Shackle, the Storm Censer, the Wreath of Seasons and the Unfinished Effigy.
+- **Blocks**: the ten World Soils and their tilled tops, the World Block, the Threshold, and every face of the thirteen stations (a painted wooden frame with a gold fillet around the world's enamel, the station's emblem on the sides and its work surface on top).
+
+Preview sheets, upscaled with a vanilla item for scale (`python3 tools/texsheets.py` rebuilds them), at 16 x 16 and, for the HD pack, 32 x 32:
+
+[[images/textures/dolls_16.png|alt=The dolls at 16 x 16]]
+[[images/textures/cores_16.png|alt=The eleven cores]]
+[[images/textures/seeds_16.png|alt=The ten Seeds]]
+[[images/textures/armor_16.png|alt=The armor sets]]
+[[images/textures/weapons_16.png|alt=The world weapons]]
+[[images/textures/snorkels_16.png|alt=The snorkel helmets]]
+[[images/textures/writings_offerings_16.png|alt=Writings and offerings]]
+[[images/textures/soils_16.png|alt=The World Soils]]
+[[images/textures/blocks_16.png|alt=The World Block and the Threshold]]
+[[images/textures/stations_16.png|alt=The thirteen stations]]
+
+The same sheets at 32 x 32: [dolls](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/dolls_32.png), [cores](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/cores_32.png), [Seeds](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/seeds_32.png), [armor](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/armor_32.png), [weapons](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/weapons_32.png), [snorkels](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/snorkels_32.png), [writings and offerings](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/writings_offerings_32.png), [soils](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/soils_32.png), [blocks](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/blocks_32.png), [stations](https://raw.githubusercontent.com/wiki/achedon12/matriochka/images/textures/stations_32.png).
+
+In game, the painted items on an item frame wall and in the inventory:
+
+[[images/visuals/frames.jpg|alt=Painted items in item frames]]
+[[images/visuals/inventory.jpg|alt=Painted items in the inventory]]
+
+## Glowing faces
+
+The lit parts of the stations (the vat's brew, the foundry's fire, the forge's bolt, the dark altar's eye, the press's gauge, the anchor's cracks, the jailer's keyhole, the soul altar's flame) and the Threshold's doorway sit on an emissive overlay, the way vanilla draws the firefly bush and the eyeblossom: they stay bright in the dark.
+
+[[images/visuals/stations.jpg|alt=The stations by day]]
+[[images/visuals/stations_night.jpg|alt=The stations by night, their lit faces glowing]]
+
+## Light, fog and particles of each world
+
+Every world sets its own fog, sky, clouds, light tint and floating particles (`tools/atmosphere.py`):
+
+| World | Atmosphere |
+| --- | --- |
+| 1 | Spore haze: green-gold fog closing in at 90 blocks, filtered green sunlight, spores drifting everywhere |
+| 2 | Heat: orange haze, hot light, embers and ash falling |
+| 3 | Cold stone: a dark blue-grey fog, opening from 12 to 110 blocks and darker than the stone, so the halls read at a corridor's length; white-blue lamplight, cold dust settling, the odd glint of a chain |
+| 4 | Storm sky: slate sky, low dark clouds, grey-blue light, sparks crackling in the air |
+| 5 | Near black: the fog closes in from 4 blocks and is total by 30, so a lantern still reads across a cavern; lights look cold, rare motes and shadow wisps |
+| 6 | Inverted pastel: a mint sky over pink fog, lilac clouds, mirror shards falling upward |
+| 7 | Deep blue water fog closing in at 40 blocks, bubbles rising everywhere |
+| 8 | The light changes with the season every two minutes: pink with petals in spring, golden with pollen in summer, amber with falling leaves in autumn, blue with snow in winter |
+| 9 | Rust haze: red-brown dust in the air, grit falling off the moving ground |
+| 10 | Warm workshop light, honey haze, wool fluff and thread scraps floating down |
+| 0 | A warm red dusk: the lacquer carries its own light, the haze opens from 12 to 112 blocks, lantern light and gold dust in the air |
+
+[[images/visuals/world_1.jpg|alt=World 1, spore haze]]
+[[images/visuals/world_2.jpg|alt=World 2, heat and embers]]
+[[images/visuals/world_3.jpg|alt=World 3, cold stone]]
+[[images/visuals/world_4.jpg|alt=World 4, storm sky]]
+[[images/visuals/world_5.jpg|alt=World 5, near black]]
+[[images/visuals/world_6.jpg|alt=World 6, inverted pastel]]
+[[images/visuals/world_7.jpg|alt=World 7, deep blue water]]
+[[images/visuals/world_8.jpg|alt=World 8 in spring]]
+[[images/visuals/world_8_season_1.jpg|alt=World 8 in summer]]
+[[images/visuals/world_8_season_2.jpg|alt=World 8 in autumn]]
+[[images/visuals/world_8_season_3.jpg|alt=World 8 in winter]]
+[[images/visuals/world_9.jpg|alt=World 9, rust haze]]
+[[images/visuals/world_10.jpg|alt=World 10, workshop light]]
+[[images/visuals/world_0.jpg|alt=World 0, red dusk]]
+[[images/visuals/world_0_cavern.jpg|alt=World 0, a corridor of the prisons]]
+
+Shots in order: worlds 1 to 7, World 8 in its four seasons, World 9, World 10, then World 0 twice.
+
+## Particles
+
+Eighteen particles of the mod's own, painted like the textures: spores, embers, cold dust, chain glints, lightning sparks, shadow wisps, deep motes, mirror shards, bubbles, petals, pollen, autumn leaves, snowflakes, grit, rust motes, thread scraps, fluff and gold dust. The glowing ones are drawn at full brightness.
+
+[[images/visuals/particles.jpg|alt=The eighteen particles, over a light and a dark background]]
+
+They float in the worlds, mark where a boss attack will land, burst when it lands (World 8's follow the season), and many creature attacks use them (the Sporeling's nip, the Dead Smith's sparks, the Jailer's shackle, the Storm Bird's static, the Broken Mirror's splinters, the Walking Column's rubble...).
+
+## Matriochka HD
+
+An optional resource pack with the same hand-painted textures at twice the size: 32 x 32 items and blocks, 16 x 16 particles. Download `matriochka-hd-<version>.zip` from the release, put it in `resourcepacks` and enable it above the mod. To build it yourself: `python3 tools/hdpack.py` writes `build/matriochka-hd-<version>.zip`.
+
+## Shader packs
+
+Iris exists for 26.3 (Iris 1.11.7 for Fabric 26.3, which needs Sodium). Matriochka adds no shader code of its own and uses only vanilla mechanisms for light, so it works with shader packs:
+
+- the glowing station faces and the Threshold use vanilla emissive model elements (`light_emission`), which Iris and shader packs read as block light;
+- glowing particles use the full-brightness light value, as the vanilla end rod and glow particles do;
+- the glow of the creatures and bosses goes through GeckoLib's glow layer (how it looks depends on GeckoLib's own Iris support);
+- fog, sky and light come from the world's environment attributes, which shader packs may replace with their own sky and fog.
+
+Shader packs that tag emissive blocks by name (`block.properties`) do not know the mod's blocks, so those blocks glow by their light level and emissive faces only. This has not been tested in game with every shader pack.
+
+## Checking it in game
+
+`./gradlew runClientGameTest -Pvisuals` enters every world and photographs its atmosphere (and World 8 in each season), places the stations by day and by night, hangs the painted items on an item frame wall and in the inventory, and sprays every new particle. The shots land in `run/screenshots` as `vis_*.png`.

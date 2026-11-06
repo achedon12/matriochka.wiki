@@ -7,12 +7,14 @@
 - [Doll of Life and death](Doll-of-Life-and-Death)
 - [Souls and karma](Souls-and-Karma)
 - [Equipment classes](Equipment-Classes)
+- [Talents](Talents)
 - [Nesting systems](Nesting-Systems)
 - [Refuge Doll](Refuge-Doll)
 - [The Artisan's Journal](Artisans-Journal)
 - [World variants and mutations](World-Variants-and-Mutations)
 - [Effects between the scales](Effects-Between-the-Scales)
 - [Multiplayer and groups](Multiplayer-and-Groups)
+- [World events](World-Events)
 
 **Worlds**
 - [1. Toxic Jungle](World-1)
@@ -30,19 +32,31 @@
 **After the last boss**
 - [Hidden Dolls](Hidden-Dolls)
 - [Endings and the New Cycle](Endings-and-New-Cycle)
+- [Trials](Trials)
 
 **Reference**
 - [Bosses](Bosses)
+- [Boss attacks](Boss-Attacks)
 - [Bestiary](Bestiary)
 - [Creature attacks](Creature-Movesets)
 - [Items](Items)
+- [New gear](New-Gear)
 - [Blocks and stations](Blocks-and-Stations)
 - [Structures](Structures)
+- [New structures](New-Structures)
 - [Quests](Quests)
 - [Achievements](Achievements)
 - [Difficulty formulas](Difficulty-Formulas)
+- [Balance](Balance)
 - [Sounds and music](Sounds)
+- [Visuals](Visuals)
 - [Lore](Lore)
+
+**Setting up**
+- [Matriochka Pack](Modpack)
+- [Compatibility](Compatibility)
+- [Accessibility and comfort](Accessibility)
+- [Translations](Translations)
 
 **Server and development**
 - [Commands](Commands)
