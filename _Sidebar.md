@@ -33,6 +33,7 @@
 - [Hidden Dolls](Hidden-Dolls)
 - [Endings and the New Cycle](Endings-and-New-Cycle)
 - [Trials](Trials)
+- [Trading stall and cycle recap](Trading-Stall-and-Cycle-Recap)
 
 **Reference**
 - [Bosses](Bosses)
