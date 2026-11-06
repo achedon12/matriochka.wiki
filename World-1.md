@@ -14,6 +14,10 @@ Toxic Jungle is world 1 of 10, in the learning tier. Its rule is **Toxin**. You 
 | People | Gatherer |
 | Seed | 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla) |
 | [Variants](World-Variants-and-Mutations) | Withered Jungle (calm), Overgrown Jungle (wild) |
+| Atmosphere | Spore haze: green-gold fog closing in at 90 blocks, filtered green sunlight, spores drifting everywhere |
+| [Surge](World-Events#surge) | Spore Bloom |
+| [Travelling merchant](World-Events#travelling-merchant) | Wandering Gatherer |
+| [New gear](New-Gear) | Spore Bow |
 
 ## Opening the world
 
@@ -72,6 +76,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Chitin Leggings | armor | rare (10) | 4 armor, 0.25 toughness |
 | Chitin Boots | armor | rare (10) | 3 armor, 0.25 toughness |
 | Root Broth | food | common (1) | Slows toxin for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Spore Bow | bow | rare (10) | A bow (durability 480) whose arrows burst into a cloud of poison spores where they strike. Spore Vat. See [New gear](New-Gear). |
 
 The World 1 Seed and the Hidden Doll 1 are listed on the [Items](Items) page.
 
@@ -92,6 +97,7 @@ Result depends on fermentation time. Crafted at the Matrix Workbench from 1 Caul
 | Chitin Leggings | 7 Chitin | Always |
 | Chitin Boots | 4 Chitin | Always |
 | Sporite Sword | 8 Sporite, 1 Roots | Always |
+| Spore Bow | 4 Roots, 12 Spores, 3 String (vanilla), 1 Chitin | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -106,11 +112,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Call of Sporelings | Summons 4 + 2 x phase Sporelings. |
 | Final phase: Cocoon guarded by nodes | At 33% health it summons 3 Chitin Guards; they and every other creature within 8 blocks become cocoon nodes, and the Queen takes no damage until all of them are dead. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#spore-queen).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -124,6 +130,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Purified Clearing | story | medium | unique | shrine | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | Gatherer Village | utility | large | rare | village | about one per 42 x 42 chunks | a member of the world's people |
 | Artisan's Sanctuary | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Gatherers' Caravan | utility | medium | rare | caravan | about one per 34 x 34 chunks | a member of the world's people and a common chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 10 souls each.
+- **Surge: Spore Bloom.** For two minutes the world's rule bites twice as hard. On top of it: Clouds of poison drift around you. Weather it for 15 souls.
+- **Travelling merchant: Wandering Gatherer**, for five minutes: Spore Bow for 24 Spores, Shell Shard for 6 Sporite, Chance Doll for 6 Emerald (each trade twice).
 
 ## People: Gatherer
 
@@ -159,7 +174,7 @@ Available once World 1 is open (that is, once the Block Guardian is defeated). S
 | Botanist | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Every Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Broken Shield | combat | Defeat a Chitin Guard. | Land the killing blow on Chitin Guard. | - |
-| Short of Breath | combat | Beat the Queen without a mask. | Not granted by the code yet. | - |
+| Short of Breath | combat | Beat the Queen without a mask. | Be near the Spore Queen when she dies without having worn a Filter Mask during the fight. | - |
 | Friend of Flowers | hidden | Get caught by a Snare Flower. | Get pulled 10 times by Snare Flowers. | - |
 | First Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 1 in your inventory. | - |
 

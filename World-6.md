@@ -14,6 +14,9 @@ Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You
 | People | Free Reflection |
 | Seed | 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment |
 | [Variants](World-Variants-and-Mutations) | Steady Realm (calm), Spinning Realm (wild) |
+| Atmosphere | Inverted pastel: a mint sky over pink fog, lilac clouds, mirror shards falling upward |
+| [Surge](World-Events#surge) | Gravity Storm |
+| [Travelling merchant](World-Events#travelling-merchant) | Stray Reflection |
 
 ## Opening the world
 
@@ -135,11 +138,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Gravity Flip | Gravity flip: Levitation III for 2 seconds to everyone within 16 blocks. |
 | Final phase: It adopts your play style | Phase change only. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#your-double).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -153,6 +156,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Impossible Stair | story | medium | unique | stair | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | Reflection Refuge | utility | medium | rare | village | about one per 34 x 34 chunks | a member of the world's people |
 | Floating Garden | secret | small | unique | garden | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Hanging Outpost | combat | medium | rare | outpost | about one per 34 x 34 chunks | mob spawners and a guarded loot chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 60 souls each.
+- **Surge: Gravity Storm.** For two minutes the world's rule bites twice as hard. On top of it: You are thrown up at random, then caught by slow falling (a Stabilizer protects you). Weather it for 15 souls.
+- **Travelling merchant: Stray Reflection**, for five minutes: Shell Shard for 6 Unstable Alloy, Mutated Scale for 2 Inverted Crystal, Gravity Boots for 4 Unstable Alloy (each trade twice).
 
 ## People: Free Reflection
 
@@ -187,7 +199,7 @@ Available once World 6 is open (that is, once the World 5 boss (Light Eater) is 
 | Impossible Geometry | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Reading Backwards | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Return to Sender | combat | Kill a Reflection. | Land the killing blow on Reflection. | - |
-| No Copy | combat | Beat the Double with different gear each phase. | Not granted by the code yet. | - |
+| No Copy | combat | Beat the Double with different gear each phase. | Wear a different set of weapon and armor at the end of each phase of the Double. | - |
 | Vertigo | hidden | Fall upward for 10 seconds. | Fall upward in a flipped column for 10 seconds without touching anything. | - |
 | Flipped Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 6 in your inventory. | - |
 

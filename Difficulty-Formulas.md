@@ -54,14 +54,14 @@ Each world's gear is meant to compensate for the multipliers; classes add a spec
 | World | Weapon damage | Armor | Toughness | Bonus health | Max class bonus |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | 16 | 1 | 0 | 0% |
-| 2 | 9 | 17 | 2 | 0 | +10% |
+| 2 | 9 | 17 | 2 | 0 | 0% |
 | 3 | 11 | 18 | 3 | 2 | +10% |
-| 4 | 13 | 19 | 4 | 4 | +20% |
+| 4 | 13 | 19 | 4 | 4 | +10% |
 | 5 | 16 | 20 | 6 | 6 | +20% |
-| 6 | 19 | 22 | 8 | 8 | +35% |
+| 6 | 19 | 22 | 8 | 8 | +20% |
 | 7 | 23 | 24 | 10 | 12 | +35% |
-| 8 | 28 | 26 | 12 | 16 | +50% |
+| 8 | 28 | 26 | 12 | 16 | +35% |
 | 9 | 33 | 28 | 14 | 20 | +50% |
 | 10 | 40 | 30 | 16 | 24 | +50% |
 
-The class column assumes the level cap reached after the previous world's boss (level 2 after World 2, and so on). With this table the design estimates about 3 hits to kill a reference creature in World 1, 3.5 in World 5 and 5 in World 10, while a boss strong hit takes 2 to 3.3 hits to kill a fully geared player.
+The class column is the cap a player has on arrival: it is reached after the previous world's boss, so level 2 (+10%) applies from World 3, level 3 from World 5, level 4 from World 7 and level 5 from World 9, as in the design. A Berserker weapon adds 8% of its damage plus this bonus (see [Equipment classes](Equipment-Classes)); the [Balance](Balance) report checks the result against the design's hits to kill. With this table the design estimates about 3 hits to kill a reference creature in World 1, 3.5 in World 5 and 5 in World 10, while a boss strong hit takes 2 to 3.3 hits to kill a fully geared player.

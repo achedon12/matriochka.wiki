@@ -18,7 +18,7 @@ When you take a fatal hit:
 | World 5 boss defeated | maximum layers 2 |
 | World 8 boss defeated | maximum layers 3 |
 | Any boss defeated | +1 layer, up to your maximum |
-| Soul Altar | +1 layer for 50 souls |
+| Soul Altar | +1 layer for 50 souls and 4 rare resources of the current world |
 
 - Layers belong to each player, not to the group. You must be within 64 blocks of the boss when it dies to gain the maximum layer.
 - A revival restores 50% of your health and gives Resistance V and Regeneration II for 5 seconds.
@@ -28,7 +28,24 @@ When you take a fatal hit:
 - A [New Cycle](Endings-and-New-Cycle#new-cycle) takes the layers of the doll away: they grow back with the bosses of the new cycle.
 - When the doll breaks you hear it: the shell cracks and a bell and a music box arpeggio bloom.
 
-The design also asks for 4 rare resources of the current world for an altar recharge; the code only charges 50 souls.
+## Rebuilding a layer at the Soul Altar
+
+The altar's **Rebuild a layer** button costs 50 souls and 4 rare resources of the current world, in any mix. The current world is the one you stand in; on the Surface it is the newest world your group has opened (the one after its highest boss beaten). The rare resources of a world are its rare resources, gems, ingots, dusts and threads:
+
+| World | Rare resources |
+| --- | --- |
+| 1 | Sporite, Chitin |
+| 2 | Giant Ore, Ash Ingot |
+| 3 | Sealed Fragment |
+| 4 | Storm Essence, Celestial Crystal |
+| 5 | Shadow Shard |
+| 6 | Unstable Alloy |
+| 7 | Abyssal Salt, Nacre, Abyssal Cobalt |
+| 8 | Temporal Sand |
+| 9 | Terrain Fragment |
+| 10 | Artisan's Thread |
+
+The cost sits under the button, red when you are short; its tooltip lists the resources and what you carry. The most plentiful ones are taken first. Creative players rebuild for free.
 
 ## Death chest
 

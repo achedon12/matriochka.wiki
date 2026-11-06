@@ -14,6 +14,10 @@ Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. Y
 | People | Prisoner |
 | Seed | 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock |
 | [Variants](World-Variants-and-Mutations) | Drowsy Dungeon (calm), Grinding Dungeon (wild) |
+| Atmosphere | Cold stone: a dark blue-grey fog, opening from 12 to 110 blocks and darker than the stone, so the halls read at a corridor's length; white-blue lamplight, cold dust settling, the odd glint of a chain |
+| [Surge](World-Events#surge) | Lockdown |
+| [Travelling merchant](World-Events#travelling-merchant) | Escaped Prisoner |
+| [New gear](New-Gear) | Key Chain Whip |
 
 ## Opening the world
 
@@ -109,6 +113,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Jailer Leggings | armor | rare (10) | 5 armor, 0.75 toughness, +1 max health |
 | Jailer Boots | armor | rare (10) | 3 armor, 0.75 toughness |
 | Cell Ration | food | common (1) | Long-lasting saturation. Food: 6 hunger, 0.8 saturation, always edible. |
+| Key Chain Whip | weapon | rare (10) | 9 damage, quick, 2.5 blocks more reach. Every lash slows the foe and drags it toward you (never a boss). Jailer's Table. See [New gear](New-Gear). |
 
 The World 3 Seed and the Hidden Doll 3 are listed on the [Items](Items) page.
 
@@ -131,6 +136,7 @@ Reproduce the lock pattern. Crafted at the Matrix Workbench from 1 Smithing Tabl
 | Jailer Leggings | 7 Sealed Fragment | Always |
 | Jailer Boots | 4 Sealed Fragment | Always |
 | Sealed Shackle | 6 Sealed Fragment, 1 Dungeon Key, 2 Iron Chain (vanilla) | Always |
+| Key Chain Whip | 5 Sealed Fragment, 1 Dungeon Key, 3 Iron Chain (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -145,11 +151,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Moving Walls | Cages every player within 16 blocks in iron bars. |
 | Final phase: The arena becomes a cell | Phase change only (speed up, faster cooldowns). |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#grand-jailer).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -163,6 +169,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Hall of Keys | story | medium | unique | shrine | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | Prison | utility | large | rare | cell | about one per 42 x 42 chunks | a member of the world's people |
 | Artisan's Cell | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Gaolers' Gatehouse | combat | medium | rare | bastion | about one per 34 x 34 chunks | mob spawners and a guarded loot chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 30 souls each.
+- **Surge: Lockdown.** For two minutes the world's rule bites twice as hard. On top of it: Mining Fatigue, and every five seconds the locks grind and slow you. Weather it for 15 souls.
+- **Travelling merchant: Escaped Prisoner**, for five minutes: Key Chain Whip for 10 Sealed Fragment, Shell Shard for 3 Dungeon Key, Sealed Shackle for 6 Sealed Fragment (each trade twice).
 
 ## People: Prisoner
 

@@ -93,7 +93,7 @@ These are the lines the game prints when each boss dies.
 
 ### Journal pages
 
-Each world holds five pages, fifty in total, in English and French: a site note explaining the world, a portrait of the apprentice who became its boss, an observation with a combat or survival tip, a coded page holding part of the path to World 0, and a letter to the traveller. The coded page stays in the Artisan's cipher until you carry that world's core or your group beats its boss. See [The Artisan's Journal](Artisans-Journal).
+Each world holds five pages, fifty in total, in all five languages: a site note explaining the world, a portrait of the apprentice who became its boss, an observation with a combat or survival tip, a coded page holding part of the path to World 0, and a letter to the traveller. The coded page stays in the Artisan's cipher until you carry that world's core or your group beats its boss. See [The Artisan's Journal](Artisans-Journal).
 
 ### The three endings
 

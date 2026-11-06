@@ -14,6 +14,9 @@ The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synt
 | People | Old Apprentice |
 | Seed | 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll |
 | [Variants](World-Variants-and-Mutations) | Tidy Workshop (calm), Cluttered Workshop (wild) |
+| Atmosphere | Warm workshop light, honey haze, wool fluff and thread scraps floating down |
+| [Surge](World-Events#surge) | Unravelling |
+| [Travelling merchant](World-Events#travelling-merchant) | Wandering Apprentice |
 
 ## Opening the world
 
@@ -124,11 +127,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Shell Attack | The signature attack of the world its current shell copies. |
 | Final phase: A tiny final form | Ten shells: at 90%, 80% ... 10% of its health a shell breaks and it switches to the attacks (and timings) of the next world, from World 1 up to World 9. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#the-unfinished).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -142,6 +145,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Block Gate | story | medium | unique | shrine | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | City of Giants | utility | large | rare | city | about one per 42 x 42 chunks | a member of the world's people |
 | Throne of the Creature | secret | medium | unique | throne | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Thimble Outpost | combat | large | rare | outpost | about one per 42 x 42 chunks | mob spawners and a vault chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 100 souls each.
+- **Surge: Unravelling.** For two minutes every zone's rule bites twice as hard, each with the surge of the world it copies. Weather it for 15 souls.
+- **Travelling merchant: Wandering Apprentice**, for five minutes: Shell Shard x2 for 8 Artisan's Thread, Artisan's Shard for 12 Artisan's Thread, Mutated Scale for 6 Artisan's Thread (each trade twice).
 
 ## People: Old Apprentice
 
@@ -172,11 +184,11 @@ Available once World 10 is open (that is, once the World 9 boss (Heart of the Te
 | All the Way Up | progress | Open World 10. | Enter World 10. | 5 souls |
 | Final Loom | progress | Craft an item at the Final Loom. | Have Artisan's Blade in your inventory. | 5 souls |
 | Last Thread | progress | Defeat the Unfinished. | Land the killing blow on The Unfinished. | 5 souls |
-| A Crumb | explore | Find your base, seen from the giant world. | Not granted by the code yet. | 10 souls |
+| A Crumb | explore | Find your base, seen from the giant world. | Step inside the Titanic Workbench. | 10 souls |
 | Full Workshop | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Last Letter | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
-| Ten Shells | combat | Break the 10 shells in one attempt. | Not granted by the code yet. | - |
-| All the Way | combat | Use gear from every world against the Unfinished. | Not granted by the code yet. | - |
+| Ten Shells | combat | Break the 10 shells in one attempt. | Be near the Unfinished when it dies without having died during the fight. | - |
+| All the Way | combat | Use gear from every world against the Unfinished. | Hold or wear gear from each of the ten worlds during the fight against the Unfinished. | - |
 | Every Doll | hidden | Gather the 10 hidden dolls. | Carry the 10 Hidden Dolls at the same time, or close the Whole Matryoshka. | - |
 | Set Down the Tools | hidden | Leave the work unfinished in World 0. | Reach the third ending in [World 0](World-0). | - |
 

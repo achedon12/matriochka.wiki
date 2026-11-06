@@ -1,6 +1,6 @@
 # Commands
 
-All commands live under `/matriochka`. Group commands and the karma and cycle display commands are open to everyone (some group commands only to the leader); everything else needs permission level 2 (operators, or cheats enabled in singleplayer).
+All commands live under `/matriochka`. Group commands, the trial commands and the karma and cycle display commands are open to everyone (some group commands only to the leader); everything else needs permission level 2 (operators, or cheats enabled in singleplayer).
 
 | Command | Permission | Effect |
 | --- | --- | --- |
@@ -32,6 +32,10 @@ All commands live under `/matriochka`. Group commands and the karma and cycle di
 | `/matriochka station <id>` | op | Places a station block 2 blocks in front of you and opens it |
 | `/matriochka ending <seal\|absorb\|tools>` | op | Plays an ending for you, with its lasting consequence (see [Endings and the New Cycle](Endings-and-New-Cycle)) |
 | `/matriochka cycle begin` | op | Starts your group's next cycle |
+| `/matriochka trials start <trial>` | everyone | Starts a trial (`w1` to `w10` or `gauntlet`) for you and the members of your group within 24 blocks, once you have seen an ending. See [Trials](Trials) |
+| `/matriochka trials leave` | everyone | Leaves the trial you are in |
+| `/matriochka trials top <trial>` | everyone | Shows the server's ten best groups for that trial |
+| `/matriochka event <invasion\|surge\|merchant>` | op | Starts a [world event](World-Events) where you stand, in a world |
 | `/matriochka debug` | op | Shows the current world, parcel index, gauges (toxin / heat / noise / oxygen) and doll layers |
 
 ## Boss ids

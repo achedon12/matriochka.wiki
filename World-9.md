@@ -14,6 +14,10 @@ Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**.
 | People | Anchored |
 | Seed | 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment |
 | [Variants](World-Variants-and-Mutations) | Dozing Ground (calm), Heaving Ground (wild) |
+| Atmosphere | Rust haze: red-brown dust in the air, grit falling off the moving ground |
+| [Surge](World-Events#surge) | Great Quake |
+| [Travelling merchant](World-Events#travelling-merchant) | Uprooted Anchored |
+| [New gear](New-Gear) | Quake Pick |
 
 ## Opening the world
 
@@ -102,6 +106,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Living Rock Boots | armor | legendary (100) | 4 armor, 3.5 toughness, +3 max health |
 | Key of the Last Doll | key | - | World 10 Seed. In code: Dropped by the Heart of the Terrain. Ingredient of the World 10 Seed. |
 | Anchor Bread | food | common (1) | Steady footing for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Quake Pick | tool | epic (30) | Mines a column of three (sneak for one); used on the ground, a tremor hurts, lifts and slows creatures within 6 blocks (5 s cooldown). Terrain Anchor. See [New gear](New-Gear). |
 
 The World 9 Seed and the Hidden Doll 9 are listed on the [Items](Items) page.
 
@@ -121,6 +126,7 @@ Stabilizes the ground (radius 16). Crafted at the Matrix Workbench from 1 Anvil 
 | Living Rock Chestplate | 8 Terrain Fragment | Always |
 | Living Rock Leggings | 7 Terrain Fragment | Always |
 | Living Rock Boots | 4 Terrain Fragment | Always |
+| Quake Pick | 6 Terrain Fragment, 1 Iron Pickaxe (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -135,11 +141,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Chasm | Chasm at the aimed spot: 100% damage and Slowness V for 3 seconds within 4 blocks. |
 | Final phase: The floor vanishes in sections | Phase change only. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#heart-of-the-terrain).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -153,6 +159,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Beating Vein | story | medium | unique | shrine | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | Anchored Fort | utility | large | rare | fort | about one per 42 x 42 chunks | a member of the world's people |
 | Stable Sanctuary | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Restless Circle | combat | medium | common | circle | about one per 18 x 18 chunks | mob spawners and a guarded loot chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 90 souls each.
+- **Surge: Great Quake.** For two minutes the world's rule bites twice as hard. On top of it: Tremors stagger you every three seconds unless the ground is anchored. Weather it for 15 souls.
+- **Travelling merchant: Uprooted Anchored**, for five minutes: Quake Pick for 10 Terrain Fragment, Shell Shard for 6 Terrain Fragment, Grip Boots for 4 Terrain Fragment (each trade twice).
 
 ## People: Anchored
 
@@ -187,7 +202,7 @@ Available once World 9 is open (that is, once the World 8 boss (Master of Season
 | Unstable Ground | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Displaced Page | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Mimic Unmasked | combat | Kill a Mimic. | Land the killing blow on Mimic. | - |
-| Anchorless | combat | Beat the Heart without placing an anchor. | Not granted by the code yet. | - |
+| Anchorless | combat | Beat the Heart without placing an anchor. | Be near the Heart of the Terrain when it dies without having been anchored (Anchor, Grip Boots or a Terrain Anchor nearby) during the fight. | - |
 | My Base Walks | hidden | See a building moved by the ground. | Be within 64 blocks of a zone that moves while blocks you or other players placed stand on it. | - |
 | Moving Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 9 in your inventory. | - |
 

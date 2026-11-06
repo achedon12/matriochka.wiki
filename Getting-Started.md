@@ -21,10 +21,17 @@ This page covers installation and your first half hour: from waking up with the 
 | GeckoLib | 5.5.7 or newer |
 | Java | 25 |
 | Just Enough Items (optional) | any build for 26.3: every station gets a recipe page |
+| Mod Menu (optional) | any build for 26.3: an info screen with links and the comfort options |
+
+Sodium, Iris, the usual map mods and Traveler's Backpack work alongside; see [Compatibility](Compatibility).
 
 The mod must be installed on the server and on every client. Singleplayer works the same way, since the logic runs on the integrated server.
 
 ## Installation
+
+### The Matriochka Pack
+
+The easiest way: every [GitHub release](https://github.com/achedon12/matriochka/releases) carries a Modrinth modpack (`.mrpack`) with the mod, its dependencies and client performance mods, in a normal and a hard version. Import it in the Modrinth App, Prism Launcher or any launcher that reads `.mrpack` files. See [Modpack](Modpack).
 
 ### Fabric launcher or a custom profile
 
@@ -45,6 +52,29 @@ Lunar Client loads Fabric mods through its Fabric profile. Select the 26.3 Fabri
 
 Install the Fabric server launcher for 26.3, drop the three jars in the server `mods` folder and start it once. A `config/matriochka.json` file is created (see [Configuration](Configuration)).
 
+## The first-steps card
+
+Until you enter World 1, a small lacquered card (new in 0.4.0) under the HUD plaque (top left) shows your next step: the step's item, its name, a one-line hint and ten pips for the ten steps. Each step is detected from what you really do, and the card slides in again with the next one. Your progress is kept per player, on the server.
+
+| Step | What to do | Done when |
+| --- | --- | --- |
+| 1 | Read the Artisan's Scroll | You turn to its second page, "Your objective" |
+| 2 | Find the Guardian's Sanctuary | You stand in a sanctuary. The card has a compass needle toward the nearest one and its distance in blocks |
+| 3 | Wake the Guardian | You use the Guardian's Altar and the Block Guardian rises |
+| 4 | Defeat the Guardian | Your group has beaten it |
+| 5 | Place the Matrix Workbench | A Matrix Workbench stands within 6 blocks of you |
+| 6 | Craft the World 1 Seed | You carry a World 1 Seed (Guardian's core, 16 iron ingots, 16 oak logs at the Workbench) |
+| 7 | Till World Soil | A tilled World Soil (from the Guardian) is within 6 blocks of you |
+| 8 | Plant the Seed by water | A World 1 Seed is planted within 8 blocks of you. It needs water within 4 blocks to grow |
+| 9 | Wait for it to hatch | Your group's World 1 Block has formed (about ten seconds once the water is there) |
+| 10 | Enter World 1 | You use the World Block and arrive in the Toxic Jungle |
+
+- If you do a later step first (a friend placed the Workbench, you already carry a Seed), the card skips ahead.
+- Players who already got further before this card existed skip straight to their step, or past the end.
+- After the last step, the card says farewell for a few seconds; the Journal's Objective page takes over.
+- **Hide or show it:** the **Guide** button on the Scroll (bottom left) and on the Journal's Objective page. Its pip is gold while the card shows. The choice is kept per player.
+- The card sits under the HUD plaque and follows it.
+
 ## The first 30 minutes
 
 1. **Read the Scroll.** On your first join you receive the Artisan's Scroll and its five pages open once. You can reopen it at any time with a right-click. Opening it completes the quest "Read Between the Lines" (5 Return Threads).
@@ -55,6 +85,14 @@ Install the Fabric server launcher for 26.3, drop the three jars in the server `
 6. **Craft the World 1 Seed** at the Matrix Workbench: Guardian Core, 16 Iron Ingots, 16 Oak Logs. Ingredients are taken straight from your inventory.
 7. **Plant it.** Place World Soil 0, till it with a hoe, and use the Seed on it. The World 1 Seed needs water within 4 blocks. When the condition is met it charges for 10 seconds, then becomes a World Block. What you feed the planted Seed and what lies around it decide its variant, calm or wild (see [World variants](World-Variants-and-Mutations)), and where you plant it matters: a World Block stays linked to the 8 blocks around it (see [Effects between the scales](Effects-Between-the-Scales)).
 8. **Enter.** Use the World Block. You arrive on a Threshold platform inside World 1. Use the Threshold (or a Return Thread) to come back.
+
+## Language
+
+Matriochka is played in English, French, Spanish, German and Brazilian Portuguese: pick the language in Minecraft's own Language screen. See [Translations](Translations).
+
+## Comfort
+
+Screen shake, flashes, Nausea and Darkness, cinematics, particles, the HUD plaque and each kind of music can be softened or turned off from the Journal's **Comfort** button. See [Accessibility](Accessibility).
 
 ## Tips for the first world
 

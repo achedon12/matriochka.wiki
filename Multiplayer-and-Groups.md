@@ -43,11 +43,18 @@ Matriochka plays the same in singleplayer and on servers. Progression belongs to
 
 - Health is multiplied by 1 + 0.6 x (players - 1), counting the players within 48 blocks when the boss wakes.
 - Attack speed is multiplied by 1 + 0.05 x (players - 1), recounted during the fight from the players within 48 blocks.
-- Every player within 64 blocks when the boss dies gets the kill, 100 souls, 2 Shell Shards, the doll layer and marks the boss as defeated for their own group. Players from different groups can fight together and all progress.
+- Every player within 64 blocks when the boss dies gets the kill, 100 souls, 3 Shell Shards, the doll layer and marks the boss as defeated for their own group. Players from different groups can fight together and all progress.
 
 ## Taking part in the last boss
 
 World progression belongs to the group, but the **gear of the group's newest world** can only be crafted by players who took part in its last boss fight (being near the boss at any time during the fight counts, even if you fell before the end). Older gear stays open to everyone. A newcomer earns it at the next fight: lairs re-arm, offerings can be made again.
+
+## Trials, events and the leaderboard
+
+- A [trial](Trials) is fought by whoever starts it and the members of their group within 24 blocks. Best times are kept per player and per group, and the server keeps a board of the ten best groups per trial (`/matriochka trials top <trial>`), with the names of who fought.
+- [World events](World-Events) grow with the players around: an invasion sends 2 more creatures per player, and its reward souls go to everyone near.
+- A player of the group outside can shake its World Block to help or hinder those inside (see [Effects between the scales](Effects-Between-the-Scales#shaking-the-block-on-purpose)). Other groups cannot.
+- `maxActiveGroups` and `maxParcels` in `config/matriochka.json` can cap how many groups hold worlds on a server (see [Configuration](Configuration)).
 
 ## Parcels
 

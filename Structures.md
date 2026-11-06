@@ -1,6 +1,8 @@
 # Structures
 
-Every world holds ten structures, each built with that world's own materials. Their role decides what waits inside; their chests draw from three loot tiers. Find them with the Labyrinth Map and other world tools, or just explore.
+Every world holds eleven structures, each built with that world's own materials (the eleventh came with 0.4.0, see [New structures](New-Structures)). Their role decides what waits inside; their chests draw from three loot tiers. Find them with the Labyrinth Map and other world tools, or just explore.
+
+Every structure chest of the worlds also keeps souls, about ten per chest and a hundred per world: Soul Shards in common and rare chests, a Soul Vessel in vault chests (see [Souls and karma](Souls-and-Karma#souls-in-structure-chests)). The world's new weapon or tool (see [New gear](New-Gear)) can turn up in its vault chests.
 
 ## World 1: Toxic Jungle
 
@@ -16,6 +18,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Purified Clearing | Story | Medium | A shrine on a stepped platform, with a pavilion, an altar, a gate and stone lanterns. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Gatherer Village | People | Large, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Sanctuary | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Gatherers' Caravan | People | Medium, rare | Three covered wagons drawn up around a fire, a market stall, a hitching rail with hay; moss and spore blossoms everywhere | The Gatherers trade here, beside a common chest hidden in a wagon |
 
 **What the chests can hold**
 
@@ -37,6 +40,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Vein Sanctuary | Story | Large | A stepped temple with a grand stair, a summit shrine and a pillared inner hall. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Miners' Camp | People | Medium, rare | A fire ring with log benches, tents, a cooking corner and a lookout post. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Workshop | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Ember Circle | Combat | Medium, common | A ring of standing stones and lintels around a stepped pit, braziers at every stone, magma veins radiating from the altar | A guarded altar chest at the bottom of the pit, spawners under two stones |
 
 **What the chests can hold**
 
@@ -58,6 +62,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Hall of Keys | Story | Medium | A shrine on a stepped platform, with a pavilion, an altar, a gate and stone lanterns. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Prison | People | Large, rare | A two-storey prison with galleries, barred cells, the warden's office and a watchtower. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Cell | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Gaolers' Gatehouse | Combat | Medium, rare | A walled courtyard with four round corner towers, a gatehouse with a raised portcullis, a keep with a banquet hall and a barred cell by the gate | The guarded chest at the back of the keep, spawners in the towers, a chest in the cell |
 
 **What the chests can hold**
 
@@ -79,6 +84,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Observatory | Story | Medium, rare | A tower with a spiral stair and a different room on every floor. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Floating Village | People | Large, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Cloud Garden | Secret | Small | A glass greenhouse with planters and a fountain. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Sky Outpost | Combat | Medium, common | A lookout hut on a stilted deck over a floating islet, signal fire, flags, a lightning rod on the roof | The guarded chest in the hut, a spawner in the supply yard under the deck |
 
 **What the chests can hold**
 
@@ -100,6 +106,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Fresco Gallery | Story | Medium | A two-level library with book walls, a mezzanine and reading tables. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Silent Village | People | Large, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Shelter | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Hushed Circle | Combat | Medium, common | A stone circle muffled with sculk, candles instead of fire, a sculk sensor waiting | As the Ember Circle |
 
 **What the chests can hold**
 
@@ -121,6 +128,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Impossible Stair | Story | Medium | A looping stair whose last flight runs upside down, around a reading pavilion. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Reflection Refuge | People | Medium, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Floating Garden | Secret | Small | A glass greenhouse with planters and a fountain. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Hanging Outpost | Combat | Medium, rare | The outpost on its islet, chains and amethyst hanging from its deck | As the Sky Outpost |
 
 **What the chests can hold**
 
@@ -142,6 +150,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Sunken Lighthouse | Story | Medium | A striped lighthouse with a gallery, a glazed lantern room and the keeper's cottage. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Pressure Station | People | Large, rare | A laboratory of strange instruments, its upper floor furnished on the ceiling. | The people of the world live here and trade with you, beside a common chest. |
 | Vault of the Deep | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Drowned Bastion | Combat | Large, rare | The walled courtyard and keep, sunk and half fallen on the sea floor | A vault chest in the keep, spawners in the towers |
 
 **What the chests can hold**
 
@@ -163,6 +172,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Library of Ages | Story | Large | A two-level library with book walls, a mezzanine and reading tables. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Dusk Market | People | Large, rare | Two rows of awninged stalls under lantern strings, a covered hall and an entrance arch. | The people of the world live here and trade with you, beside a common chest. |
 | Time Tomb | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Ephemeral Caravan | People | Medium, rare | The caravan, half packed, under autumn leaves | The Ephemerals trade here |
 
 **What the chests can hold**
 
@@ -184,6 +194,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Beating Vein | Story | Medium | A shrine on a stepped platform, with a pavilion, an altar, a gate and stone lanterns. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | Anchored Fort | People | Large, rare | A fort with curtain walls, four towers, a gatehouse with portcullis and a three-floor keep. | The people of the world live here and trade with you, beside a common chest. |
 | Stable Sanctuary | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Restless Circle | Combat | Medium, common | A stone circle whose stones lean and fall, the floor split by a scar | As the Ember Circle |
 
 **What the chests can hold**
 
@@ -205,6 +216,7 @@ Every world holds ten structures, each built with that world's own materials. Th
 | Block Gate | Story | Medium | A shrine on a stepped platform, with a pavilion, an altar, a gate and stone lanterns. | A reading nook with a lectern and candles around a rare chest holding a page of the Journal. |
 | City of Giants | People | Large, rare | A walled city with corner towers, gates, avenues, houses and a guarded keep. | The people of the world live here and trade with you, beside a common chest. |
 | Throne of the Creature | Secret | Medium | A pillared throne hall; the carpet before the throne hides a hatch to the treasure room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
+| Thimble Outpost | Combat | Large, rare | A giant dimpled thimble turned upside down, a ladder inside up to a lookout hut on top, a giant pin stuck through its eave | A vault chest in the hut, spawners inside the thimble |
 
 **What the chests can hold**
 

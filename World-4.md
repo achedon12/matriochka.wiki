@@ -14,6 +14,10 @@ Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. Y
 | People | Lighthouse Folk |
 | Seed | 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment |
 | [Variants](World-Variants-and-Mutations) | Becalmed Archipelago (calm), Thundering Archipelago (wild) |
+| Atmosphere | Storm sky: slate sky, low dark clouds, grey-blue light, sparks crackling in the air |
+| [Surge](World-Events#surge) | Tempest |
+| [Travelling merchant](World-Events#travelling-merchant) | Drifting Lighthouse Keeper |
+| [New gear](New-Gear) | Storm Javelin |
 
 ## Opening the world
 
@@ -69,6 +73,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Celestial Leggings | armor | rare (10) | 6 armor, 1 toughness, +1 max health |
 | Celestial Boots | armor | rare (10) | 3 armor, 1 toughness, +1 max health |
 | Cloud Fruit | food | common (1) | Slow falling for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Storm Javelin | weapon | epic (30) | 12 damage in hand; thrown (13 damage), lightning falls where it strikes and it flies back to you. Lightning Forge. See [New gear](New-Gear). |
 
 The World 4 Seed and the Hidden Doll 4 are listed on the [Items](Items) page.
 
@@ -90,6 +95,7 @@ Needs a lightning strike or storm essence. Crafted at the Matrix Workbench from 
 | Celestial Leggings | 7 Celestial Crystal | Always |
 | Celestial Boots | 4 Celestial Crystal | Always |
 | Storm Censer | 4 Storm Essence, 2 Celestial Crystal, 2 Ray Membrane | Always |
+| Storm Javelin | 3 Celestial Crystal, 3 Storm Essence, 2 Stick (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -104,11 +110,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Shattered Islet | Calls 4 + phase lightning bolts around the aimed spot. |
 | Final phase: Fight on drifting debris | Phase change only. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#storm-king).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +128,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Observatory | story | medium | rare | tower | about one per 34 x 34 chunks | a chest with a Journal Page, and a painted frieze |
 | Floating Village | utility | large | rare | village | about one per 42 x 42 chunks | a member of the world's people |
 | Cloud Garden | secret | small | unique | garden | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Sky Outpost | combat | medium | common | outpost | about one per 18 x 18 chunks | mob spawners and a guarded loot chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 40 souls each.
+- **Surge: Tempest.** For two minutes the world's rule bites twice as hard. On top of it: A gust every five seconds in the open, lightning all around. Weather it for 15 souls.
+- **Travelling merchant: Drifting Lighthouse Keeper**, for five minutes: Storm Javelin for 6 Celestial Crystal, Lacquer Layer x2 for 4 Storm Essence, Storm Censer for 10 Ray Membrane (each trade twice).
 
 ## People: Lighthouse Folk
 
@@ -155,8 +170,8 @@ Available once World 4 is open (that is, once the World 3 boss (Grand Jailer) is
 | Wind Mapper | explore | Find the Storm Lighthouse. | Step inside a Storm Lighthouse. | 10 souls |
 | View from Above | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Flying Paper | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
-| Misplaced | combat | Pull a mob into the void with the hook. | Not granted by the code yet. | - |
-| Under the Lightning | combat | Beat the King without being struck. | Not granted by the code yet. | - |
+| Misplaced | combat | Pull a mob into the void with the hook. | Pull a creature with the Grappling Hook; it falls into the void within 10 seconds. | - |
+| Under the Lightning | combat | Beat the King without being struck. | Be near the Storm King when it dies without having been struck by lightning during the fight. | - |
 | One Way | hidden | Fall from the highest island. | Fly with elytra anywhere, or rise above y 220 in World 4. | - |
 | Cloud Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 4 in your inventory. | - |
 

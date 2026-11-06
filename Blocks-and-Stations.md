@@ -26,7 +26,7 @@ This page lists the structural blocks of the mod, the thirteen crafting stations
 | --- | --- |
 | World Soil 0 to 9 | Tilled with a hoe, it accepts the next world's Seed. See [Core loop](Core-Loop#world-soil). |
 | Planted Seed | The growing seed. Not obtainable as an item. |
-| World Block | Holds a world. Use it to enter. Only its group can break it; breaking it drops a Cracked Doll and leaves the world unstable for 20 minutes (half as many creatures again). A group has one World Block per world: a second Seed of the same world waits until the first block is broken. Light level 9, immovable by pistons, huge blast resistance. A small turning island of its world floats above it, and it stays linked to its surroundings within 8 blocks (see [Effects between the scales](Effects-Between-the-Scales)). In the hardcore mode, breaking it deletes its world for the group. |
+| World Block | Holds a world. Use it to enter. Only its group can break it; breaking it drops a Cracked Doll and leaves the world unstable for 20 minutes (half as many creatures again). A group has one World Block per world: a second Seed of the same world waits until the first block is broken. Light level 9, immovable by pistons, huge blast resistance. A small turning island of its world floats above it, and it stays linked to its surroundings within 8 blocks (see [Effects between the scales](Effects-Between-the-Scales)). A player of its group outside can shake it on purpose, to help or hinder those inside (see [Shaking the block on purpose](Effects-Between-the-Scales#shaking-the-block-on-purpose)). In the hardcore mode, breaking it deletes its world for the group. |
 | Threshold | The exit platform inside each world. Use it to leave. Unbreakable, light level 12. |
 | Soul Cradle | Respawn point inside a world, 3 charges. See [Doll of Life and death](Doll-of-Life-and-Death#soul-cradle). |
 | Death Chest | Holds your items after a death inside a world. Unbreakable; using it gives everything back and removes it. |
@@ -39,6 +39,7 @@ This page lists the structural blocks of the mod, the thirteen crafting stations
 | Sealed Door | World 3 dungeon door. Unbreakable; opens with a Dungeon Key (always) or a Lockpick Kit (50%). |
 | Painted Wood | Decoration. 8 Oak Planks and 1 Red Dye give 8. |
 | Lacquer Block | Decoration. 4 Painted Wood and 1 Honeycomb give 4. |
+| Trial Altar | Opens the Trials book once you have seen an ending. Made at the Matrix Workbench. See [Trials](Trials). |
 
 ## Stations
 
@@ -60,6 +61,16 @@ All stations share one screen: the recipe list on the left (only the recipes you
 | Terrain Anchor | World 9 | Stabilizes the ground (radius 16). | 1 Anvil (vanilla), 8 Temporal Sand, 1 Season Fragment (World 8 boss defeated) |
 | Final Loom | World 10 | Weaves materials from every world. | 1 Loom (vanilla), 8 Terrain Fragment, 1 Terrain Heart (World 9 boss defeated) |
 
+### Automation
+
+Every station with recipes (all but the Soul Altar and the Class Table, which work on your own souls and gear) can run by itself from hoppers, droppers or any mod that moves items through vanilla containers.
+
+- **The kept recipe.** A station keeps one recipe: the last one you crafted there by hand, or the one you pick with the small gilded funnel at the right end of its drawer (lit when chosen; click it again to stop). Picking a recipe asks the same as crafting it: it must be unlocked, and the newest world's gear needs you to have taken part in its last boss.
+- **In and out.** Ingredients go in from the top and the sides; each ingredient has its own two slots, so one never crowds out another, and anything the recipe does not use is refused. The result comes out from below. Below also gives back the ingredients of a recipe you no longer keep. A comparator reads how full the station is.
+- **Crafting.** Once a second, when every ingredient is there, the output has room and the station's condition holds, it makes the recipe once, with the same yields and side effects as by hand.
+- **Conditions.** They are those of crafting by hand: the Ash Foundry needs its heat in the green (and can still blow up when overheated), the Lightning Forge spends a charge per craft (lightning, or Storm Essence fed by a hopper into its fuel slot), the Dark Altar needs complete darkness, the Abyssal Press deep water, the Time Workshop dawn or dusk. The Spore Vat waits until its brew is ripe (one minute), then brews. The Jailer's Table makes one batch each time its lock pattern is entered.
+- Breaking a station drops what its buffer holds. Automatic crafts do not count for quests.
+
 ### Matrix Workbench
 
 The base crafting station. It makes Seeds, the other stations and the utility items.
@@ -79,6 +90,8 @@ The base crafting station. It makes Seeds, the other stations and the utility it
 | Soul Cradle | 4 Oak Planks (vanilla), 1 Wool Thread, 2 Roots | Always |
 | Wool Thread x4 | 1 White Wool (vanilla) | Always |
 | Return Thread x2 | 2 Wool Thread, 1 Ender Pearl (vanilla) | Always |
+| Doll Mallet | 3 Painted Wood, 2 Stick (vanilla) | Block Guardian defeated |
+| Trial Altar | 4 Lacquer Block, 1 Gold Block (vanilla), 2 Shell Shard | World 10 boss defeated |
 | Chance Doll | 2 Oak Planks (vanilla), 1 Red Dye (vanilla), 2 Gold Ingot (vanilla) | Always |
 | Artisan's Scroll | 3 Paper (vanilla) | Always |
 | Class Table | 1 Smithing Table (vanilla), 6 Iron Ingot (vanilla) | Block Guardian defeated |
@@ -114,9 +127,11 @@ The base crafting station. It makes Seeds, the other stations and the utility it
 
 Place a weapon, tool or armor piece in its slot, then **Upgrade class** (costs souls and Shell Shards), **Reroll** (costs a Chance Doll and souls) or **Add a layer** (lays a Lacquer Layer on an armor piece). An item without a class gets one for free on its first upgrade. Details: [Equipment classes](Equipment-Classes) and [Nesting systems](Nesting-Systems#layered-armor).
 
+Its **Talents** button opens the talent cabinet: the six class trees, learnt with souls and Shell Shards. See [Talents](Talents).
+
 ### Soul Altar
 
-Place an item, then **Purify** (+karma) or **Devour** (-karma), or buy back a Doll of Life layer for 50 souls. Details: [Souls and karma](Souls-and-Karma).
+Place an item, then **Purify** (+karma) or **Devour** (-karma), or **Rebuild a layer** of your Doll of Life for 50 souls and 4 rare resources of the current world. The cost is shown under the button, red when you are short, and its tooltip lists the resources that count. Soul Shards and Soul Vessels are refused: use them instead. Details: [Souls and karma](Souls-and-Karma) and [Doll of Life and death](Doll-of-Life-and-Death).
 
 ### World stations
 
@@ -135,6 +150,7 @@ Always ready. The vat ferments one step per second, up to 600 (10 minutes), and 
 | Chitin Leggings | 7 Chitin | Always |
 | Chitin Boots | 4 Chitin | Always |
 | Sporite Sword | 8 Sporite, 1 Roots | Always |
+| Spore Bow | 4 Roots, 12 Spores, 3 String (vanilla), 1 Chitin | Always |
 
 #### Ash Foundry (World 2)
 
@@ -151,6 +167,7 @@ Needs 1 to 3 heat sources touching one of its six faces (lava, magma block, fire
 | Thermal Chestplate | 8 Ash Ingot | Always |
 | Thermal Leggings | 7 Ash Ingot | Always |
 | Thermal Boots | 4 Ash Ingot | Always |
+| Magma Flail | 5 Ash Ingot, 4 Blazing Rock, 2 Iron Chain (vanilla) | Always |
 
 #### Jailer's Table (World 3)
 
@@ -169,6 +186,7 @@ A three-pin lock pattern (pins 0 to 3) is rolled for the table. Press the pins i
 | Jailer Leggings | 7 Sealed Fragment | Always |
 | Jailer Boots | 4 Sealed Fragment | Always |
 | Sealed Shackle | 6 Sealed Fragment, 1 Dungeon Key, 2 Iron Chain (vanilla) | Always |
+| Key Chain Whip | 5 Sealed Fragment, 1 Dungeon Key, 3 Iron Chain (vanilla) | Always |
 
 #### Lightning Forge (World 4)
 
@@ -186,6 +204,7 @@ Stores charge, up to 8: +1 every 10 seconds during a thunderstorm when the sky i
 | Celestial Leggings | 7 Celestial Crystal | Always |
 | Celestial Boots | 4 Celestial Crystal | Always |
 | Storm Censer | 4 Storm Essence, 2 Celestial Crystal, 2 Ray Membrane | Always |
+| Storm Javelin | 3 Celestial Crystal, 3 Storm Essence, 2 Stick (vanilla) | Always |
 
 #### Dark Altar (World 5)
 
@@ -203,6 +222,7 @@ Works only in complete darkness: the light level above the altar must be 0.
 | Nocturnal Chestplate | 8 Shadow Shard | Always |
 | Nocturnal Leggings | 7 Shadow Shard | Always |
 | Nocturnal Boots | 4 Shadow Shard | Always |
+| Lantern Shield | 5 Shadow Shard, 1 Lantern (vanilla), 4 Iron Ingot (vanilla) | Always |
 
 #### Inverter (World 6)
 
@@ -237,6 +257,7 @@ Must be deep underwater: water directly above the press and 8 blocks above it. I
 | Diving Chestplate | 8 Abyssal Cobalt | Always |
 | Diving Leggings | 7 Abyssal Cobalt | Always |
 | Diving Boots | 4 Abyssal Cobalt | Always |
+| Tide Harpoon | 4 Abyssal Cobalt, 2 Nacre, 4 String (vanilla) | Always |
 
 #### Time Workshop (World 8)
 
@@ -268,6 +289,7 @@ No condition to craft. Once placed, no ground zone within 16 blocks of it ever m
 | Living Rock Chestplate | 8 Terrain Fragment | Always |
 | Living Rock Leggings | 7 Terrain Fragment | Always |
 | Living Rock Boots | 4 Terrain Fragment | Always |
+| Quake Pick | 6 Terrain Fragment, 1 Iron Pickaxe (vanilla) | Always |
 
 #### Final Loom (World 10)
 

@@ -86,8 +86,13 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Cracked Doll | doll | - | Holds the access to a broken world. In code: Right-click a block face to put the broken World Block back. Keeps its world and owner. |
 | Journal Page | page | - | A lost page of the Artisan's Journal. In code: Pages found in structure chests are recorded in the Journal's Pages tab when they are in your inventory. Fifty pages, five per world. |
 | Wool Thread | resource | common (1) | Used for cradles and threads. |
-| Shell Shard | resource | epic (30) | Left by a fallen boss: 2 for every player in the fight, 2 more from a mutated boss. Every class upgrade needs some (see [Equipment classes](Equipment-Classes)). |
+| Shell Shard | resource | epic (30) | Left by a fallen boss: 3 for every player in the fight, 2 more from a mutated boss. Every class upgrade needs some (see [Equipment classes](Equipment-Classes)). |
 | Mutated Scale | gem | epic (30) | Shed by a mutated boss (1 or 2). Rich in soul. See [World variants and mutations](World-Variants-and-Mutations). |
+| Doll Mallet | tool | rare | Made at the Matrix Workbench (3 Painted Wood, 2 sticks). Use it on a World Block of your group to shake the world inside and hinder those in it. See [Effects between the scales](Effects-Between-the-Scales#shaking-the-block-on-purpose). |
+| Soul Shard | soul | common | Found in structure chests. Holds 5 souls: use it to free them (sneak: the whole stack). Neutral souls, refused by the Soul Altar. |
+| Soul Vessel | soul | rare | Found in vault chests. Holds 20 souls, freed the same way. See [Souls and karma](Souls-and-Karma#souls-in-structure-chests). |
+| Trophy dolls | trophy | epic (30); Gauntlet: legendary (100) | A painted doll of a world's boss on a gilded plinth, won by the first clear of its [trial](Trials); the Gauntlet Trophy holds eleven dolls in one. Decoration. |
+
 ## World 1: Toxic Jungle
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -104,6 +109,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Chitin Leggings | armor | rare (10) | 4 armor, 0.25 toughness |
 | Chitin Boots | armor | rare (10) | 3 armor, 0.25 toughness |
 | Root Broth | food | common (1) | Slows toxin for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Spore Bow | bow | rare (10) | A bow (durability 480) whose arrows burst into a cloud of poison spores where they strike. Spore Vat. See [New gear](New-Gear). |
 ## World 2: Giant Veins
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -119,6 +125,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Thermal Leggings | armor | rare (10) | 5 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Boots | armor | rare (10) | 3 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Ice Bread | food | common (1) | Slows heat for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Magma Flail | weapon | rare (10) | 11 damage, slow. Sets its target ablaze; every third blow bursts into a ring of flame within 3 blocks. Warms you in the Veins. Ash Foundry. See [New gear](New-Gear). |
 ## World 3: Endless Dungeon
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -136,6 +143,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Cell Ration | food | common (1) | Long-lasting saturation. Food: 6 hunger, 0.8 saturation, always edible. |
 | Sealed Shackle | offering | epic (30) | Held at the arena altar, it wakes the Grand Jailer. |
 | Refuge Doll | doll | legendary (100) | A pocket base for your group. Given to every player who fights the Grand Jailer; can be crafted again at the Matrix Workbench. See [Refuge Doll](Refuge-Doll). |
+| Key Chain Whip | weapon | rare (10) | 9 damage, quick, 2.5 blocks more reach. Every lash slows the foe and drags it toward you (never a boss). Jailer's Table. See [New gear](New-Gear). |
 ## World 4: Storm Archipelago
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -153,6 +161,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Cloud Fruit | food | common (1) | Slow falling for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 | Lacquer Layer | layer | rare (10) | Laid on armor at the Class Table. When the outer layer breaks, the next takes over. See [Nesting systems](Nesting-Systems#layered-armor). |
 | Storm Censer | offering | epic (30) | Held at the arena altar, it wakes the Storm King. |
+| Storm Javelin | weapon | epic (30) | 12 damage in hand; thrown (13 damage), lightning falls where it strikes and it flies back to you. Lightning Forge. See [New gear](New-Gear). |
 ## World 5: Lightless Deep
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -168,6 +177,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Nocturnal Leggings | armor | epic (30) | 5 armor, 1.5 toughness, +2 max health |
 | Nocturnal Boots | armor | epic (30) | 3 armor, 1.5 toughness, +1 max health |
 | Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Lantern Shield | ward | epic (30) | Blocks like a shield (durability 560); every blocked blow blinds, slows, marks and throws back the attacker. Dark Altar. See [New gear](New-Gear). |
 ## World 6: Upside Realm
 
 | Item | Kind | Rarity (souls) | Effect |
@@ -198,6 +208,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 | Diving Leggings | armor | epic (30) | 7 armor, 2.5 toughness, +4 max health. Each piece lets you dive 22 blocks deeper. |
 | Diving Boots | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Each piece lets you dive 22 blocks deeper. |
 | Apnea Kelp | food | common (1) | Oxygen lasts twice as long for 5 minutes, and +30 breath. |
+| Tide Harpoon | weapon | epic (30) | 21 damage in hand; thrown (23 damage, faster under water), it drags what it hits back to you. Abyssal Press. See [New gear](New-Gear). |
 
 The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
 
@@ -231,6 +242,7 @@ The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
 | Living Rock Boots | armor | legendary (100) | 4 armor, 3.5 toughness, +3 max health |
 | Key of the Last Doll | key | - | World 10 Seed. In code: Dropped by the Heart of the Terrain. Ingredient of the World 10 Seed. |
 | Anchor Bread | food | common (1) | Steady footing for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Quake Pick | tool | epic (30) | Mines a column of three (sneak for one); used on the ground, a tremor hurts, lifts and slows creatures within 6 blocks (5 s cooldown). Terrain Anchor. See [New gear](New-Gear). |
 ## World 10: The Giant Workshop
 
 | Item | Kind | Rarity (souls) | Effect |

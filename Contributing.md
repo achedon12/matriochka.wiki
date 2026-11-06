@@ -15,6 +15,15 @@ Matriochka is open source under the MIT License (code only; models, textures and
 tools/              content table and generators
   content.py        single source of truth: worlds, items, blocks, mobs, bosses, structures, quests, achievements, classes
   ui_lang.py        hand-written interface strings (English and French)
+  i18n/, translations.py   Spanish, German and Brazilian Portuguese tables, checked against English
+  craft.py          hand-painted dolls, cores, Seeds, gear, writings, soils and stations, at any size
+  particles.py, atmosphere.py   the mod's particles, and each world's light, fog and floating particles
+  hdpack.py, texsheets.py       the Matriochka HD resource pack, and preview sheets of the textures
+  bosses_hd.py, boss_moves*.py  the hand-rigged bosses and their attack animations
+  anim_preview.py   contact sheets of the boss animations (the images of Boss attacks)
+  cues.py           the adaptive music cues: danger theme, heartbeat, stings
+  balance.py        balance check against the design's targets (the Balance report)
+  modpack.py        builds the Matriochka Pack (.mrpack)
   gen.py            generator: textures, models, lang files, data packs, Content.java
   models.py         GeckoLib model and animation generator
   paint.py          procedural texture painter
@@ -36,7 +45,7 @@ Everything that comes from the content table is generated. Edit `tools/content.p
 python3 tools/gen.py
 ```
 
-It rewrites the textures, GeckoLib models and animations, the `en_us` and `fr_fr` lang files, the dimensions, biomes, structures, advancements and loot tables, and `src/main/java/fr/achedon12/matriochka/content/Content.java`. Do not edit generated files by hand; your changes would be overwritten.
+It rewrites the textures, GeckoLib models and animations, the lang files of the five languages, the dimensions, biomes, structures, advancements and loot tables, and `src/main/java/fr/achedon12/matriochka/content/Content.java`. Do not edit generated files by hand; your changes would be overwritten.
 
 Hand-written logic lives in Java: recipes in `content/Recipes.java`, world rules in `rules/WorldRules.java`, hatching conditions in `block/Blocks2.java`, the boss attack system in `entity/MatrioBoss.java`, creature behaviors in `entity/MatrioMob.java`, item uses in `item/MatrioItem.java`, commands in `command/MatrioCommand.java`, config in `world/Config.java`.
 
@@ -49,7 +58,12 @@ Hand-written logic lives in Java: recipes in `content/Recipes.java`, world rules
 ./gradlew runClientGameTest -Prules   # the moving worlds: halls, burning lights, gravity columns, shifting ground
 ./gradlew runClientGameTest -Pstory   # hidden dolls, World 0, endings and the New Cycle
 ./gradlew runClientGameTest -Pscale   # variants, mutations, effects between the scales and the Maquette
+./gradlew runClientGameTest -Pautomation    # station automation with hoppers and comparators
+./gradlew runClientGameTest -Pplaythrough   # the whole game in real ticks, from the Guardian to the third ending
+./gradlew runClientGameTest -Pvisuals       # every world's atmosphere, the stations by day and night, the particles
+./gradlew runClientGameTest -Pmoves         # every boss attack photographed mid-move
 ./gradlew runClient -Pjei            # a development client with Just Enough Items
+./gradlew runClient -Pcompat         # a development client with Sodium, Iris and Mod Menu
 ```
 
 The showcase test creates a creative world, opens the Scroll and Journal, opens five stations, then enters worlds 1 to 10 and summons each boss, saving 1920 x 1080 screenshots. It doubles as a smoke test.
@@ -64,7 +78,7 @@ The generated models are placeholders. To replace one:
 
 ## Translations
 
-All text goes through lang files. Content names come from the `en` and `fr` fields of `tools/content.py`, interface strings from `tools/ui_lang.py`. To add a language, extend the generator to write another lang file.
+All text goes through lang files. English and French come from the `en` and `fr` fields of `tools/content.py` and from `tools/ui_lang.py`; Spanish, German and Brazilian Portuguese from `tools/i18n/<code>.json`, checked against English by `gen.py`. `python3 tools/translations.py <code>` lists what is missing. See [Translations](Translations).
 
 ## Reporting bugs
 

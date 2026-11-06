@@ -14,6 +14,10 @@ Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You
 | People | Silent One |
 | Seed | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal |
 | [Variants](World-Variants-and-Mutations) | Glimmering Deep (calm), Starving Deep (wild) |
+| Atmosphere | Near black: the fog closes in from 4 blocks and is total by 30, so a lantern still reads across a cavern; lights look cold, rare motes and shadow wisps |
+| [Surge](World-Events#surge) | Blackout |
+| [Travelling merchant](World-Events#travelling-merchant) | Silent Pedlar |
+| [New gear](New-Gear) | Lantern Shield |
 
 ## Opening the world
 
@@ -101,6 +105,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Nocturnal Leggings | armor | epic (30) | 5 armor, 1.5 toughness, +2 max health |
 | Nocturnal Boots | armor | epic (30) | 3 armor, 1.5 toughness, +1 max health |
 | Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Lantern Shield | ward | epic (30) | Blocks like a shield (durability 560); every blocked blow blinds, slows, marks and throws back the attacker. Dark Altar. See [New gear](New-Gear). |
 
 The World 5 Seed and the Hidden Doll 5 are listed on the [Items](Items) page.
 
@@ -122,6 +127,7 @@ Works only in complete darkness. Crafted at the Matrix Workbench from 4 Obsidian
 | Nocturnal Chestplate | 8 Shadow Shard | Always |
 | Nocturnal Leggings | 7 Shadow Shard | Always |
 | Nocturnal Boots | 4 Shadow Shard | Always |
+| Lantern Shield | 5 Shadow Shard, 1 Lantern (vanilla), 4 Iron Ingot (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -136,11 +142,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Silent Charge | Silent charge: dashes at you, 90% damage within 2.5 blocks of you. |
 | Final phase: Track it by sound only | Phase change only. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#light-eater).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -154,6 +160,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Fresco Gallery | story | medium | unique | library | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | Silent Village | utility | large | rare | village | about one per 42 x 42 chunks | a member of the world's people |
 | Artisan's Shelter | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Hushed Circle | combat | medium | common | circle | about one per 18 x 18 chunks | mob spawners and a guarded loot chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 50 souls each.
+- **Surge: Blackout.** For two minutes the world's rule bites twice as hard. On top of it: Darkness pulses every three seconds unless a Solar Lantern burns. Weather it for 15 souls.
+- **Travelling merchant: Silent Pedlar**, for five minutes: Lantern Shield for 8 Shadow Shard, Shell Shard for 6 Diamond Fragment, Solar Lantern for 4 Shadow Shard (each trade twice).
 
 ## People: Silent One
 
@@ -187,8 +202,8 @@ Available once World 5 is open (that is, once the World 4 boss (Storm King) is d
 | First Glint | explore | Find a diamond fragment. | Have Diamond Fragment in your inventory. | 10 souls |
 | Groping Around | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Written in the Dark | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
-| Total Silence | combat | Kill a Blind Prowler without being spotted. | Not granted by the code yet. | - |
-| Flameless | combat | Beat the Eater without artificial light. | Not granted by the code yet. | - |
+| Total Silence | combat | Kill a Blind Prowler without being spotted. | Kill a Blind Prowler that never targeted you. | - |
+| Flameless | combat | Beat the Eater without artificial light. | Be near the Light Eater when it dies without having held a light source (torch, lantern, Solar Lantern) during the fight. | - |
 | It Was You | hidden | Get lured by an Echo. | Stand within 4 blocks of an Echo when it mimics a sound. | - |
 | Shadow Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 5 in your inventory. | - |
 

@@ -16,6 +16,10 @@ The whole world is sea. There is no dry land: you live, fight and mine under wat
 | People | Diver |
 | Seed | 1 Double Core, 8 Unstable Alloy, 4 Inverted Crystal |
 | [Variants](World-Variants-and-Mutations) | Slack-Tide Ocean (calm), Crushing Ocean (wild) |
+| Atmosphere | Deep blue water fog closing in at 40 blocks, bubbles rising everywhere |
+| [Surge](World-Events#surge) | Crushing Current |
+| [Travelling merchant](World-Events#travelling-merchant) | Drifting Diver |
+| [New gear](New-Gear) | Tide Harpoon |
 
 ## Opening the world
 
@@ -104,6 +108,7 @@ Harmless creatures fill the sea. They never attack.
 | Diving Leggings | armor | epic (30) | 7 armor, 2.5 toughness, +4 max health. Each piece lets you dive 22 blocks deeper. |
 | Diving Boots | armor | epic (30) | 4 armor, 2.5 toughness, +2 max health. Each piece lets you dive 22 blocks deeper. |
 | Apnea Kelp | food | common (1) | Oxygen lasts twice as long for 5 minutes, and +30 breath. |
+| Tide Harpoon | weapon | epic (30) | 21 damage in hand; thrown (23 damage, faster under water), it drags what it hits back to you. Abyssal Press. See [New gear](New-Gear). |
 
 The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
 
@@ -125,6 +130,7 @@ Must be deep underwater: water directly above the press and 8 blocks above it. I
 | Diving Chestplate | 8 Abyssal Cobalt | Always |
 | Diving Leggings | 7 Abyssal Cobalt | Always |
 | Diving Boots | 4 Abyssal Cobalt | Always |
+| Tide Harpoon | 4 Abyssal Cobalt, 2 Nacre, 4 String (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -141,11 +147,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 Its hits are hard on a snorkel helmet: a Salt helmet does not survive two of them. Bring a better tier, a spare, or capsules.
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#pressure-leviathan).
 
 ## Structures
 
-Ten structure types generate in this world, all on the sea floor. Several of them hold dry refuges where your breath and your helmet refill: the Air Grotto (a glass dome with beds, entered through a flooded tunnel), the Diving Bell and the habitats of the Pressure Station.
+Eleven structure types generate in this world, all on the sea floor (the eleventh, the Drowned Bastion, since 0.4.0). Several of them hold dry refuges where your breath and your helmet refill: the Air Grotto (a glass dome with beds, entered through a flooded tunnel), the Diving Bell and the habitats of the Pressure Station.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -159,6 +165,15 @@ Ten structure types generate in this world, all on the sea floor. Several of the
 | Sunken Lighthouse | story | medium | unique | lighthouse | about one per 64 x 64 chunks | a chest with a Journal Page, and a painted frieze |
 | Pressure Station | utility | large | rare | lab | about one per 42 x 42 chunks | dry habitats, an Abyssal Press and a Diver |
 | Vault of the Deep | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Drowned Bastion | combat | large | rare | bastion | about one per 42 x 42 chunks | mob spawners and a vault chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 70 souls each.
+- **Surge: Crushing Current.** For two minutes the world's rule bites twice as hard. On top of it: A deep current drags you while you swim. Weather it for 15 souls.
+- **Travelling merchant: Drifting Diver**, for five minutes: Tide Harpoon for 6 Abyssal Cobalt, Shell Shard for 2 Pressure Pearl, Nacre Snorkel Helmet for 6 Nacre (each trade twice).
 
 ## People: Diver
 

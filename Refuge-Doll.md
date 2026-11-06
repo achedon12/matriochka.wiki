@@ -25,3 +25,7 @@ The Refuge Doll is a pocket base for your group, in its own small dimension.
 | World 9 beaten | 21 x 21 | 7 |
 
 When the room grows, the old walls and ceiling are taken down and new ones are built further out. Everything you placed stays where it is; the old floor border remains as a ring in the new floor.
+
+## Trial stages
+
+The [Trials](Trials) are fought on lacquered stages inside the Refuge dimension, far from the rooms (at z 40,000), one per running trial and painted for each world. A trial does not need a Refuge Doll: it opens from the Journal, a Trial Altar or a command.

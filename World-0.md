@@ -6,7 +6,9 @@ It holds the Artisan's room, as he left it, and the truth about the Unfinished. 
 
 ## The place
 
-A sealed hollow of painted wood and lacquer, with no sky. Its walls cannot be broken.
+A sealed hollow of painted wood and lacquer, with no sky. Its walls cannot be broken. It reads as a warm red dusk: the lacquer carries its own light, the haze opens from 12 to 112 blocks, and gold dust hangs in the lantern light (see [Visuals](Visuals)).
+
+[[images/visuals/world_0.jpg|alt=World 0, the red dusk]]
 
 | Part | What waits there |
 | --- | --- |
@@ -34,7 +36,7 @@ World 0 replays no single law: it holds the one behind all of them. Every finish
 
 ## The Artisan's Shadow
 
-9000 health, 55 damage. It wakes in the room. It borrows the law of a different prison every fifteen seconds and fights with it. It cannot be finished: brought near death, it stitches itself back together.
+9000 health, 55 damage. It wakes in the room. It borrows the law of a different prison every fifteen seconds and fights with it. It cannot be finished: brought near death, it stitches itself back together. Its animations keep in step with the world whose timing it borrows: see [Boss attacks](Boss-Attacks#the-artisans-shadow).
 
 Spoiler: once it has stitched itself back, put everything down (both hands empty), kneel (sneak) on the red carpet in front of the bench and stay there for ten seconds. The Shadow stops and kneels with you. This plays the third ending, *Set Down the Tools*: you receive the Blank Scroll and the hidden achievement of the same name. See [Endings and the New Cycle](Endings-and-New-Cycle).
 

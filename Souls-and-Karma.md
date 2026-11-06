@@ -20,6 +20,7 @@ Vanilla items use their own rarity: epic 30, rare 10, uncommon 3, common 1.
 | Boss kill (every player within 64 blocks) | 100 |
 | Reaper gear | 5% more per piece (more with the level) on every kill, and a chance of a soul from creatures worth none |
 | Elite creature kill | 5 |
+| Structure chests: Soul Shard (5) and Soul Vessel (20), used from the inventory | about 10 per chest, about 100 per world |
 | Progress achievement | 5 |
 | Exploration achievement | 10 |
 | Quest rewards | 10 to 100 |
@@ -36,7 +37,7 @@ Place an item on the altar and make a final choice. The item is consumed either 
 
 Karma per use = max(0, souls / 10 - repeats / 4), where `repeats` counts how many times you have already used that same item type on the altar. An item worth 10 souls or more always gives at least 1 karma for its first four uses. Cores and Hidden Dolls are refused. Purifying raises karma and devouring lowers it, as do the karma quests.
 
-The altar also has a third button: **Doll layer: 50**, which buys back one Doll of Life layer for 50 souls (see [Doll of Life and death](Doll-of-Life-and-Death)).
+The altar also has a third button: **Rebuild a layer**, which buys back one Doll of Life layer for 50 souls and 4 rare resources of the current world (see [Doll of Life and death](Doll-of-Life-and-Death#rebuilding-a-layer-at-the-soul-altar)).
 
 ## Karma quests
 
@@ -69,8 +70,8 @@ A chapter after the ten worlds in the Journal's quest tab. Mutual-help quests op
 | Path | Quest | Objective | Reward |
 | --- | --- | --- | --- |
 | Help (+50) | A Light for Others | Free 100 souls at the Soul Altar | Chance Doll |
-| Help (+50) | Many Hands | Trade 10 times with the peoples | 40 souls |
-| Help (+50) | A Warm Hearth | Gather 16 Wool Threads | Soul Cradle |
+| Help (+50) | Many Hands | Trade 10 times with the peoples of the worlds (not the Doll Peddler) | 40 souls |
+| Help (+50) | A Warm Hearth | Bring 16 Wool Threads to any people of the worlds | Soul Cradle |
 | Pact (-50) | Hunger | Absorb 100 souls at the Soul Altar | 60 souls |
 | Pact (-50) | The Price of Silence | Buy 3 goods on a black market | 2 Shell Shards |
 | Pact (-50) | No Witnesses | Silence 3 innocents, on the Surface or in the worlds | 2 Diamond Fragments |
@@ -85,4 +86,16 @@ Completing a help quest adds 3 karma, a pact quest takes 3.
 
 ## Design notes
 
-The design document balances about 300 souls per world (100 from the boss, 100 from structure chests, 50 from elites, 50 from the altar), which would let a player finish one level 5 set around World 8. Structure chests do not give souls directly.
+The design document balances about 300 souls per world (100 from the boss, 100 from structure chests, 50 from elites, 50 from the altar), which would let a player finish one level 5 set around World 8.
+
+## Souls in structure chests
+
+The chests of the worlds' structures keep souls for the 100 the design budgets per world (about ten chests of ten souls):
+
+| Chest | Souls it holds |
+| --- | --- |
+| Common | 1 Soul Shard, a second one 34% (World 1) to 48% (World 10) of the time |
+| Rare | 2 Soul Shards, a third one 42% to 60% of the time |
+| Vault (secret and large combat structures) | 1 Soul Vessel, plus a Soul Shard 34% to 70% of the time |
+
+A Soul Shard holds 5 souls and a Soul Vessel 20. Use one to free its souls; sneak to free the whole stack. These souls are neutral, like those of bosses and elites: they do not move your karma, and the Soul Altar refuses them. Surface chests hold none. Chests already generated before this version keep their old loot.

@@ -14,6 +14,9 @@ Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**
 | People | Ephemeral |
 | Seed | 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt |
 | [Variants](World-Variants-and-Mutations) | Lingering Seasons (calm), Racing Seasons (wild) |
+| Atmosphere | The light changes with the season every two minutes: pink with petals in spring, golden with pollen in summer, amber with falling leaves in autumn, blue with snow in winter |
+| [Surge](World-Events#surge) | Season Rush |
+| [Travelling merchant](World-Events#travelling-merchant) | Passing Ephemeral |
 
 ## Opening the world
 
@@ -104,11 +107,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Season Shift | A season cloud of radius 7 (Poison, Slowness, Weakness or Wither, changing every 10 seconds) plus a ground shockwave of radius 8. |
 | Final phase: Overlapping seasons | Phase change only. |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#master-of-seasons).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +125,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Library of Ages | story | large | unique | library | about one per 72 x 72 chunks | a chest with a Journal Page, and a painted frieze |
 | Dusk Market | utility | large | rare | market | about one per 42 x 42 chunks | a member of the world's people |
 | Time Tomb | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Ephemeral Caravan | utility | medium | rare | caravan | about one per 34 x 34 chunks | a member of the world's people and a common chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 80 souls each.
+- **Surge: Season Rush.** For two minutes the world's rule bites twice as hard. On top of it: Hunger, slowness and weakness come and go (a Season Preserve protects you). Weather it for 15 souls.
+- **Travelling merchant: Passing Ephemeral**, for five minutes: Hourglass for 10 Temporal Sand, Shell Shard for 2 Season Fragment, Wreath of Seasons for 8 Temporal Sand (each trade twice).
 
 ## People: Ephemeral
 
@@ -156,7 +168,7 @@ Available once World 8 is open (that is, once the World 7 boss (Pressure Leviath
 | Lost Hours | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Old Papers | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | Right on Time | combat | Defeat an Hour Keeper. | Land the killing blow on Hour Keeper. | - |
-| Four Times Victor | combat | Hit the Master in every season. | Not granted by the code yet. | - |
+| Four Times Victor | combat | Hit the Master in every season. | Hit the Master of Seasons in each of the four seasons during one fight. | - |
 | Grandpa | hidden | Watch a Child of Minutes grow old. | Let a Child of Minutes that targets you grow to full size. | - |
 | Faded Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 8 in your inventory. | - |
 

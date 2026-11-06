@@ -33,6 +33,20 @@ Whatever the world, a boss fight inside makes the block tremble and crack on the
 
 Moving a World Block (setting a Cracked Doll down elsewhere, or an administrator's `/matriochka world move`) makes the world inside quake for ten seconds.
 
+## Shaking the block on purpose
+
+A player of the group that owns a World Block, standing outside, can shake it on purpose for those of the group inside:
+
+| How | Effect inside |
+| --- | --- |
+| Sneak and use the block with empty hands: **help** | Around every member of the group inside, the creatures within 24 blocks are thrown off their feet and stunned (slowed and weakened) for 3 seconds, and an awake boss staggers, its guard open as after an attack, for 3 seconds |
+| Strike it with a **Doll Mallet**: **hinder** | The world quakes for 5 seconds: the players of the group inside are shaken about (as when the block is moved) and loose blocks over their heads come down |
+
+- One shake per world every 30 seconds, whoever shakes it. The players inside read who shook their world and why.
+- Only the owning group can shake its blocks; other groups cannot. Shaking an empty world does nothing.
+- The Doll Mallet is made at the Matrix Workbench from 3 Painted Wood and 2 sticks, once the Block Guardian is beaten.
+- A boss fight inside still makes the block tremble on its own, as above; a trembling World Block nearby shakes the camera (see [Accessibility](Accessibility) to soften it).
+
 ## The miniature
 
 Every World Block shows a small turning island of its world above it: its surface and ground blocks, a little sun of its light block in its sky colour, a rock lid over the ceiling worlds and water over the ocean. Calm and hallowed worlds look greener, wild and cursed ones redder.

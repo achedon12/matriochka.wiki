@@ -14,6 +14,10 @@ Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You op
 | People | Free Miner |
 | Seed | 1 Queen Core, 8 Sporite, 16 Spores |
 | [Variants](World-Variants-and-Mutations) | Cooling Veins (calm), Erupting Veins (wild) |
+| Atmosphere | Heat: orange haze, hot light, embers and ash falling |
+| [Surge](World-Events#surge) | Magma Surge |
+| [Travelling merchant](World-Events#travelling-merchant) | Wandering Free Miner |
+| [New gear](New-Gear) | Magma Flail |
 
 ## Opening the world
 
@@ -73,6 +77,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Thermal Leggings | armor | rare (10) | 5 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Thermal Boots | armor | rare (10) | 3 armor, 0.5 toughness. Halves heat gain. (each piece -12.5% heat gain) |
 | Ice Bread | food | common (1) | Slows heat for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
+| Magma Flail | weapon | rare (10) | 11 damage, slow. Sets its target ablaze; every third blow bursts into a ring of flame within 3 blocks. Warms you in the Veins. Ash Foundry. See [New gear](New-Gear). |
 
 The World 2 Seed and the Hidden Doll 2 are listed on the [Items](Items) page.
 
@@ -93,6 +98,7 @@ Keep the temperature in the green. Crafted at the Matrix Workbench from 1 Blast 
 | Thermal Chestplate | 8 Ash Ingot | Always |
 | Thermal Leggings | 7 Ash Ingot | Always |
 | Thermal Boots | 4 Ash Ingot | Always |
+| Magma Flail | 5 Ash Ingot, 4 Blazing Rock, 2 Iron Chain (vanilla) | Always |
 
 Every weapon, tool and armor piece crafted here gets a random class (see [Equipment classes](Equipment-Classes)).
 
@@ -107,11 +113,11 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 | Signature: Rising Lava | Lights a ring of fire of radius 6 + 2 x phase around itself, with a shockwave (50% damage) inside the ring. |
 | Final phase: Molten armor, exposed heart | From 33% health it takes 30% more damage (molten armor). |
 
-Full mechanics, timings and multiplayer scaling: [Bosses](Bosses).
+Full mechanics, timings and multiplayer scaling: [Bosses](Bosses). Its animations, attack by attack: [Boss attacks](Boss-Attacks#ash-titan).
 
 ## Structures
 
-Ten structure types generate in this world. Each is built procedurally from a layout and the world's palette.
+Eleven structure types generate in this world (the eleventh since 0.4.0). Each is built procedurally from a layout and the world's palette.
 
 | Structure | Role | Size | Rarity | Layout | Frequency | Contents |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -125,6 +131,15 @@ Ten structure types generate in this world. Each is built procedurally from a la
 | Vein Sanctuary | story | large | unique | temple | about one per 72 x 72 chunks | a chest with a Journal Page, and a painted frieze |
 | Miners' Camp | utility | medium | rare | camp | about one per 34 x 34 chunks | a member of the world's people |
 | Artisan's Workshop | secret | small | unique | vault | about one per 64 x 64 chunks | a chest with a Journal Page and the world's Hidden Doll |
+| Ember Circle | combat | medium | common | circle | about one per 18 x 18 chunks | mob spawners and a guarded loot chest |
+
+## World events
+
+While you are here, now and then (see [World events](World-Events)):
+
+- **Invasion:** three waves of the world's creatures, the last led by a glowing warlord, one of its elites; beat it within four minutes for a reward chest and 20 souls each.
+- **Surge: Magma Surge.** For two minutes the world's rule bites twice as hard. On top of it: Now and then the ground spits flame and sets you alight. Weather it for 15 souls.
+- **Travelling merchant: Wandering Free Miner**, for five minutes: Magma Flail for 8 Ash Ingot, Shell Shard for 4 Giant Ore, Drill for 16 Blazing Rock (each trade twice).
 
 ## People: Free Miner
 
@@ -160,7 +175,7 @@ Available once World 2 is open (that is, once the World 1 boss (Spore Queen) is 
 | Total Prospecting | explore | Visit the 10 structure types. | Step inside all 10 structure types of this world. | 10 souls |
 | Site Notebooks | explore | Find the 5 Journal pages. | Collect the 5 Journal Pages of this world. | 10 souls |
 | No Cooling | combat | Defeat a Slag Golem. | Land the killing blow on Slag Golem. | - |
-| Molten Armor | combat | Beat the Titan without touching lava. | Not granted by the code yet. | - |
+| Molten Armor | combat | Beat the Titan without touching lava. | Be near the Ash Titan when it dies without having touched lava during the fight. | - |
 | Too Greedy | hidden | Overheat a Foundry. | Have an Ash Foundry explode (3 heat sources, 1 in 4 chance per craft). | - |
 | Ash Doll | hidden | Find the hidden doll of the world. | Have Hidden Doll 2 in your inventory. | - |
 
