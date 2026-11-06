@@ -1,14 +1,10 @@
 # The Trading Stall and the Cycle Recap
 
-[[images/screens/recap_tools.jpg]]
-
-[[images/screens/recap_sealed.jpg]]
+## The trading stall
 
 [[images/screens/stall_peddler.jpg]]
 
 [[images/screens/stall_black_market.jpg]]
-
-## The trading stall
 
 Every people of the mod trades at a painted market stall instead of the grey villager screen: the people of each world, the Doll Peddler of the Surface, the travelling merchants of the [world events](World-Events) and the black market of a dark [karma](Karma). Vanilla villagers and wandering traders keep their own screen.
 
@@ -29,6 +25,10 @@ Every people of the mod trades at a painted market stall instead of the grey vil
 The stall is only a screen: the trades, their slots and their packets are the vanilla merchant's, so the delivery quests, the karma prices and other mods that watch trades behave as before. A client without the mod gets the vanilla screen.
 
 ## The cycle recap
+
+[[images/screens/recap_tools.jpg]]
+
+[[images/screens/recap_sealed.jpg]]
 
 When an ending's crawl is over (or skipped with Escape), the great doll opens in two halves on the recap of the cycle: the head rises, the base sinks and the parchment they held unrolls between them.
 
