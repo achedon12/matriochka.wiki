@@ -15,9 +15,9 @@ This page covers installation and your first half hour: from waking up with the 
 
 | Requirement | Version |
 | --- | --- |
-| Minecraft Java Edition | 26.3 |
+| Minecraft Java Edition | 26.3, 26.2 or 26.1.2 (one jar for each, the version is in the file name: `matriochka-<version>+26.2.jar`) |
 | Fabric Loader | 0.20 or newer |
-| Fabric API | any build for 26.3 |
+| Fabric API | any build for your Minecraft version |
 | GeckoLib | 5.5.7 or newer |
 | Java | 25 |
 | Just Enough Items (optional) | any build for 26.3: every station gets a recipe page |

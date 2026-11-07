@@ -15,6 +15,7 @@ Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**.
 | Way in | Seismic Stake: 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment |
 | [Variants](World-Variants-and-Mutations) | Dozing Ground (calm), Heaving Ground (wild) |
 | Atmosphere | Rust haze: red-brown dust in the air, grit falling off the moving ground |
+| Biomes | Its own, with two lesser biomes at its edges: Flesh Mire (mud floor) and Bare Rock (living rock floor) |
 | [Surge](World-Events#surge) | Great Quake |
 | [Travelling merchant](World-Events#travelling-merchant) | Uprooted Anchored |
 | [New gear](New-Gear) | Quake Pick |

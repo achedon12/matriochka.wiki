@@ -1,6 +1,6 @@
 # Translations
 
-Matriochka is played in five languages. Every game string is translated: item, block and creature names, the interface, quests, achievements, the Scroll and the fifty Journal pages, endings, credits and sound subtitles.
+Matriochka is played in nine languages. Every game string is translated: item, block and creature names, the interface, quests, achievements, the Scroll and the fifty Journal pages, endings, credits and sound subtitles.
 
 | Language | Minecraft code | Source |
 | --- | --- | --- |
@@ -9,6 +9,10 @@ Matriochka is played in five languages. Every game string is translated: item, b
 | Spanish (Spain) | `es_es` | `tools/i18n/es_es.json` |
 | German | `de_de` | `tools/i18n/de_de.json` |
 | Portuguese (Brazil) | `pt_br` | `tools/i18n/pt_br.json` |
+| Italian | `it_it` | `tools/i18n/it_it.json` |
+| Russian | `ru_ru` | `tools/i18n/ru_ru.json` |
+| Polish | `pl_pl` | `tools/i18n/pl_pl.json` |
+| Chinese (Simplified) | `zh_cn` | `tools/i18n/zh_cn.json` |
 
 Select the language in Minecraft's own Language screen. Any string a language does not have yet shows in English: Minecraft always loads English under the selected language.
 
@@ -20,7 +24,7 @@ English and French sit side by side in the content tables (`content.py`) and the
 - a translation whose placeholders (`%s`, `%d`, `%1$s`) differ in number from the English one is left out and reported, so a broken format can never break a tooltip; it falls back to English;
 - a missing key is left out and falls back to English.
 
-The line `translations: es_es=1802/1802 de_de=... pt_br=...` at the end of `gen.py` shows the coverage.
+The line `translations: es_es=2307/2307 de_de=... zh_cn=...` at the end of `gen.py` shows the coverage.
 
 ## Adding or fixing a translation
 
@@ -28,7 +32,7 @@ The line `translations: es_es=1802/1802 de_de=... pt_br=...` at the end of `gen.
 2. Add the keys to `tools/i18n/<code>.json` (sorted keys, UTF-8).
 3. Run `python3 tools/ui_lang.py` (only if you changed interface strings) then `python3 tools/gen.py`, and check the report.
 
-Keep the placeholders, the `\n` line breaks and the `§` codes as they are. The Scroll, the Journal pages and the endings are letters from the Artisan: they use the familiar form (`tú`, `du`, `você`), like the French `tu`. Keep item and creature names identical everywhere they are mentioned.
+Keep the placeholders, the `\n` line breaks and the `§` codes as they are. The Scroll, the Journal pages and the endings are letters from the Artisan: they use the familiar form (`tú`, `du`, `você`, `tu`, `ты`, `ty`), like the French `tu`. Keep item and creature names identical everywhere they are mentioned.
 
 ## A new language
 

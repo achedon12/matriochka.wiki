@@ -17,6 +17,7 @@ The whole world is sea. There is no dry land: you live, fight and mine under wat
 | Way in | Abyssal Pearl: 1 Double Core, 8 Unstable Alloy, 4 Inverted Crystal |
 | [Variants](World-Variants-and-Mutations) | Slack-Tide Ocean (calm), Crushing Ocean (wild) |
 | Atmosphere | Deep blue water fog closing in at 40 blocks, bubbles rising everywhere |
+| Biomes | Its own, with two lesser biomes at its edges: Coral Shelf (sand floor) and Black Trench (trench rock floor) |
 | [Surge](World-Events#surge) | Crushing Current |
 | [Travelling merchant](World-Events#travelling-merchant) | Drifting Diver |
 | [New gear](New-Gear) | Tide Harpoon |

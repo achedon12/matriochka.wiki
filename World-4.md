@@ -15,6 +15,7 @@ Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. Y
 | Way in | Storm Rod: 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment |
 | [Variants](World-Variants-and-Mutations) | Becalmed Archipelago (calm), Thundering Archipelago (wild) |
 | Atmosphere | Storm sky: slate sky, low dark clouds, grey-blue light, sparks crackling in the air |
+| Biomes | Its own, with two lesser biomes at its edges: Hail Meadows (calcite floor) and Thunder Heights (cloudstone floor) |
 | [Surge](World-Events#surge) | Tempest |
 | [Travelling merchant](World-Events#travelling-merchant) | Drifting Lighthouse Keeper |
 | [New gear](New-Gear) | Storm Javelin |

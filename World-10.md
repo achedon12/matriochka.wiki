@@ -15,6 +15,7 @@ The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synt
 | Way in | Traveller's Matryoshka: 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll |
 | [Variants](World-Variants-and-Mutations) | Tidy Workshop (calm), Cluttered Workshop (wild) |
 | Atmosphere | Warm workshop light, honey haze, wool fluff and thread scraps floating down |
+| Biomes | Its own, with two lesser biomes at its edges: Plank Floor (giant plank floor) and Lacquer Tray (lacquer block floor) |
 | [Surge](World-Events#surge) | Unravelling |
 | [Travelling merchant](World-Events#travelling-merchant) | Wandering Apprentice |
 

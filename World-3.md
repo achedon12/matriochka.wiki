@@ -15,6 +15,7 @@ Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. Y
 | Way in | Jailer's Key: 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock |
 | [Variants](World-Variants-and-Mutations) | Drowsy Dungeon (calm), Grinding Dungeon (wild) |
 | Atmosphere | Cold stone: a dark blue-grey fog, opening from 12 to 110 blocks and darker than the stone, so the halls read at a corridor's length; white-blue lamplight, cold dust settling, the odd glint of a chain |
+| Biomes | Its own, with two lesser biomes at its edges: Mossy Cells (mossy stone bricks floor) and Crumbling Wing (cracked stone bricks floor) |
 | [Surge](World-Events#surge) | Lockdown |
 | [Travelling merchant](World-Events#travelling-merchant) | Escaped Prisoner |
 | [New gear](New-Gear) | Key Chain Whip |

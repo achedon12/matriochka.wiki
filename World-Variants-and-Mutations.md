@@ -55,4 +55,6 @@ From World 6 on, the boss of a wild, hallowed or cursed world wakes mutated. A m
 | Radiant | Hallowed worlds | Every 15 seconds a pulse of light blinds, slows and outlines those around it |
 | Hollow | Cursed worlds | Every 20 seconds two creatures of its world come out of its shell |
 
+In a [New Cycle](Endings-and-New-Cycle) every boss wakes mutated, from the Block Guardian on, even in a calm world: the mutation turns with the cycle and the world (cycle 2 does not give the same boss the same mutation as cycle 3).
+
 A mutated boss drops one or two **Mutated Scales** (an epic gem worth 30 souls at the Altar) and two more Shell Shards.

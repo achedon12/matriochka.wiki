@@ -14,7 +14,7 @@ Every screen effect of Matriochka can be softened or turned off. Open the **Arti
 | Cinematics | On | Boss introductions, the title card of a world entered for the first time, and the phase freeze-frame. |
 | Attack subtitles | On | While a boss winds up an attack, its name in large letters on a lacquer cartouche, red for a signature attack, with a gilt line that shrinks until it lands. |
 | Fewer particles | Off | Two particles out of three sent by the server are skipped inside the worlds and during boss fights. The game's own Particles setting still applies on top. |
-| Gauge patterns | Off | The world's gauge on the HUD also carries a pattern: diagonal stripes past half, crosshatching in danger, so it reads without the colours. |
+| Gauge patterns | Off | The world's gauge on the HUD also carries a pattern: diagonal stripes past half, crosshatching in danger, so it reads without the colours; the boss bars show the boss's health in figures. |
 
 [[images/comfort/subtitle.jpg|alt=A boss attack subtitle on its lacquer cartouche]]
 

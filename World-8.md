@@ -15,6 +15,7 @@ Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**
 | Way in | Sapling of the Four Seasons: 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt |
 | [Variants](World-Variants-and-Mutations) | Lingering Seasons (calm), Racing Seasons (wild) |
 | Atmosphere | The light changes with the season every two minutes: pink with petals in spring, golden with pollen in summer, amber with falling leaves in autumn, blue with snow in winter |
+| Biomes | Its own, with two lesser biomes at its edges: Hourglass Dunes (temporal sand block floor) and Rust Grove (podzol floor) |
 | [Surge](World-Events#surge) | Season Rush |
 | [Travelling merchant](World-Events#travelling-merchant) | Passing Ephemeral |
 

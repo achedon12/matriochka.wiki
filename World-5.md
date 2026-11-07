@@ -15,6 +15,7 @@ Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You
 | Way in | Black Lantern: 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal |
 | [Variants](World-Variants-and-Mutations) | Glimmering Deep (calm), Starving Deep (wild) |
 | Atmosphere | Near black: the fog closes in from 4 blocks and is total by 30, so a lantern still reads across a cavern; lights look cold, rare motes and shadow wisps |
+| Biomes | Its own, with two lesser biomes at its edges: Hushed Hollow (sculk floor) and Bare Dark (umbral stone floor) |
 | [Surge](World-Events#surge) | Blackout |
 | [Travelling merchant](World-Events#travelling-merchant) | Silent Pedlar |
 | [New gear](New-Gear) | Lantern Shield |

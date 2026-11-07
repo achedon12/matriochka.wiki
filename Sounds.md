@@ -35,7 +35,7 @@ The music follows what happens (client/MusicThemes):
 | --- | --- | --- |
 | Exploring | Nothing hunts you | The world's theme, as above. |
 | Danger | Creatures have you as their target within 24 blocks (held 6 seconds after) | The lullaby at 104 bpm in A Phrygian, tremolo strings over a march drum and a drone, muffled. |
-| Boss | A Matriochka boss bar is shown | The boss theme, fiercer below a third of its health. |
+| Boss | A Matriochka boss bar is shown | The boss's own theme: the lullaby at a fighting tempo (124 to 150 bpm), in its world's key and mode, led by its world's instrument (`music.boss_w0` to `music.boss_w10`). Below a third of its health, the shared final theme. |
 
 Changing state fades the playing theme out (one second) before the next fades in (one and a half): two themes never play together. When the danger or the fight is over, the world theme comes back after a few seconds instead of the usual minutes of silence.
 

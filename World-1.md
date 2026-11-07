@@ -15,6 +15,7 @@ Toxic Jungle is world 1 of 10, in the learning tier. Its rule is **Toxin**. You 
 | Seed | 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla) |
 | [Variants](World-Variants-and-Mutations) | Withered Jungle (calm), Overgrown Jungle (wild) |
 | Atmosphere | Spore haze: green-gold fog closing in at 90 blocks, filtered green sunlight, spores drifting everywhere |
+| Biomes | Its own, with two lesser biomes at its edges: Bloom Hollow (moss block floor) and Rot Marsh (mud floor) |
 | [Surge](World-Events#surge) | Spore Bloom |
 | [Travelling merchant](World-Events#travelling-merchant) | Wandering Gatherer |
 | [New gear](New-Gear) | Spore Bow |

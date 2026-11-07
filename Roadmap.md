@@ -39,7 +39,7 @@ Matriochka is an alpha, at 0.4.0. The whole story can be played from the Surface
 
 - [World 0](World-0), opened by the ten [hidden dolls](Hidden-Dolls) nested in order, with its Obsession rule and the Artisan's Shadow.
 - The three [endings](Endings-and-New-Cycle) (Sealed, Absorbed, Set Down the Tools), each with a crawl on the Scroll, the credits and an advancement, and the New Cycle with stronger worlds.
-- The fifty Journal pages, in all five languages, with the coded pages in the Artisan's cipher (see [The Artisan's Journal](Artisans-Journal)).
+- The fifty Journal pages, in all nine languages, with the coded pages in the Artisan's cipher (see [The Artisan's Journal](Artisans-Journal)).
 - [World variants](World-Variants-and-Mutations) chosen while a Seed or rite site hatches, the karma variants at +100 and -100, and boss mutations from World 6.
 
 **Worlds**
@@ -60,7 +60,8 @@ Matriochka is an alpha, at 0.4.0. The whole story can be played from the Surface
 - The story and hardcore difficulty modes (see [Configuration](Configuration)).
 - Villager diamond trades held back until World 5.
 - The mod's own [sounds and music](Sounds), synthesized from seeded recipes.
-- Recipe pages in Just Enough Items (optional). EMI has no build for Minecraft 26.3, so there is no EMI support.
+- Recipe pages in Just Enough Items and Roughly Enough Items, and World Block and Seed details in Jade (all optional). EMI has no build for Minecraft 26.x yet.
+- One jar for each of Minecraft 26.3, 26.2 and 26.1.2; 26.4 once it is released.
 
 ## Art
 

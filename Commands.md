@@ -14,6 +14,8 @@ All commands live under `/matriochka`. Group commands, the trial commands and th
 | `/matriochka group disband` | leader | Dissolves the group |
 | `/matriochka karma show` | everyone | Shows your karma and souls |
 | `/matriochka cycle show` | everyone | Shows your group's cycle |
+| `/matriochka difficulty` | everyone | Shows the server's Matriochka difficulty |
+| `/matriochka difficulty <story\|normal\|nightmare\|hardcore>` | op | Sets the difficulty for the whole server and writes it to `config/matriochka.json` (see [Configuration](Configuration)); bosses woken after it use it |
 | `/matriochka karma add <player> <amount>` | op | Adds karma (-200 to 200); karma stays between -100 and 100 |
 | `/matriochka karma soul <player> <amount>` | op | Gives souls (0 to 100000) |
 | `/matriochka progression show <player>` | op | Shows the highest boss beaten by the player's group |

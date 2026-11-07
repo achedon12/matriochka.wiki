@@ -6,7 +6,8 @@ Matriochka is open source under the MIT License (code only; models, textures and
 
 - Java 25 (the Gradle build targets release 25).
 - Python 3 for the content generator.
-- The vanilla world generation templates ship in `tools/vanilla`; `MC_DATA` can point to another extracted 26.3 data folder.
+- The vanilla world generation templates ship in `tools/vanilla` (26.3) and `tools/vanilla_<mc>` (the older versions); `MC_DATA` can point to another extracted data folder.
+- **Minecraft versions:** the code and content are shared; `versions/<mc>/` holds what differs (dependencies, the few renamed calls in `Mc`, `McBlocks`, `McEntities`, `McClient`, `McTest`, and the world generation in that version's format). After `python3 tools/gen.py`, run `python3 tools/versions.py` and `python3 tools/check_refs.py`; build or test another version with `-Pmc=26.2` or `-Pmc=26.1.2`.
 - For the sounds only: numpy and ffmpeg with libvorbis, needed only when a sound recipe changed (see [Sounds](Sounds#changing-a-sound)).
 
 ## Project layout
@@ -45,7 +46,7 @@ Everything that comes from the content table is generated. Edit `tools/content.p
 python3 tools/gen.py
 ```
 
-It rewrites the textures, GeckoLib models and animations, the lang files of the five languages, the dimensions, biomes, structures, advancements and loot tables, and `src/main/java/fr/achedon12/matriochka/content/Content.java`. Do not edit generated files by hand; your changes would be overwritten.
+It rewrites the textures, GeckoLib models and animations, the lang files of the nine languages, the dimensions, biomes, structures, advancements and loot tables, and `src/main/java/fr/achedon12/matriochka/content/Content.java`. Do not edit generated files by hand; your changes would be overwritten.
 
 Hand-written logic lives in Java: recipes in `content/Recipes.java`, world rules in `rules/WorldRules.java`, hatching conditions in `block/Blocks2.java`, the boss attack system in `entity/MatrioBoss.java`, creature behaviors in `entity/MatrioMob.java`, item uses in `item/MatrioItem.java`, commands in `command/MatrioCommand.java`, config in `world/Config.java`.
 

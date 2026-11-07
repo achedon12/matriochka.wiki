@@ -15,6 +15,7 @@ Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You op
 | Way in | Ember Heart: 1 Queen Core, 8 Sporite, 16 Spores |
 | [Variants](World-Variants-and-Mutations) | Cooling Veins (calm), Erupting Veins (wild) |
 | Atmosphere | Heat: orange haze, hot light, embers and ash falling |
+| Biomes | Its own, with two lesser biomes at its edges: Ember Fields (ember stone floor) and Ash Drifts (smooth basalt floor) |
 | [Surge](World-Events#surge) | Magma Surge |
 | [Travelling merchant](World-Events#travelling-merchant) | Wandering Free Miner |
 | [New gear](New-Gear) | Magma Flail |

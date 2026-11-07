@@ -15,6 +15,7 @@ Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You
 | Way in | Twin Mirrors: 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment |
 | [Variants](World-Variants-and-Mutations) | Steady Realm (calm), Spinning Realm (wild) |
 | Atmosphere | Inverted pastel: a mint sky over pink fog, lilac clouds, mirror shards falling upward |
+| Biomes | Its own, with two lesser biomes at its edges: Crystal Fields (amethyst block floor) and Mirror Flats (smooth quartz floor) |
 | [Surge](World-Events#surge) | Gravity Storm |
 | [Travelling merchant](World-Events#travelling-merchant) | Stray Reflection |
 

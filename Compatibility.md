@@ -1,6 +1,10 @@
 # Compatibility
 
-Matriochka needs only Fabric API and GeckoLib. Every integration below is optional: the mod is compiled against nothing but Mod Menu's API (and JEI's), and loads the same without any of them.
+Matriochka needs only Fabric API and GeckoLib. Every integration below is optional: the mod is only compiled against the APIs of Mod Menu, Just Enough Items, Roughly Enough Items and Jade, and loads the same without any of them.
+
+## Minecraft versions
+
+There is one jar for each of Minecraft **26.3**, **26.2** and **26.1.2**, with the same content; take the one whose name ends in your version (`+26.3`, `+26.2`, `+26.1.2`). Each needs the Fabric API and GeckoLib of its own Minecraft version. Older versions (1.21 and before) are not planned: the mod is built on the 26.x data formats.
 
 Checked on Modrinth for Minecraft 26.3 on Fabric (November 2026):
 
@@ -15,6 +19,10 @@ Checked on Modrinth for Minecraft 26.3 on Fabric (November 2026):
 | Sophisticated Backpacks | no (NeoForge only) | — |
 | Mod Menu | yes (21.0.0) | Integrated: info screen, comfort options and links |
 | Just Enough Items | yes | Integrated since 0.3.0: station recipe pages |
+| Roughly Enough Items | yes (26.3.823, 26.2.820, 26.1.818) | Integrated: the same station recipe pages, the station as workstation |
+| Jade | yes (26.3.5, 26.2.11, 26.1.11) | Integrated: a World Block names its world, variant and cycle; a planted Seed or rite names the world it opens |
+| EMI | not yet for 26.x | — (EMI also reads JEI plugins once it is out) |
+| WTHIT | 26.2 and 26.1 only | Not integrated; Jade covers it |
 
 ## Sodium and Iris
 
@@ -25,7 +33,7 @@ Matriochka does not touch chunk rendering, so Sodium's renderer has nothing to c
 - **The HUD, the Journal and the station screens** are drawn through the GUI only.
 - The client mixins stay out of world rendering: one draws the Matriochka bosses' own bars in place of vanilla's (other mods' and vanilla's bars keep their look), the others set the music, the camera's field of view and shake, the trader screen and the particle budget.
 
-To try them in a dev client: `./gradlew runClient -Pcompat` adds Sodium, Iris and Mod Menu (versions in `gradle.properties`). Worth a look under a shader pack: the World Block's island and sun, the boss glow layers, and World 5 (darkness) and World 7 (underwater fog).
+To try them in a dev client: `./gradlew runClient -Pcompat` adds Sodium, Iris and Mod Menu (versions in `versions/<mc>/gradle.properties`); `-Prei` and `-Pjade` add REI and Jade. Worth a look under a shader pack: the World Block's island and sun, the boss glow layers, and World 5 (darkness) and World 7 (underwater fog).
 
 ## Map mods
 
@@ -49,4 +57,4 @@ Traveler's Backpack was checked against every progression gate. None of them loo
 
 ## Mod Menu
 
-Matriochka's entry shows its translated summary and description, links to the wiki, the Discord and the issue tracker, and its configure button opens a small info screen (version, what the mod is, where the server rules live, links to the wiki and the website) with a **Comfort** button that opens the comfort options, the same screen as the Journal's (see [Accessibility](Accessibility)).
+Matriochka's entry shows its translated summary and description, links to the wiki, the Discord and the issue tracker, and its configure button opens the comfort options, the same screen as the Journal's (see [Accessibility](Accessibility)); the info screen (version, server rules, links) stays a button away in the Journal.
