@@ -6,10 +6,10 @@ The Artisan's Scroll you wake up with becomes the Journal once the Block Guardia
 
 | Ribbon | Content |
 | --- | --- |
-| Objective | What to do next, your Doll of Life, your group, the pages found, your title, the cycle and the endings you have seen. After an ending, the **New Cycle** button (click twice to confirm, see [Endings and the New Cycle](Endings-and-New-Cycle)). |
-| Quests | The quests of each world and the Karma Paths chapter, with the karma choices (see [Quests](Quests)). |
-| Karma | Your karma, your souls and what your karma changes (see [Souls and karma](Souls-and-Karma)). |
-| Worlds | The bosses beaten and the worlds open; a seal marks a world's variant (see [World variants](World-Variants-and-Mutations)). |
+| Objective | What to do next, your Doll of Life, your group, the pages found, your title, the cycle and the endings you have seen. After an ending, the **New Cycle** button (click twice to confirm). |
+| Quests | The quests of each world, with the karma choices. |
+| Karma | Your karma, your souls and what your karma changes. |
+| Worlds | The worlds nested as dolls (painted when beaten, pulsing when open, bare wood when locked, yours ringed in gold) and, for each world, what you have gathered: its five Journal pages, its hidden doll, its rite and its boss, with the share of it all. |
 | Scroll | The five pages of the original Scroll. |
 | Pages | The Journal pages you found, and their text. |
 
@@ -29,7 +29,7 @@ In the Pages tab, the left page lists the ten worlds with five pips each: grey f
 
 ### Coded pages
 
-Page 4 of every world is written in the Artisan's cipher, and tells which doll holds that world's hidden doll (see [Hidden Dolls](Hidden-Dolls)). The Journal deciphers it once your group has beaten the world's boss, or while you carry that world's core. The cipher is simple enough to break by hand: each letter is mirrored through the alphabet, then shifted by the world's number.
+Page 4 of every world is written in the Artisan's cipher. The Journal deciphers it once your group has beaten the world's boss, or while you carry that world's core. The cipher is simple enough to break by hand: each letter is mirrored through the alphabet, then shifted by the world's number.
 
 ## What the pages reveal
 
