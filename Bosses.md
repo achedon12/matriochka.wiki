@@ -33,7 +33,7 @@ Every boss is heard before it is seen: while it is near and idle, it has a prese
 Each boss has three attacks, a light one, a medium one and a signature one, and cycles through three states.
 
 1. **Chase.** The boss walks (or flies, or swims) toward its target and picks an attack when one is off cooldown, after at least half a second of chasing.
-2. **Telegraph.** It stops, plays the attack's own windup animation (each one shows what is coming, see [Boss attacks](Boss-Attacks)) and a world-specific sound, and the attack name appears above your hotbar (gold for medium, red for the signature). For medium and signature attacks a ring of particles marks the area it aimed at (radius 3, or 5 for the signature, with flames).
+2. **Telegraph.** It stops, plays its charge or strike animation and a world-specific sound, and the attack name appears above your hotbar (gold for medium, red for the signature). For medium and signature attacks a ring of particles marks the area it aimed at (radius 3, or 5 for the signature, with flames).
 3. **Execution.** The attack fires. The aim point is locked when the telegraph starts, so moving away during the telegraph is the main way to dodge.
 4. **Opening.** After a medium or signature attack the boss rests. During this window it takes **150%** damage; the rest of the time it takes only **75%**. Light attacks have no opening.
 
@@ -57,16 +57,6 @@ The telegraph and opening lengths depend on the world tier.
 
 The Unfinished borrows the attacks of the world its current shell copies but always keeps the shortest tier, World 10 (12-tick telegraph, 30-tick opening), on every shell: the final fight tests everything at the fastest pace. A World Block shaken from outside to help makes a boss stagger and stay open for 3 seconds (see [Effects between the scales](Effects-Between-the-Scales#shaking-the-block-on-purpose)).
 
-## Animations and cinematics
-
-- **Every attack has its own animation**: a windup held during the telegraph (the Guardian heaves a torn block overhead, the Queen's egg sac swells, the Titan lifts its hammer, the Jailer spreads its arms like walls, the Light Eater sinks low to stalk...), the strike, then a spent pose that lasts exactly as long as the opening. Each boss also has its own phase change (the Guardian rebuilds itself, the Queen folds into her cocoon, the Jailer turns its key, the Unfinished paints a new face) and its own fall, which plays out for two seconds. Shots and contact sheets of all of them: [Boss attacks](Boss-Attacks).
-- **Introduction.** When a boss wakes, letterbox bars slide in, the camera turns toward it with a slow push-in and a framed title card shows its name and title. The fight does not wait for it.
-- **Attack subtitles.** While a boss winds up, the attack's name shows in large letters on a lacquer cartouche, red for the signature, with a line that shrinks until it lands.
-- **Phase break.** A freeze-frame flash and the shell's number; heavy blows shake the camera.
-- **World particles.** Attacks spray their world's particles where they land and around their warning ring.
-- All of these can be softened or turned off in the [comfort options](Accessibility). The bosses of the [Trials](Trials) skip the introduction.
-- Bosses are not hurt by their own toxic cloud, nor struck by the lightning they call down (a player's lightning still hits them). The Jailer's floor cage only closes on the fighters, not on spectators or creative players watching.
-
 ## Phases
 
 - Most bosses change phase at **66%** and **33%** of their health. The Block Guardian has one change at **50%**. The Unfinished breaks a shell at every 10%.
@@ -81,10 +71,34 @@ When a boss dies, every player within 64 blocks:
 - marks the boss as defeated for their group (this unlocks the way into the next world, recipes and gates);
 - gets 100 souls and the kill for quests;
 - gets one Doll of Life layer back, and one extra maximum layer after the bosses of worlds 1, 5 and 8 (see [Doll of Life and death](Doll-of-Life-and-Death));
-- gets 3 Shell Shards, the material of class upgrades and of the last [talents](Talents) of each branch;
+- gets 3 Shell Shards, the material of class upgrades;
 - reads the boss's revelation line in chat.
 
-The boss drops its core, which opens the way into the next world (the World 10 core is a trophy); the bosses of Worlds 1 to 9 drop no World Soil. The Block Guardian also drops a Matrix Workbench and 4 World Soil 0, the soil the World 1 Seed is planted on, and turns every Artisan's Scroll it finds in nearby inventories into the Journal. The World 9 boss also drops the Key of the Last Doll. Each boss gives 200 experience.
+Once it has folded into its doll, the boss drops its core, which opens the way into the next world (the World 10 core is a trophy); the bosses of Worlds 1 to 9 drop no World Soil. The Block Guardian also drops a Matrix Workbench and 4 World Soil 0, the soil the World 1 Seed is planted on, and turns every Artisan's Scroll it finds in nearby inventories into the Journal. The World 9 boss also drops the Key of the Last Doll. Each boss gives 200 experience.
+
+## The boss bar
+
+Every boss has a bar of its own, drawn for what it is and the world it rules, in place of vanilla's:
+
+| Boss | Its bar | Its gauge |
+| --- | --- | --- |
+| Block Guardian | mossy stone, runed pillars with floating cubes | stone blocks filling one by one |
+| Spore Queen | ribbed chitin, mushroom clusters, a toxin pod | a bubbling toxic sludge |
+| Ash Titan | riveted black iron, furnaces and a smoking stack | molten metal under a bright crust |
+| Grand Jailer | dark iron, padlocks, chains, bars across the gauge | blue soul fire |
+| Storm King | a copper conduit in storm clouds, lightning rods | a lightning arc |
+| Light Eater | smoke and tendrils, a violet eye at each end | a dark that swallows motes of light |
+| Your Double | a mirror, mint above and pink below | a mirrored gauge that empties from both ends |
+| Pressure Leviathan | a brass diving pipe, a porthole and a pressure dial | deep water |
+| Master of Seasons | clockwork brass, a gear and a clock | the four seasons along its quarters |
+| Heart of the Terrain | layered rock with red veins, a heart crystal | a heartbeat running along it |
+| The Unfinished | a doll painted at one end and sketched at the other | red lacquer over pencil hatching, ten shells |
+
+The damage just taken lingers as a pale trail, each phase is a notch on the gauge, the name flashes when the boss is hit, and the ends of the bar come alive (the clock turns, the heart beats, the furnaces flicker).
+
+## Defeat
+
+A fallen boss folds back into its doll while its death animation plays: two rings of gold, one rising from its feet and one coming down from above its head, close on it. Its name is sealed on a card ("Sealed back in its doll"), and its relics fall from a column of light once the doll has closed, about two seconds after the last blow. A boss removed before that (its chunk unloaded) still leaves its relics where it stood.
 
 ## Multiplayer scaling
 
