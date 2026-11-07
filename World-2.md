@@ -1,6 +1,6 @@
 # World 2: Giant Veins
 
-Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You open it with the World 2 Seed, made from the core of the World 1 boss (Spore Queen).
+Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You open it with the Ember Heart, made from the core of the World 1 boss (Spore Queen).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You op
 | Boss | Ash Titan (675 health, 14.4 damage) |
 | Core | Titan Core |
 | People | Free Miner |
-| Seed | 1 Queen Core, 8 Sporite, 16 Spores |
+| Way in | Ember Heart: 1 Queen Core, 8 Sporite, 16 Spores |
 | [Variants](World-Variants-and-Mutations) | Cooling Veins (calm), Erupting Veins (wild) |
 | Atmosphere | Heat: orange haze, hot light, embers and ash falling |
 | [Surge](World-Events#surge) | Magma Surge |
@@ -21,9 +21,8 @@ Giant Veins is world 2 of 10, in the learning tier. Its rule is **Heat**. You op
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 1 boss (Spore Queen) is defeated): 1 Queen Core, 8 Sporite, 16 Spores.
-- **Soil:** tilled World Soil 1.
-- **Hatching condition:** Lava, a magma block or a campfire within 3 blocks horizontally and 1 block vertically.
+- **Recipe of the Ember Heart** (Matrix Workbench, after the World 1 boss (Spore Queen) is defeated): 1 Queen Core, 8 Sporite, 16 Spores.
+- **Rite:** Set it down within 3 blocks of lava, with at least 4 Ashrock around it. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -79,7 +78,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Ice Bread | food | common (1) | Slows heat for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 | Magma Flail | weapon | rare (10) | 11 damage, slow. Sets its target ablaze; every third blow bursts into a ring of flame within 3 blocks. Warms you in the Veins. Ash Foundry. See [New gear](New-Gear). |
 
-The World 2 Seed and the Hidden Doll 2 are listed on the [Items](Items) page.
+The Ember Heart and the Hidden Doll 2 are listed on the [Items](Items) page.
 
 ## Station: Ash Foundry
 
@@ -104,7 +103,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Ash Titan
 
-675 health, 14.4 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Titan Core, 4 World Soil 2, and every player within 64 blocks gets 100 souls and credit for the kill.
+675 health, 14.4 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Titan Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

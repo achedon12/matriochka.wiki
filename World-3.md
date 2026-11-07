@@ -1,6 +1,6 @@
 # World 3: Endless Dungeon
 
-Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. You open it with the World 3 Seed, made from the core of the World 2 boss (Ash Titan).
+Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. You open it with the Jailer's Key, made from the core of the World 2 boss (Ash Titan).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. Y
 | Boss | Grand Jailer (911 health, 17.3 damage) |
 | Core | Jailer Core |
 | People | Prisoner |
-| Seed | 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock |
+| Way in | Jailer's Key: 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock |
 | [Variants](World-Variants-and-Mutations) | Drowsy Dungeon (calm), Grinding Dungeon (wild) |
 | Atmosphere | Cold stone: a dark blue-grey fog, opening from 12 to 110 blocks and darker than the stone, so the halls read at a corridor's length; white-blue lamplight, cold dust settling, the odd glint of a chain |
 | [Surge](World-Events#surge) | Lockdown |
@@ -21,9 +21,8 @@ Endless Dungeon is world 3 of 10, in the learning tier. Its rule is **Locks**. Y
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 2 boss (Ash Titan) is defeated): 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock.
-- **Soil:** tilled World Soil 2.
-- **Hatching condition:** A redstone signal powering the seed or the World Soil under it.
+- **Recipe of the Jailer's Key** (Matrix Workbench, after the World 2 boss (Ash Titan) is defeated): 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock.
+- **Rite:** Set it against an iron door and give it a redstone signal (a lever, a button). See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -115,7 +114,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Cell Ration | food | common (1) | Long-lasting saturation. Food: 6 hunger, 0.8 saturation, always edible. |
 | Key Chain Whip | weapon | rare (10) | 9 damage, quick, 2.5 blocks more reach. Every lash slows the foe and drags it toward you (never a boss). Jailer's Table. See [New gear](New-Gear). |
 
-The World 3 Seed and the Hidden Doll 3 are listed on the [Items](Items) page.
+The Jailer's Key and the Hidden Doll 3 are listed on the [Items](Items) page.
 
 ## Station: Jailer's Table
 
@@ -142,7 +141,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Grand Jailer
 
-911 health, 17.3 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Jailer Core, 4 World Soil 3, and every player within 64 blocks gets 100 souls and credit for the kill.
+911 health, 17.3 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Jailer Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

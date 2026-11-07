@@ -1,12 +1,12 @@
 # Multiplayer and groups
 
-Matriochka plays the same in singleplayer and on servers. Progression belongs to a group: a Seed opens a world for the whole group, and a boss beaten by the group stays beaten for everyone in it.
+Matriochka plays the same in singleplayer and on servers. Progression belongs to a group: a Seed or rite opens a world for the whole group, and a boss beaten by the group stays beaten for everyone in it.
 
 ## Groups
 
 - Every player starts in a group of one, and leads it.
 - Up to **8 players** per group by default (the config value `maxGroupSize`).
-- A group shares: defeated bosses, unlocked recipes and Seeds, world parcels and World Blocks, world variants, the [Refuge Doll](Refuge-Doll) room, the cycle, class level caps and gates.
+- A group shares: defeated bosses, unlocked recipes and the ways into the worlds, world parcels and World Blocks, world variants, the [Refuge Doll](Refuge-Doll) room, the cycle, class level caps and gates.
 - Each player keeps their own: souls, karma, Doll of Life layers, quests, achievements, Journal pages, endings, Soul Cradles, inventory.
 
 ## Commands

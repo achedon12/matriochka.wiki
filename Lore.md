@@ -12,7 +12,7 @@ The scroll's five pages:
 | --- | --- | --- |
 | 1 | Every block can hold a world | Look closely at a block of earth. Inside, there may be a forest, a forge, a prison. I built ten of them, one inside the other. |
 | 2 | Your objective | Find the Guardian's Sanctuary, wake it at its altar and take its core. With it, the first world can open. |
-| 3 | The way down | Craft a Seed at the Matrix Workbench. Till World Soil, plant the Seed, feed its condition. Enter the block, defeat its boss, take its core. Again. |
+| 3 | The way down | Craft the way into the next world at the Matrix Workbench: a Seed for the first, an object and its rite for each one after. Enter the block, defeat its boss, take its core. Again. |
 | 4 | Surviving | Death sends you back outside. A Doll of Life breaks a layer instead. A Soul Cradle lets you wake inside a world. A death chest keeps what you carried. |
 | 5 | Choices | Every item holds a soul. Purify it, or devour it. Every piece of gear gets a class when it is made. I will not tell you more. I wrote this for you. |
 

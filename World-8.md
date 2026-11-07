@@ -1,6 +1,6 @@
 # World 8: Hastened Seasons
 
-Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**. You open it with the World 8 Seed, made from the core of the World 7 boss (Pressure Leviathan).
+Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**. You open it with the Sapling of the Four Seasons, made from the core of the World 7 boss (Pressure Leviathan).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**
 | Boss | Master of Seasons (4086 health, 43 damage) |
 | Core | Seasons Core |
 | People | Ephemeral |
-| Seed | 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt |
+| Way in | Sapling of the Four Seasons: 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt |
 | [Variants](World-Variants-and-Mutations) | Lingering Seasons (calm), Racing Seasons (wild) |
 | Atmosphere | The light changes with the season every two minutes: pink with petals in spring, golden with pollen in summer, amber with falling leaves in autumn, blue with snow in winter |
 | [Surge](World-Events#surge) | Season Rush |
@@ -20,9 +20,8 @@ Hastened Seasons is world 8 of 10, in the expertise tier. Its rule is **Season**
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 7 boss (Pressure Leviathan) is defeated): 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt.
-- **Soil:** tilled World Soil 7.
-- **Hatching condition:** Dawn or dusk on the overworld clock: time 22500 to 1500, or 11500 to 13500.
+- **Recipe of the Sapling of the Four Seasons** (Matrix Workbench, after the World 7 boss (Pressure Leviathan) is defeated): 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt.
+- **Rite:** Plant it on grass or dirt. It opens at dawn or dusk on the overworld clock (time 22500 to 1500, or 11500 to 13500). See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -64,7 +63,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Temporal Sand | dust | rare (10) | Base of World 8 gear. |
-| Season Fragment | gem | epic (30) | World 9 Seed. |
+| Season Fragment | gem | epic (30) | The Seismic Stake (World 9). |
 | Hourglass | hourglass | epic (30) | Slows the world cycle. In code: Right-click: pauses the World 8 fast clock for 90 s. 5 min cooldown. |
 | Season Preserve | consumable | common (1) | Protects from the current season. In code: Right-click: immune to season effects for 2 minutes. |
 | Scythe of Seasons | weapon | epic (30) | Sword-type weapon, about 28 attack damage. Gets a random class when crafted. |
@@ -74,7 +73,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Seasonal Boots | armor | epic (30) | 4 armor, 3 toughness, +2 max health |
 | Season Jam | food | common (1) | Protection from the season for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
-The World 8 Seed and the Hidden Doll 8 are listed on the [Items](Items) page.
+The Sapling of the Four Seasons and the Hidden Doll 8 are listed on the [Items](Items) page.
 
 ## Station: Time Workshop
 
@@ -98,7 +97,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Master of Seasons
 
-4086 health, 43 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Seasons Core, 4 World Soil 8, and every player within 64 blocks gets 100 souls and credit for the kill.
+4086 health, 43 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Seasons Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Achievements
 
-Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten per tab. Each tab has 3 progress, 3 exploration, 2 combat and 2 hidden achievements. The tab of a world appears when you craft or find its Seed, or enter it. A separate **Endings** tab, which appears when the Unfinished falls, holds four more advancements (see [below](#endings)).
+Matriochka adds 100 achievements as vanilla advancements: one tab per world, ten per tab. Each tab has 3 progress, 3 exploration, 2 combat and 2 hidden achievements. The tab of a world appears when you craft or find the object that opens it (its Seed or rite object), or enter it. A separate **Endings** tab, which appears when the Unfinished falls, holds four more advancements (see [below](#endings)).
 
 ## Rewards
 

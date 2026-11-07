@@ -42,7 +42,7 @@ The mod reads `config/matriochka.json` when the game or server starts. If the fi
 | `worldEventCooldown` | `10` | Minutes of quiet after an event in the same world and parcel |
 | `invasionWeight`, `surgeWeight`, `merchantWeight` | `3`, `3`, `2` | How often each kind of event is picked |
 
-A group that already holds a parcel is never stopped by `maxActiveGroups` or `maxParcels`. When a new group would go over a limit, its Seed stays unhatched and tells its planter every few seconds that the server is full; it hatches on its own once room is made (a group disbanded, a limit raised).
+A group that already holds a parcel is never stopped by `maxActiveGroups` or `maxParcels`. When a new group would go over a limit, its Seed or rite site stays unhatched and tells whoever set it down every few seconds that the server is full; it hatches on its own once room is made (a group disbanded, a limit raised).
 
 The file is rewritten with every key at start-up, so a file from an older version gains the new keys with their defaults.
 

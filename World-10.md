@@ -1,6 +1,6 @@
 # World 10: The Giant Workshop
 
-The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synthesis**. You open it with the World 10 Seed, made from the core of the World 9 boss (Heart of the Terrain).
+The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synthesis**. You open it with the Traveller's Matryoshka, made from the core of the World 9 boss (Heart of the Terrain).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synt
 | Boss | The Unfinished (14894 health, 61.9 damage) |
 | Core | Unfinished Core |
 | People | Old Apprentice |
-| Seed | 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll |
+| Way in | Traveller's Matryoshka: 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll |
 | [Variants](World-Variants-and-Mutations) | Tidy Workshop (calm), Cluttered Workshop (wild) |
 | Atmosphere | Warm workshop light, honey haze, wool fluff and thread scraps floating down |
 | [Surge](World-Events#surge) | Unravelling |
@@ -20,9 +20,8 @@ The Giant Workshop is world 10 of 10, in the final exam tier. Its rule is **Synt
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 9 boss (Heart of the Terrain) is defeated): 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll.
-- **Soil:** tilled World Soil 9.
-- **Hatching condition:** No condition. The seed hatches on its own.
+- **Recipe of the Traveller's Matryoshka** (Matrix Workbench, after the World 9 boss (Heart of the Terrain) is defeated): 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll.
+- **Rite:** Set it down anywhere. It is ready at once. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -55,7 +54,7 @@ World 10 is the Artisan's workshop seen by a doll. On its felt floor lie things 
 
 The Titanic Workbench is a carpenter's bench as tall as a house: four great legs, a 33-block top reached by a ladder up one leg, the Artisan's hammer, saw, rule, spool and nails on it, and hidden chests in its drawer, on the spool and under it.
 
-At the centre of its top, a birch board in a gold frame holds the **Maquette**: a scale model of your own base. When your group's World 10 Seed hatches, the 64 x 32 x 64 blocks around it (8 below, 24 above) are sampled at a quarter scale, each 4 x 4 x 4 cube becoming its most common solid block. The first time someone of your group comes to the workbench, the 16 x 8 x 16 model is built there with real blocks. Water shows as light blue glass, lava as orange glass, falling blocks as sandstone or cobblestone, chests and other block entities as spruce planks, and your World Block as gold.
+At the centre of its top, a birch board in a gold frame holds the **Maquette**: a scale model of your own base. When your group's Traveller's Matryoshka opens World 10, the 64 x 32 x 64 blocks around it (8 below, 24 above) are sampled at a quarter scale, each 4 x 4 x 4 cube becoming its most common solid block. The first time someone of your group comes to the workbench, the 16 x 8 x 16 model is built there with real blocks. Water shows as light blue glass, lava as orange glass, falling blocks as sandstone or cobblestone, chests and other block entities as spruce planks, and your World Block as gold.
 
 A World 10 opened before the Maquette existed uses the group's first World Block, its bed or the world spawn instead, sampled from a member of the owning group.
 
@@ -96,7 +95,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Artisan Boots | armor | legendary (100) | 5 armor, 4 toughness, +4 max health |
 | Workshop Feast | food | common (1) | Every dish's effect for 2 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 
-The World 10 Seed and the Hidden Doll 10 are listed on the [Items](Items) page.
+The Traveller's Matryoshka and the Hidden Doll 10 are listed on the [Items](Items) page.
 
 ## Station: Final Loom
 

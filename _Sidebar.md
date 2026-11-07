@@ -3,6 +3,7 @@
 **Playing**
 - [Getting started](Getting-Started)
 - [Core loop](Core-Loop)
+- [The way into each world](The-Way-Into-Each-World)
 - [Progression gates](Progression-Gates)
 - [Doll of Life and death](Doll-of-Life-and-Death)
 - [Souls and karma](Souls-and-Karma)

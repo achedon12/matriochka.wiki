@@ -5,11 +5,11 @@ Short answers to the questions that come up most. Each links to the page with th
 **Where is the Block Guardian?**
 In the Guardian's Sanctuary on the Surface: a polished deepslate disc with eight stone pillars around an altar. One generates about every 24 x 24 chunks. Use the altar to wake it. See [Getting started](Getting-Started).
 
-**My Seed does not hatch.**
-Check three things: the soil is the World Soil of the previous world, it is tilled, and the world's condition is met (smoke puffs mean it is waiting). On a server that caps groups or parcels, a Seed also waits while the server is full and tells you so (see [Configuration](Configuration)). World 2 wants lava, magma or a campfire within 3 blocks; World 5 wants light level 3 or lower; World 6 wants y 100 or higher; World 8 wants dawn or dusk. See [Core loop](Core-Loop#seeds).
+**My world does not open.**
+Smoke puffs mean the Seed or rite site is waiting. The World 1 Seed needs tilled World Soil 0 and water within 4 blocks. Every other world opens with its own object and rite, and a rite site tells you, when you are close, what it still lacks: for example lava and 4 Ashrock for the Ember Heart, an iron door and a redstone signal for the Jailer's Key, a storm or a Storm Essence for the Storm Rod, dawn or dusk for the Sapling. On a server that caps groups or parcels, it also waits while the server is full and tells you so (see [Configuration](Configuration)). See [The way into each world](The-Way-Into-Each-World).
 
 **"Your group has not defeated the boss of world n yet."**
-Seeds check your group's progression. Beat the previous boss, or join the group that did.
+Seeds and rite objects check your group's progression. Beat the previous boss, or join the group that did.
 
 **I cannot see a recipe at the station.**
 Locked recipes are hidden until your group beats the boss that unlocks them. Station recipes are listed on each world page.
@@ -24,7 +24,7 @@ They are in a death chest where you died (or at the arena entrance). Chat gave y
 Place a Soul Cradle in the world before you die. Otherwise walk back to your World Block.
 
 **I broke my World Block. Is my world gone?**
-No. You got a Cracked Doll: right-click a block face with it to put the World Block back. Planting a new Seed of that world also leads back to the same place.
+No. You got a Cracked Doll: right-click a block face with it to put the World Block back. Opening that world again with its Seed or rite also leads back to the same place.
 
 **Can I use elytra in the floating islands?**
 Not before your group beats the World 8 boss. Elytra flight stops in worlds 4, 6 and 9 until then. Use the Glider and the Grappling Hook.

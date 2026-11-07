@@ -1,6 +1,6 @@
 # World 9: Restless Ground
 
-Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**. You open it with the World 9 Seed, made from the core of the World 8 boss (Master of Seasons).
+Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**. You open it with the Seismic Stake, made from the core of the World 8 boss (Master of Seasons).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**.
 | Boss | Heart of the Terrain (5516 health, 51.6 damage) |
 | Core | Terrain Core |
 | People | Anchored |
-| Seed | 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment |
+| Way in | Seismic Stake: 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment |
 | [Variants](World-Variants-and-Mutations) | Dozing Ground (calm), Heaving Ground (wild) |
 | Atmosphere | Rust haze: red-brown dust in the air, grit falling off the moving ground |
 | [Surge](World-Events#surge) | Great Quake |
@@ -21,9 +21,8 @@ Restless Ground is world 9 of 10, in the expertise tier. Its rule is **Tremor**.
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 8 boss (Master of Seasons) is defeated): 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment.
-- **Soil:** tilled World Soil 8.
-- **Hatching condition:** A redstone signal powering the seed or the World Soil under it, as for World 3.
+- **Recipe of the Seismic Stake** (Matrix Workbench, after the World 8 boss (Master of Seasons) is defeated): 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment.
+- **Rite:** Drive it into stone or deepslate below y 40. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -96,7 +95,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Terrain Fragment | resource | rare (10) | Base of World 9 gear. |
-| Terrain Heart | resource | legendary (100) | World 10 Seed. |
+| Terrain Heart | resource | legendary (100) | The Traveller's Matryoshka (World 10). |
 | Anchor | anchor | rare (10) | Calms the ground (radius 4). In code: Right-click: for 10 minutes the ground zone under you and any zone within 4 blocks of you stay still. Consumed. |
 | Grip Boots | boots | epic (30) | No falls from moving ground. In code: Feet slot. The ground zone under you stays still while you wear them. |
 | Seismic Mace | weapon | legendary (100) | Sword-type weapon, about 33 attack damage. Gets a random class when crafted. |
@@ -104,11 +103,11 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Living Rock Chestplate | armor | legendary (100) | 11 armor, 3.5 toughness, +8 max health |
 | Living Rock Leggings | armor | legendary (100) | 8 armor, 3.5 toughness, +6 max health |
 | Living Rock Boots | armor | legendary (100) | 4 armor, 3.5 toughness, +3 max health |
-| Key of the Last Doll | key | - | World 10 Seed. In code: Dropped by the Heart of the Terrain. Ingredient of the World 10 Seed. |
+| Key of the Last Doll | key | - | The Traveller's Matryoshka (World 10). In code: Dropped by the Heart of the Terrain. Ingredient of the Traveller's Matryoshka. |
 | Anchor Bread | food | common (1) | Steady footing for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 | Quake Pick | tool | epic (30) | Mines a column of three (sneak for one); used on the ground, a tremor hurts, lifts and slows creatures within 6 blocks (5 s cooldown). Terrain Anchor. See [New gear](New-Gear). |
 
-The World 9 Seed and the Hidden Doll 9 are listed on the [Items](Items) page.
+The Seismic Stake and the Hidden Doll 9 are listed on the [Items](Items) page.
 
 ## Station: Terrain Anchor
 
@@ -132,7 +131,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Heart of the Terrain
 
-5516 health, 51.6 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Terrain Core, 4 World Soil 9, Key of the Last Doll, and every player within 64 blocks gets 100 souls and credit for the kill.
+5516 health, 51.6 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Terrain Core, Key of the Last Doll, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

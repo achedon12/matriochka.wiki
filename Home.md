@@ -2,7 +2,7 @@
 
 Every block can hold a world.
 
-Matriochka is a progression mod for Minecraft Java Edition 26.3 on Fabric, made by achedon12. Ten worlds are nested inside blocks, like the dolls the mod is named after. You craft a Seed, plant it on tilled World Soil and feed it what it needs. The block that hatches holds a whole world, with its own rule, creatures, crafting station and boss. Beat the boss, take its core, and the next Seed becomes possible.
+Matriochka is a progression mod for Minecraft Java Edition 26.3 on Fabric, made by achedon12. Ten worlds are nested inside blocks, like the dolls the mod is named after. You craft a Seed, plant it on tilled World Soil and give it water; every later world opens with its own object and rite. The block that hatches holds a whole world, with its own rule, creatures, crafting station and boss. Beat the boss, take its core, and the way into the next world becomes possible.
 
 The mod is in alpha (0.4.0). All ten worlds and World 0, their rules, creatures, bosses, stations and progression, the three endings and the New Cycle are playable, with the mod's own sounds and adaptive music. Since 0.4.0 the Trials and their leaderboard, world events, talent trees, new gear, station automation, comfort options, cinematics, the light of each world and translations into Spanish, German and Brazilian Portuguese are in too. Models and textures are painted by code, in the vanilla style. See the [Roadmap](Roadmap) for what is missing.
 

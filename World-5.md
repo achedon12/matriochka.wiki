@@ -1,6 +1,6 @@
 # World 5: Lightless Deep
 
-Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You open it with the World 5 Seed, made from the core of the World 4 boss (Storm King).
+Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You open it with the Black Lantern, made from the core of the World 4 boss (Storm King).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You
 | Boss | Light Eater (1661 health, 24.9 damage) |
 | Core | Light Eater Core |
 | People | Silent One |
-| Seed | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal |
+| Way in | Black Lantern: 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal |
 | [Variants](World-Variants-and-Mutations) | Glimmering Deep (calm), Starving Deep (wild) |
 | Atmosphere | Near black: the fog closes in from 4 blocks and is total by 30, so a lantern still reads across a cavern; lights look cold, rare motes and shadow wisps |
 | [Surge](World-Events#surge) | Blackout |
@@ -21,9 +21,8 @@ Lightless Deep is world 5 of 10, in the mastery tier. Its rule is **Noise**. You
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 4 boss (Storm King) is defeated): 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal.
-- **Soil:** tilled World Soil 4.
-- **Hatching condition:** Darkness: the light level at the seed must be 3 or lower.
+- **Recipe of the Black Lantern** (Matrix Workbench, after the World 4 boss (Storm King) is defeated): 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal.
+- **Rite:** Set it down in complete darkness (light level 0), with at least 4 Spent Glow within 2 blocks. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -107,7 +106,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Mute Mushroom | food | common (1) | Noise reduced for 5 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 | Lantern Shield | ward | epic (30) | Blocks like a shield (durability 560); every blocked blow blinds, slows, marks and throws back the attacker. Dark Altar. See [New gear](New-Gear). |
 
-The World 5 Seed and the Hidden Doll 5 are listed on the [Items](Items) page.
+The Black Lantern and the Hidden Doll 5 are listed on the [Items](Items) page.
 
 ## Station: Dark Altar
 
@@ -133,7 +132,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Light Eater
 
-1661 health, 24.9 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Light Eater Core, 4 World Soil 5, and every player within 64 blocks gets 100 souls and credit for the kill.
+1661 health, 24.9 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Light Eater Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

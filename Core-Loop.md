@@ -1,46 +1,47 @@
 # Core loop
 
-Matriochka repeats one loop ten times: make a Seed, hatch a world, survive its rule, beat its boss, take its core. This page explains each piece and the exact rules the code applies.
+Matriochka repeats one loop ten times: make the way into a world, open it, survive its rule, beat its boss, take its core. This page explains each piece and the exact rules the code applies.
 
 ## The loop
 
-1. Gather the ingredients of the next Seed.
-2. Craft the Seed at the Matrix Workbench. The recipe stays hidden until your group has beaten the previous boss.
-3. Till World Soil of the previous world, plant the Seed and give it its condition.
+1. Gather the ingredients of the next world's way in.
+2. Craft it at the Matrix Workbench. The recipe stays hidden until your group has beaten the previous boss.
+3. Perform its rite: World 1's Seed is planted on tilled World Soil 0 by water; every other world has its own object, set down where its rite asks (see [The way into each world](The-Way-Into-Each-World)).
 4. Enter the World Block and discover the world's rule.
 5. Build the world's station and gear, explore its structures.
-6. Beat the boss in the arena. It drops its core and World Soil for the next Seed.
+6. Beat the boss in the arena. It drops its core, which opens the way into the next world.
 
-## Seeds
+## The way into each world
 
-| Seed | Ingredients (Matrix Workbench) | Plant on | Hatching condition |
+| World | Object (item id) | Ingredients (Matrix Workbench) | Rite |
 | --- | --- | --- | --- |
-| World 1 | 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla) | World Soil 0 | Water (any water block) within 4 blocks horizontally and 1 block vertically of the seed. |
-| World 2 | 1 Queen Core, 8 Sporite, 16 Spores | World Soil 1 | Lava, a magma block or a campfire within 3 blocks horizontally and 1 block vertically. |
-| World 3 | 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock | World Soil 2 | A redstone signal powering the seed or the World Soil under it. |
-| World 4 | 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment | World Soil 3 | The open sky directly above the seed. |
-| World 5 | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal | World Soil 4 | Darkness: the light level at the seed must be 3 or lower. |
-| World 6 | 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment | World Soil 5 | Height: the seed must be at y 100 or higher. |
-| World 7 | 1 Double Core, 8 Unstable Alloy, 4 Inverted Crystal | World Soil 6 | Water within 4 blocks horizontally and 1 block vertically, as for World 1. |
-| World 8 | 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt | World Soil 7 | Dawn or dusk on the overworld clock: time 22500 to 1500, or 11500 to 13500. |
-| World 9 | 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment | World Soil 8 | A redstone signal powering the seed or the World Soil under it, as for World 3. |
-| World 10 | 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll | World Soil 9 | No condition. The seed hatches on its own. |
+| World 1 | World 1 Seed (`seed_1`) | 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla) | Planted on tilled World Soil 0, with water (any water block) within 4 blocks horizontally and 1 block vertically of the seed. |
+| World 2 | Ember Heart (`seed_2`) | 1 Queen Core, 8 Sporite, 16 Spores | Set down within 3 blocks of lava, with at least 4 Ashrock around it. |
+| World 3 | Jailer's Key (`seed_3`) | 1 Titan Core, 8 Ash Ingot, 16 Blazing Rock | Set against an iron door, with a redstone signal (a lever, a button). |
+| World 4 | Storm Rod (`seed_4`) | 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment | Set on top of a lightning rod under the open sky. Opens during a storm, or at once when fed a Storm Essence. |
+| World 5 | Black Lantern (`seed_5`) | 1 Storm King Core, 8 Storm Essence, 8 Celestial Crystal | In complete darkness, with at least 4 Spent Glow within 2 blocks. |
+| World 6 | Twin Mirrors (`seed_6`) | 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment | Between two glass blocks facing each other, two blocks away on either side. |
+| World 7 | Abyssal Pearl (`seed_7`) | 1 Double Core, 8 Unstable Alloy, 4 Inverted Crystal | Dropped into water at least 3 blocks deep. |
+| World 8 | Sapling of the Four Seasons (`seed_8`) | 1 Leviathan Core, 4 Pressure Pearl, 8 Abyssal Salt | Planted on grass or dirt. Opens at dawn or dusk on the overworld clock: time 22500 to 1500, or 11500 to 13500. |
+| World 9 | Seismic Stake (`seed_9`) | 1 Seasons Core, 8 Temporal Sand, 4 Season Fragment | Driven into stone or deepslate below y 40. |
+| World 10 | Traveller's Matryoshka (`seed_10`) | 1 Terrain Core, 1 Terrain Heart, 1 Key of the Last Doll | Anywhere. Ready at once. |
 
-Planting is checked by the server: the soil must be the right one, tilled, with air above it, and your group must have defeated the boss of the previous world (the Block Guardian for World 1). A Seed received from someone in another group cannot be planted unless your group has the same progression.
+Every use is checked by the server: there must be room (air, or water for the Abyssal Pearl), the spot must be the one the rite asks for, and your group must have defeated the boss of the previous world (the Block Guardian for World 1). An object received from someone in another group cannot be used unless your group has the same progression. Waiting, feeding and what to do when a world does not open: [The way into each world](The-Way-Into-Each-World).
 
 ## World Soil
 
-- There is one World Soil per world, numbered 0 to 9. World Soil 0 comes from the Block Guardian; World Soil n comes from the World n boss (4 per kill).
-- It can also be crafted at the Matrix Workbench once the matching boss is beaten: 4 Dirt and 1 Bone Meal (Soil 0) or 1 Spores (Soils 1 to 9) give 4 soil.
+- There is one World Soil per world, numbered 0 to 9. Only World Soil 0 opens anything: the World 1 Seed grows on it. World Soils 1 to 9 are the decorative soils of their worlds.
+- World Soil 0 comes from the Block Guardian (4 per kill). The bosses of Worlds 1 to 9 drop no soil.
+- Every soil can be crafted at the Matrix Workbench once the matching boss is beaten: 4 Dirt and 1 Bone Meal (Soil 0) or 1 Spores (Soils 1 to 9) give 4 soil.
 - Till it with any hoe. Tilled soil goes back to normal if a block other than a Seed is placed on it, or if something lands on it from a fall of more than 1 block.
-- The World n Seed only grows on World Soil n - 1. The wrong soil gives the message "This Seed needs tilled World Soil n".
 
 ## Hatching
 
-- While the condition is met, the planted seed builds up progress, one step per tick. It needs 200 steps (10 seconds). Progress pauses, but is not lost, when the condition stops; smoke puffs show that it is waiting.
-- If the soil under it stops being tilled World Soil, the seed pops back out as an item.
-- At 200 steps the seed turns into a World Block owned by the player who planted it, the soil under it is untilled, and a short ritual of particles and sounds plays.
-- While it waits or hatches, the planter's group can feed the Seed: calm offerings (flowers, honey, berries, moss) or wild ones (gunpowder, blaze powder, rotten flesh, bones, spider eyes, magma cream), together with the blocks within 3 of it, decide the world's variant. At karma +100 the world is Hallowed, at -100 Cursed. See [World variants and mutations](World-Variants-and-Mutations).
+- Set down, a rite object becomes a rite site drawn as that object; the World 1 Seed becomes a planted Seed. Both work the same way from there.
+- While the condition is met, the site builds up progress, one step per tick. It needs 200 steps (10 seconds). Progress pauses, but is not lost, when the condition stops; smoke puffs show that it is waiting, and a rite site tells its planter, when within 24 blocks, what it still lacks (an overlay message).
+- If the spot stops being right (the soil under the Seed is no longer tilled World Soil 0, the lightning rod under the Storm Rod, the grass or dirt under the Sapling, or the block under the Seismic Stake is gone), it pops back out as an item.
+- At 200 steps the site turns into a World Block owned by the player who set it down, after a short ritual of particles and sounds; each rite has its own sound while it works and a swell when it opens its world. The soil under a Seed is untilled.
+- While it waits or hatches, the planter's group can feed it: calm offerings (flowers, honey, berries, moss) or wild ones (gunpowder, blaze powder, rotten flesh, bones, spider eyes, magma cream), together with the blocks within 3 of it, decide the world's variant. At karma +100 the world is Hallowed, at -100 Cursed. See [World variants and mutations](World-Variants-and-Mutations).
 
 ## World Block
 
@@ -48,7 +49,7 @@ Planting is checked by the server: the soil must be the right one, tilled, with 
 - It has a huge blast resistance and cannot be pushed by pistons, but it can be mined.
 - Breaking it expels every member of the breaker's group who is inside that world, without harm, and drops a **Cracked Doll** tied to that world and owner.
 - Right-click a block face with the Cracked Doll to put the World Block back anywhere, with no soil needed. The world inside is unchanged.
-- Every World Block of a given number leads to the same place for your group, so re-crafting a Seed reopens the same world.
+- Every World Block of a given number leads to the same place for your group, so crafting its way in again reopens the same world.
 - A small turning island of its world floats above it, tinted by its variant. The block leaks its world within 8 blocks, shakes during a boss fight inside, and what you build around it changes the rule inside: see [Effects between the scales](Effects-Between-the-Scales).
 - After a [New Cycle](Endings-and-New-Cycle#new-cycle), the World Blocks of the old cycle crumble when used.
 
@@ -72,4 +73,4 @@ See [World Block](#world-block) above. Setting a Cracked Doll down somewhere els
 
 ## Cores
 
-Each boss drops one core. The core is the key ingredient of the next Seed; the World 10 core is only a trophy. Cores cannot be purified or devoured at the Soul Altar.
+Each boss drops one core. The core is the key ingredient of the next world's way in (it opens the way into World n + 1); the World 10 core is only a trophy. Cores cannot be purified or devoured at the Soul Altar.

@@ -82,7 +82,7 @@ Until you enter World 1, a small lacquered card (new in 0.4.0) under the HUD pla
 3. **Find the Guardian's Sanctuary.** It is a disc of polished deepslate with a ring of eight stone pillars around an altar. It generates in the overworld about once every 24 x 24 chunks, so the nearest one is usually a few hundred blocks away.
 4. **Wake the Block Guardian.** Use the Guardian's Altar. The boss has 300 health and teaches the attack pattern of every boss: announce, execute, opening (see [Bosses](Bosses)).
 5. **Collect the rewards.** The Guardian drops its Guardian Core, a Matrix Workbench and 4 World Soil 0. Everyone in the fight gets 100 souls, and your Scroll becomes the Artisan's Journal, which holds the quest book.
-6. **Craft the World 1 Seed** at the Matrix Workbench: Guardian Core, 16 Iron Ingots, 16 Oak Logs. Ingredients are taken straight from your inventory.
+6. **Craft the World 1 Seed** at the Matrix Workbench: Guardian Core, 16 Iron Ingots, 16 Oak Logs. The Workbench is a 3 x 3 crafting table: press the Seed's drawer to lay its pattern out on the grid from your inventory, then take the result (or shift-click it).
 7. **Plant it.** Place World Soil 0, till it with a hoe, and use the Seed on it. The World 1 Seed needs water within 4 blocks. When the condition is met it charges for 10 seconds, then becomes a World Block. What you feed the planted Seed and what lies around it decide its variant, calm or wild (see [World variants](World-Variants-and-Mutations)), and where you plant it matters: a World Block stays linked to the 8 blocks around it (see [Effects between the scales](Effects-Between-the-Scales)).
 8. **Enter.** Use the World Block. You arrive on a Threshold platform inside World 1. Use the Threshold (or a Return Thread) to come back.
 
@@ -102,5 +102,9 @@ Screen shake, flashes, Nausea and Darkness, cinematics, particles, the HUD plaqu
 - You have no Doll of Life layer yet. Your first layer comes from the World 1 boss.
 - Keep the Journal pages you find in structure chests: they are read in the Journal's Pages tab, and they tell the story (see [The Artisan's Journal](Artisans-Journal)).
 - Water placed around the World 1 Block slows the toxin inside for 5 minutes.
+
+## After World 1
+
+Only World 1 grows from a Seed. Every later world opens with its own object, crafted at the Matrix Workbench from the core of the boss before it, and its own rite: an Ember Heart by lava, a Jailer's Key against an iron door, a Storm Rod on a lightning rod, and so on. See [The way into each world](The-Way-Into-Each-World).
 
 Next: [Core loop](Core-Loop).

@@ -11,7 +11,7 @@ Matriochka slows down vanilla shortcuts so that each world stays meaningful. The
 | The End | World 8 boss | Same as the Nether: "The End opens after World 8." | Yes |
 | Elytra | World 8 boss | Elytra flight stops at once in worlds 4, 6 and 9 | No, always on |
 | Beds | Never | Beds cannot be slept in or set your spawn in any of the ten worlds ("Beds do not work inside a world. Use a Soul Cradle."). Respawn anchors do not work in the roofed worlds | No (dimension data) |
-| Seeds | Previous boss | A Seed can only be planted if your group beat the previous boss | Always |
+| Seeds and rite objects | Previous boss | A Seed can only be planted, or a rite object set down, if your group beat the previous boss | Always |
 | Station recipes | Listed per recipe | Locked recipes are hidden in the station screen | Always |
 | Class levels | Worlds 2, 4, 6, 8 | Class Table refuses upgrades past your cap | Always |
 

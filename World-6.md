@@ -1,6 +1,6 @@
 # World 6: Upside Realm
 
-Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You open it with the World 6 Seed, made from the core of the World 5 boss (Light Eater).
+Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You open it with the Twin Mirrors, made from the core of the World 5 boss (Light Eater).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You
 | Boss | Your Double (2242 health, 29.9 damage) |
 | Core | Double Core |
 | People | Free Reflection |
-| Seed | 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment |
+| Way in | Twin Mirrors: 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment |
 | [Variants](World-Variants-and-Mutations) | Steady Realm (calm), Spinning Realm (wild) |
 | Atmosphere | Inverted pastel: a mint sky over pink fog, lilac clouds, mirror shards falling upward |
 | [Surge](World-Events#surge) | Gravity Storm |
@@ -20,9 +20,8 @@ Upside Realm is world 6 of 10, in the mastery tier. Its rule is **Gravity**. You
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 5 boss (Light Eater) is defeated): 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment.
-- **Soil:** tilled World Soil 5.
-- **Hatching condition:** Height: the seed must be at y 100 or higher.
+- **Recipe of the Twin Mirrors** (Matrix Workbench, after the World 5 boss (Light Eater) is defeated): 1 Light Eater Core, 8 Shadow Shard, 4 Diamond Fragment.
+- **Rite:** Set them between two glass blocks facing each other, two blocks away on either side. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -96,7 +95,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Unstable Alloy | ingot | rare (10) | Base of World 6 gear. |
-| Inverted Crystal | gem | epic (30) | Inverter and World 7 Seed. |
+| Inverted Crystal | gem | epic (30) | Inverter and the Abyssal Pearl (World 7). |
 | Gravity Boots | boots | epic (30) | Ignore gravity flips. In code: Feet slot. Your gravity never flips in a flipped column. |
 | Stabilizer | consumable | common (1) | Cancels an inversion. In code: Right-click: 30 s of normal gravity, even in a flipped column. |
 | Mirror Blade | weapon | epic (30) | Sword-type weapon, about 19 attack damage. Gets a random class when crafted. |
@@ -106,7 +105,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Mirror Boots | armor | epic (30) | 4 armor, 2 toughness, +1 max health |
 | Flipped Apple | food | common (1) | Stability for 30 seconds. Food: 6 hunger, 0.8 saturation, always edible. |
 
-The World 6 Seed and the Hidden Doll 6 are listed on the [Items](Items) page.
+The Twin Mirrors and the Hidden Doll 6 are listed on the [Items](Items) page.
 
 ## Station: Inverter
 
@@ -129,7 +128,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Your Double
 
-2242 health, 29.9 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Double Core, 4 World Soil 6, and every player within 64 blocks gets 100 souls and credit for the kill.
+2242 health, 29.9 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Double Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

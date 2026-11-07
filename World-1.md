@@ -23,7 +23,7 @@ Toxic Jungle is world 1 of 10, in the learning tier. Its rule is **Toxin**. You 
 
 - **Seed recipe** (Matrix Workbench, after the Block Guardian is defeated): 1 Guardian Core, 16 Iron Ingot (vanilla), 16 Oak Log (vanilla).
 - **Soil:** tilled World Soil 0.
-- **Hatching condition:** Water (any water block) within 4 blocks horizontally and 1 block vertically of the seed.
+- **Hatching condition:** Water (any water block) within 4 blocks horizontally and 1 block vertically of the seed. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -103,7 +103,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Spore Queen
 
-500 health, 12 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Queen Core, 4 World Soil 1, and every player within 64 blocks gets 100 souls and credit for the kill.
+500 health, 12 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Queen Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |

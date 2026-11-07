@@ -1,6 +1,6 @@
 # World 4: Storm Archipelago
 
-Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. You open it with the World 4 Seed, made from the core of the World 3 boss (Grand Jailer).
+Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. You open it with the Storm Rod, made from the core of the World 3 boss (Grand Jailer).
 
 ## At a glance
 
@@ -12,7 +12,7 @@ Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. Y
 | Boss | Storm King (1230 health, 20.7 damage) |
 | Core | Storm King Core |
 | People | Lighthouse Folk |
-| Seed | 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment |
+| Way in | Storm Rod: 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment |
 | [Variants](World-Variants-and-Mutations) | Becalmed Archipelago (calm), Thundering Archipelago (wild) |
 | Atmosphere | Storm sky: slate sky, low dark clouds, grey-blue light, sparks crackling in the air |
 | [Surge](World-Events#surge) | Tempest |
@@ -21,9 +21,8 @@ Storm Archipelago is world 4 of 10, in the mastery tier. Its rule is **Wind**. Y
 
 ## Opening the world
 
-- **Seed recipe** (Matrix Workbench, after the World 3 boss (Grand Jailer) is defeated): 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment.
-- **Soil:** tilled World Soil 3.
-- **Hatching condition:** The open sky directly above the seed.
+- **Recipe of the Storm Rod** (Matrix Workbench, after the World 3 boss (Grand Jailer) is defeated): 1 Jailer Core, 8 Dungeon Key, 8 Sealed Fragment.
+- **Rite:** Set it on top of a lightning rod under the open sky. It opens during a storm, or at once when fed a Storm Essence. See [The way into each world](The-Way-Into-Each-World).
 - **Arrival:** a Threshold platform at the centre of your group's parcel. The boss arena is 160 blocks south (positive Z).
 
 ## Terrain
@@ -64,7 +63,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | --- | --- | --- | --- |
 | Ray Membrane | resource | common (1) | Glider cloth. |
 | Storm Essence | resource | rare (10) | Energy of the Lightning Forge. |
-| Celestial Crystal | gem | rare (10) | Gear and World 5 Seed. |
+| Celestial Crystal | gem | rare (10) | Gear and the Black Lantern (World 5). |
 | Glider | glider | epic (30) | Glide between islands. In code: Hold it while falling: you glide forward at a capped fall speed and take no fall damage. |
 | Grappling Hook | hook | rare (10) | Pulls you toward a surface. In code: Right-click a block up to 32 blocks away to be pulled toward it. Resets fall distance. 1 s cooldown. |
 | Lightning Lance | weapon | rare (10) | Sword-type weapon, about 13 attack damage. Gets a random class when crafted. |
@@ -75,7 +74,7 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 | Cloud Fruit | food | common (1) | Slow falling for 3 minutes. Food: 6 hunger, 0.8 saturation, always edible. |
 | Storm Javelin | weapon | epic (30) | 12 damage in hand; thrown (13 damage), lightning falls where it strikes and it flies back to you. Lightning Forge. See [New gear](New-Gear). |
 
-The World 4 Seed and the Hidden Doll 4 are listed on the [Items](Items) page.
+The Storm Rod and the Hidden Doll 4 are listed on the [Items](Items) page.
 
 ## Station: Lightning Forge
 
@@ -101,7 +100,7 @@ Every weapon, tool and armor piece crafted here gets a random class (see [Equipm
 
 ## Boss: Storm King
 
-1230 health, 20.7 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Storm King Core, 4 World Soil 4, and every player within 64 blocks gets 100 souls and credit for the kill.
+1230 health, 20.7 damage, phases at 66% and 33% of its health. Summon it with the Arena Altar. It drops Storm King Core, and every player within 64 blocks gets 100 souls and credit for the kill.
 
 | Attack | What the code does |
 | --- | --- |
