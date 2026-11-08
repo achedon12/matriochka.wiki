@@ -1,6 +1,6 @@
 # Structures
 
-Every world holds eleven structures, each built with that world's own materials (the eleventh came with 0.4.0, see [New structures](New-Structures)). Their role decides what waits inside; their chests draw from three loot tiers. Find them with the Labyrinth Map and other world tools, or just explore.
+Every world holds eleven structures, each built with that world's own materials (the eleventh came with 0.4.0, see [New structures](New-Structures)), and one wonder (since 0.7.0, see [Wonders](Wonders)). Their role decides what waits inside; their chests draw from three loot tiers. Find them with the Labyrinth Map and other world tools, or just explore.
 
 Every structure chest of the worlds also keeps souls, about ten per chest and a hundred per world: Soul Shards in common and rare chests, a Soul Vessel in vault chests (see [Souls and karma](Souls-and-Karma#souls-in-structure-chests)). The world's new weapon or tool (see [New gear](New-Gear)) can turn up in its vault chests.
 
@@ -19,6 +19,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Gatherer Village | People | Large, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Sanctuary | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Gatherers' Caravan | People | Medium, rare | Three covered wagons drawn up around a fire, a market stall, a hitching rail with hay; moss and spore blossoms everywhere | The Gatherers trade here, beside a common chest hidden in a wagon |
+| The Mother Tree | Wonder | Large, unique | See [Wonders](Wonders#the-mother-tree). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 5), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -41,6 +42,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Miners' Camp | People | Medium, rare | A fire ring with log benches, tents, a cooking corner and a lookout post. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Workshop | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Ember Circle | Combat | Medium, common | A ring of standing stones and lintels around a stepped pit, braziers at every stone, magma veins radiating from the altar | A guarded altar chest at the bottom of the pit, spawners under two stones |
+| The Molten Heart | Wonder | Large, unique | See [Wonders](Wonders#the-molten-heart). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 6), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -63,6 +65,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Prison | People | Large, rare | A two-storey prison with galleries, barred cells, the warden's office and a watchtower. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Cell | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Gaolers' Gatehouse | Combat | Medium, rare | A walled courtyard with four round corner towers, a gatehouse with a raised portcullis, a keep with a banquet hall and a barred cell by the gate | The guarded chest at the back of the keep, spawners in the towers, a chest in the cell |
+| The Hall of Keys | Wonder | Large, unique | See [Wonders](Wonders#the-hall-of-keys). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 7), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -85,6 +88,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Floating Village | People | Large, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Cloud Garden | Secret | Small | A glass greenhouse with planters and a fountain. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Sky Outpost | Combat | Medium, common | A lookout hut on a stilted deck over a floating islet, signal fire, flags, a lightning rod on the roof | The guarded chest in the hut, a spawner in the supply yard under the deck |
+| The Eye of the Storm | Wonder | Large, unique | See [Wonders](Wonders#the-eye-of-the-storm). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 8), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -107,6 +111,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Silent Village | People | Large, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Artisan's Shelter | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Hushed Circle | Combat | Medium, common | A stone circle muffled with sculk, candles instead of fire, a sculk sensor waiting | As the Ember Circle |
+| The Last Candle | Wonder | Large, unique | See [Wonders](Wonders#the-last-candle). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 9), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -129,6 +134,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Reflection Refuge | People | Medium, rare | Houses around a fountain plaza, with paths, garden plots, lamps and a belfry. | The people of the world live here and trade with you, beside a common chest. |
 | Floating Garden | Secret | Small | A glass greenhouse with planters and a fountain. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Hanging Outpost | Combat | Medium, rare | The outpost on its islet, chains and amethyst hanging from its deck | As the Sky Outpost |
+| The Upside Spire | Wonder | Large, unique | See [Wonders](Wonders#the-upside-spire). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 10), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -151,6 +157,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Pressure Station | People | Large, rare | A laboratory of strange instruments, its upper floor furnished on the ceiling. | The people of the world live here and trade with you, beside a common chest. |
 | Vault of the Deep | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Drowned Bastion | Combat | Large, rare | The walled courtyard and keep, sunk and half fallen on the sea floor | A vault chest in the keep, spawners in the towers |
+| The Sunken Bell | Wonder | Large, unique | See [Wonders](Wonders#the-sunken-bell). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 1), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -173,6 +180,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Dusk Market | People | Large, rare | Two rows of awninged stalls under lantern strings, a covered hall and an entrance arch. | The people of the world live here and trade with you, beside a common chest. |
 | Time Tomb | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Ephemeral Caravan | People | Medium, rare | The caravan, half packed, under autumn leaves | The Ephemerals trade here |
+| The Stopped Clock | Wonder | Large, unique | See [Wonders](Wonders#the-stopped-clock). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 2), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -195,6 +203,7 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | Anchored Fort | People | Large, rare | A fort with curtain walls, four towers, a gatehouse with portcullis and a three-floor keep. | The people of the world live here and trade with you, beside a common chest. |
 | Stable Sanctuary | Secret | Small | A kiosk over a spiral stair down to an antechamber; a mural wall hides the way to the pedestal room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Restless Circle | Combat | Medium, common | A stone circle whose stones lean and fall, the floor split by a scar | As the Ember Circle |
+| The Sleeping Giant | Wonder | Large, unique | See [Wonders](Wonders#the-sleeping-giant). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 3), rare chests round the dais. |
 
 **What the chests can hold**
 
@@ -217,9 +226,20 @@ Every structure chest of the worlds also keeps souls, about ten per chest and a 
 | City of Giants | People | Large, rare | A walled city with corner towers, gates, avenues, houses and a guarded keep. | The people of the world live here and trade with you, beside a common chest. |
 | Throne of the Creature | Secret | Medium | A pillared throne hall; the carpet before the throne hides a hatch to the treasure room. | A puzzle or hidden passage leads to a vault chest with the world's hidden doll and a Journal page. |
 | Thimble Outpost | Combat | Large, rare | A giant dimpled thimble turned upside down, a ladder inside up to a lookout hut on top, a giant pin stuck through its eave | A vault chest in the hut, spawners inside the thimble |
+| The Artisan's Desk | Wonder | Large, unique | See [Wonders](Wonders#the-artisans-desk). | A sealed reliquary that the Cross Key of another world opens, a vault chest with this world's Cross Key (it opens the reliquary of World 4), rare chests round the dais. |
 
 **What the chests can hold**
 
 - **Common chest** (3 to 5 stacks): Workshop Feast, Cookie, Iron Nugget, Torch, Arrow, Iron Ingot
 - **Rare chest** (often an enchanted book): Artisan's Thread, Artisan's Shard, Gold Ingot, Emerald, Enchanted Book, Bottle o' Enchanting, Golden Carrot, Gold Nugget
 - **Vault chest** (rare items too, and a 30% chance of one piece of the world's gear, 8% of an enchanted golden apple): Diamond, Golden Apple, Block of Gold
+
+## On the Surface
+
+Before the first boss the Surface holds a few places of its own besides the Guardian's Sanctuary (since 0.7.0):
+
+| Place | What it is | Inside |
+| --- | --- | --- |
+| The Artisan's old cabin | A small log workshop with half its roof fallen into the room, a carving bench with dolls in the making, unfinished dolls standing about | A reading corner with the Artisan's notes, chests of his things |
+| The Peddler's stall | A stall under a red and gold awning, dolls in a row on the counter | The Peddler himself, who trades, and a chest of his stock |
+| A fallen giant doll | The two halves of a huge lacquered doll, one sunk in the ground, the other lying on its side with its painted face to the sky, moss creeping in | Chests in both halves |

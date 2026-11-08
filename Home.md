@@ -42,7 +42,8 @@ Before World 1 there is the Surface, your normal Minecraft world, guarded by the
 | Creatures | 50 mobs, 2 kinds of harmless sea wildlife and 12 bosses (the Artisan's Shadow of World 0 included) |
 | Peoples | 10 trading peoples, one per world, plus the Doll Peddler |
 | Crafting stations | 13 |
-| Structures | 110 in the worlds (eleven per world), plus the Guardian's Sanctuary on the Surface |
+| Structures | 110 in the worlds (eleven per world), plus the Guardian's Sanctuary and three smaller places on the Surface |
+| Wonders | 10, one per world, each with a reliquary and a relic (see [Wonders](Wonders)) |
 | Quests | 70, all optional |
 | Achievements | 100, one advancement tab per world, plus 4 in the Endings tab |
 | Journal pages | 50, five per world |

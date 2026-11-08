@@ -46,6 +46,7 @@
 - [Blocks and stations](Blocks-and-Stations)
 - [Structures](Structures)
 - [New structures](New-Structures)
+- [Wonders](Wonders)
 - [Quests](Quests)
 - [Achievements](Achievements)
 - [Difficulty formulas](Difficulty-Formulas)
