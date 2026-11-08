@@ -7,7 +7,9 @@ Matriochka stays a standalone mod. The **Matriochka Pack** is a modpack built ar
 | Matriochka Pack | `normal` | `matriochka-pack-<version>+<minecraft>.mrpack` | `matriochka-pack-<version>+<minecraft>-curseforge.zip` |
 | Matriochka Pack (Hard) | `nightmare`: creatures hit 30% harder, Soul Cradles hold one charge | `matriochka-pack-<version>-hard+<minecraft>.mrpack` | `matriochka-pack-<version>-hard+<minecraft>-curseforge.zip` |
 
-All four are attached to every [GitHub release](https://github.com/achedon12/matriochka/releases) (the `.mrpack` files from 0.4 on, the CurseForge files once the modpack workflow has run for the release). Open a `.mrpack` with the Modrinth App, Prism Launcher or any launcher that imports them; import the `.zip` in the CurseForge app or Prism. Once the pack's own projects exist, both are also published there (see [Publishing](#publishing-it-on-modrinth-and-curseforge)).
+Since 0.7.0 there is a pack for each Minecraft version the mod runs on (26.3, 26.2 and 26.1.2), each with that version's jar and the builds of its mods made for that version. On Modrinth the 26.3 pack keeps the plain version number (`0.7.0`, `0.7.0-hard`) and is the featured one; the others carry their Minecraft version (`0.7.0+26.2`, `0.7.0-hard+26.1.2`).
+
+They are all attached to every [GitHub release](https://github.com/achedon12/matriochka/releases) (the `.mrpack` files from 0.4 on, the CurseForge files once the modpack workflow has run for the release). Open a `.mrpack` with the Modrinth App, Prism Launcher or any launcher that imports them; import the `.zip` in the CurseForge app or Prism. Once the pack's own projects exist, both are also published there (see [Publishing](#publishing-it-on-modrinth-and-curseforge)).
 
 ## What is inside
 
