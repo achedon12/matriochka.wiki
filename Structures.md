@@ -243,3 +243,7 @@ Before the first boss the Surface holds a few places of its own besides the Guar
 | The Artisan's old cabin | A small log workshop with half its roof fallen into the room, a carving bench with dolls in the making, unfinished dolls standing about | A reading corner with the Artisan's notes, chests of his things |
 | The Peddler's stall | A stall under a red and gold awning, dolls in a row on the counter | The Peddler himself, who trades, and a chest of his stock |
 | A fallen giant doll | The two halves of a huge lacquered doll, one sunk in the ground, the other lying on its side with its painted face to the sky, moss creeping in | Chests in both halves |
+
+[[images/screens/surface-artisan-cabin.jpg|alt=The Artisan's old cabin]]
+[[images/screens/surface-peddler-stall.jpg|alt=The Peddler's stall]]
+[[images/screens/surface-fallen-doll.jpg|alt=A fallen giant doll]]

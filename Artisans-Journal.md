@@ -13,6 +13,8 @@ The Artisan's Scroll you wake up with becomes the Journal once the Block Guardia
 | Scroll | The five pages of the original Scroll. |
 | Pages | The Journal pages you found, and their text. |
 
+[[images/screens/journal-card.jpg|alt=The card of World 1 in the Journal]]
+
 ## Journal pages
 
 Every world hides five pages in its structures: the exploration structures hold pages 1 to 3, the story structures pages 4 and 5, and the secret structure one more. A page is a `Journal Page` item; it is recorded in your Journal as soon as it is in your inventory.
