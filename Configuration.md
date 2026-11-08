@@ -64,4 +64,4 @@ The difficulty multiplies with `mobDamageMultiplier`. In a [New Cycle](Endings-a
 
 ## Client options
 
-Comfort options (screen shake, flashes, soft effects, cinematics, subtitles, fewer particles, gauge patterns, HUD plaque size and corner, music volumes) are per player, on the client, in `config/matriochka-client.json`. They are set from the Journal's **Comfort** button: see [Accessibility](Accessibility). The [Matriochka Pack](Modpack) ships a `config/matriochka.json` with the defaults (`nightmare` in its hard version).
+Comfort options (screen shake, flashes, soft effects, cinematics, subtitles, fewer particles, gauge patterns, HUD size, world name on screen, music volumes) are per player, on the client, in `config/matriochka-client.json`. They are set from the Journal's **Comfort** button: see [Accessibility](Accessibility). The [Matriochka Pack](Modpack) ships a `config/matriochka.json` with the defaults (`nightmare` in its hard version).

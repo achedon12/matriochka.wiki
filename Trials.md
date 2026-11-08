@@ -24,7 +24,7 @@ The Trials book lists the eleven trials on its left page, each with a pip (gilde
 
 ## The clock
 
-A five-second countdown, then the clock runs on game ticks from the first wave to the last blow, pauses included. The HUD shows a lacquered plaque at the top of the screen (beside or under the HUD plaque when the comfort options put that one in a top corner) with the trial's name, the time (green under par, orange past it), the stage and your best time.
+A five-second countdown, then the clock runs on game ticks from the first wave to the last blow, pauses included. The HUD shows a lacquered plaque at the top of the screen with the trial's name, the time (green under par, orange past it), the stage and your best time.
 
 Falling in a trial does not kill you: the doll carries you out, at full health, back where you stood (your Doll of Life is not spent). Leaving the stage, logging out or the **Leave** button also takes you out. When no one is left, the trial ends.
 

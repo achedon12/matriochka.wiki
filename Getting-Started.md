@@ -54,7 +54,7 @@ Install the Fabric server launcher for 26.3, drop the three jars in the server `
 
 ## The first-steps card
 
-Until you enter World 1, a small lacquered card (new in 0.4.0) under the HUD plaque (top left) shows your next step: the step's item, its name, a one-line hint and ten pips for the ten steps. Each step is detected from what you really do, and the card slides in again with the next one. Your progress is kept per player, on the server.
+Until you enter World 1, a small lacquered card (new in 0.4.0) in the top left shows your next step: the step's item, its name, a one-line hint and ten pips for the ten steps. Each step is detected from what you really do, and the card slides in again with the next one. Your progress is kept per player, on the server.
 
 | Step | What to do | Done when |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Until you enter World 1, a small lacquered card (new in 0.4.0) under the HUD pla
 - Players who already got further before this card existed skip straight to their step, or past the end.
 - After the last step, the card says farewell for a few seconds; the Journal's Objective page takes over.
 - **Hide or show it:** the **Guide** button on the Scroll (bottom left) and on the Journal's Objective page. Its pip is gold while the card shows. The choice is kept per player.
-- The card sits under the HUD plaque and follows it.
+- The card sits in the top left corner.
 
 ## The first 30 minutes
 
@@ -92,7 +92,7 @@ Matriochka is played in English, French, Spanish, German and Brazilian Portugues
 
 ## Comfort
 
-Screen shake, flashes, Nausea and Darkness, cinematics, particles, the HUD plaque and each kind of music can be softened or turned off from the Journal's **Comfort** button. See [Accessibility](Accessibility).
+Screen shake, flashes, Nausea and Darkness, cinematics, particles, the HUD's size, a permanent label of the world and each kind of music can be softened or turned off from the Journal's **Comfort** button. See [Accessibility](Accessibility).
 
 ## Tips for the first world
 

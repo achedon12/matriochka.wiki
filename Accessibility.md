@@ -22,8 +22,8 @@ Every screen effect of Matriochka can be softened or turned off. Open the **Arti
 
 | Option | Default | What it changes |
 | --- | --- | --- |
-| Plaque size | x1 | The HUD plaque (world gauge, Doll of Life, souls) from x0.5 to x2, in steps of a quarter. |
-| Plaque corner | Top left | Top left, top right, bottom left (above the chat) or bottom right. |
+| HUD size | x1 | The souls' count and the Nested Shell's doll beside the hearts, from x0.75 to x1.5 (the slider runs x0.5 to x2, in steps of a quarter). |
+| World name on screen | Off | A small label of the world you are in, kept in a corner: off, top left, top right, bottom left or bottom right. |
 | World themes | 100% | The world themes while exploring. |
 | Danger | 100% | The tense theme that takes over while creatures hunt you. |
 | Boss fights | 100% | The boss themes. |
@@ -32,7 +32,10 @@ Every screen effect of Matriochka can be softened or turned off. Open the **Arti
 
 Every music volume is a share of the game's own Music slider. The music itself is described on [Sounds and music](Sounds#adaptive-music).
 
-[[images/comfort/hud.jpg|alt=The HUD plaque, moved and scaled]]
+Since 0.9.0 there is no plaque in a corner any more, so the mod leaves the corners to other mods and clients: the souls are a thin blue bar along the top of the experience bar (under the hearts and the hunger, whose rows do not move), their count shows in blue beside the experience level when it changes, the Doll of Life's layers are three small dolls at the bar's left end, and the world's name shows as a great title when you enter it (and on the F3 screen as "Matriochka: World N - name").
+
+[[images/matriarch/souls_bar.webp|alt=The souls' bar over the experience bar, its count beside the level]]
+[[images/matriarch/world_title.webp|alt=The world's name as a title on entering it]]
 
 ## Cinematics
 
