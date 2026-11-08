@@ -8,20 +8,26 @@ At the heart of every wonder stands a **Reliquary**, sealed, and beside it a vau
 
 A reliquary cannot be broken. Used with the wrong key, or empty-handed, it stays shut and says which world's key it waits for. Used with the right key, it takes the key, gives its world's **relic** and remembers you: every player opens it once.
 
-Using a relic adds one heart of health for good, ten relics ten hearts. A relic already taken in stays in the hand.
+Using a relic adds one heart of health for good, and its world's gift (below). A relic already taken in stays in the hand. All ten together add 4 armour.
 
-| World | Wonder | Its cross key opens | Its reliquary opens with | Relic |
-| --- | --- | --- | --- | --- |
-| 1. Toxic Jungle | The Mother Tree | The Last Candle (World 5) | Cross Key of World 7 | Spore Pearl |
-| 2. Giant Veins | The Molten Heart | The Upside Spire (World 6) | Cross Key of World 8 | Heart Ember |
-| 3. Endless Dungeon | The Hall of Keys | The Sunken Bell (World 7) | Cross Key of World 9 | Master Ward |
-| 4. Storm Archipelago | The Eye of the Storm | The Stopped Clock (World 8) | Cross Key of World 10 | Bottled Thunder |
-| 5. Lightless Deep | The Last Candle | The Sleeping Giant (World 9) | Cross Key of World 1 | Undying Wick |
-| 6. Upside Realm | The Upside Spire | The Artisan's Desk (World 10) | Cross Key of World 2 | Reversed Prism |
-| 7. Pressure Ocean | The Sunken Bell | The Mother Tree (World 1) | Cross Key of World 3 | Bell Pearl |
-| 8. Hastened Seasons | The Stopped Clock | The Molten Heart (World 2) | Cross Key of World 4 | Still Hand |
-| 9. Restless Ground | The Sleeping Giant | The Hall of Keys (World 3) | Cross Key of World 5 | Giant's Tooth |
-| 10. The Giant Workshop | The Artisan's Desk | The Eye of the Storm (World 4) | Cross Key of World 6 | First Chisel |
+A reliquary opened by one member of a group gives its relic to every member standing within 24 blocks, straight into their inventory: one key found together serves the whole group.
+
+## Finding them
+
+The people of every world know where its wonder stands. One greeting in two, while its relic is still to be found, they say in which direction it lies and how far (not far at all, a good walk, a long way). The Journal keeps what they said: the world's card shows it on the cross key and the relic, and the [Journal's map](Artisans-Journal#the-map) marks the wonder once you have been there.
+
+| World | Wonder | Its cross key opens | Its reliquary opens with | Relic | Gift |
+| --- | --- | --- | --- | --- | --- |
+| 1. Toxic Jungle | The Mother Tree | The Last Candle (World 5) | Cross Key of World 7 | Spore Pearl | Toxin a quarter slower to build |
+| 2. Giant Veins | The Molten Heart | The Upside Spire (World 6) | Cross Key of World 8 | Heart Ember | Heat a quarter slower to build |
+| 3. Endless Dungeon | The Hall of Keys | The Sunken Bell (World 7) | Cross Key of World 9 | Master Ward | A little more luck in chests |
+| 4. Storm Archipelago | The Eye of the Storm | The Stopped Clock (World 8) | Cross Key of World 10 | Bottled Thunder | 10% faster attacks |
+| 5. Lightless Deep | The Last Candle | The Sleeping Giant (World 9) | Cross Key of World 1 | Undying Wick | Noise a quarter slower to build |
+| 6. Upside Realm | The Upside Spire | The Artisan's Desk (World 10) | Cross Key of World 2 | Reversed Prism | 4 more blocks of safe fall |
+| 7. Pressure Ocean | The Sunken Bell | The Mother Tree (World 1) | Cross Key of World 3 | Bell Pearl | Breath that lasts a quarter longer |
+| 8. Hastened Seasons | The Stopped Clock | The Molten Heart (World 2) | Cross Key of World 4 | Still Hand | 5% more speed |
+| 9. Restless Ground | The Sleeping Giant | The Hall of Keys (World 3) | Cross Key of World 5 | Giant's Tooth | A fifth less knockback |
+| 10. The Giant Workshop | The Artisan's Desk | The Eye of the Storm (World 4) | Cross Key of World 6 | First Chisel | 15% faster mining |
 
 ## The ten wonders
 
@@ -53,7 +59,7 @@ A calm disc of cloudstone in a ring of twelve floating pillars crowned with ligh
 
 [[images/wonders/last_candle.jpg|alt=The Last Candle, the wonder of World 5]]
 
-A dark dome open on four arches and to the sky, one great white candle lit inside, a ring of dead candles outside.
+A great candle of white wax, drips running down it, its one flame still burning, in a ring of eight open arches on a floor of moss.
 
 ### The Upside Spire
 
@@ -77,7 +83,7 @@ A tall clock tower with four faces, all their hands stopped at the same hour, a 
 
 [[images/wonders/sleeping_giant.jpg|alt=The Sleeping Giant, the wonder of World 9]]
 
-A giant asleep in the ground, its eyes closed veins of light; the way into its chest leads to its heart.
+A giant asleep on its back, half sunk in the ground and grown over with moss: closed eyes of pulse vein, its hands open on the ground, its feet to the sky. The way in is between two ribs, to its heart.
 
 ### The Artisan's Desk
 
