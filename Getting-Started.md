@@ -92,7 +92,7 @@ Matriochka is played in English, French, Spanish, German and Brazilian Portugues
 
 ## Comfort
 
-Screen shake, flashes, Nausea and Darkness, cinematics, particles, the HUD's size, a permanent label of the world and each kind of music can be softened or turned off from the Journal's **Comfort** button. See [Accessibility](Accessibility).
+Screen shake, flashes, Nausea and Darkness, cinematics, particles, the HUD's size, a permanent label of the world and each kind of music can be softened or turned off from **Options > Matriochka...** in the game's settings. See [Accessibility](Accessibility).
 
 ## Tips for the first world
 

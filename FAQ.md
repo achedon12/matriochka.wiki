@@ -57,7 +57,7 @@ Nested in the right order, the ten make the Whole Matryoshka, which opens World 
 Your karma chose your ending. World 0 holds the third one, and the Journal can begin a New Cycle with stronger worlds. See [Endings and the New Cycle](Endings-and-New-Cycle). Once you have seen an ending, the [Trials](Trials) open: boss rushes against the clock, with a server leaderboard.
 
 **The screen shakes too much, or Nausea makes me sick.**
-Open the Journal and press **Comfort**: shakes, flashes, Nausea and Darkness, cinematics, particles and music can all be softened or turned off. See [Accessibility](Accessibility).
+Open **Options > Matriochka...**: shakes, flashes, Nausea and Darkness, cinematics, particles and music can all be softened or turned off. See [Accessibility](Accessibility).
 
 **Is it translated?**
 Yes: English, French, Spanish, German and Brazilian Portuguese. See [Translations](Translations).

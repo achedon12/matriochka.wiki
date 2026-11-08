@@ -33,7 +33,7 @@ Versions: Fabric API, GeckoLib and JEI are the ones the mod is built against (`g
 
 **The CurseForge pack** holds the same files, matched by their bytes (see [Building it](#building-it)). What has no identical, approved CurseForge file for 26.3 Fabric is left out, with the mods that need it, because CurseForge packs only accept CurseForge files. For 0.4.0 (November 2026):
 
-- **Mod Menu and Placeholder API** are left out: Placeholder API 3.2.0 has no 26.3 file on CurseForge (its newest there is for 26.2), and Mod Menu needs it. Matriochka's comfort options stay in the Journal.
+- **Mod Menu and Placeholder API** are left out: Placeholder API 3.2.0 has no 26.3 file on CurseForge (its newest there is for 26.2), and Mod Menu needs it. Matriochka's comfort options are in Options > Matriochka....
 - **JEI and MezzConfig** were still in CurseForge's review queue (files 9453340 and 9453306); the script takes them as soon as they are approved, so a build made after that has them.
 - Everything else is there, with optional mods (JEI, MezzConfig, Iris) marked `"required": false`.
 - Entity Culling forbids third-party downloads on CurseForge, so Prism asks for that one file by hand when importing the CurseForge pack; the CurseForge app is not affected.

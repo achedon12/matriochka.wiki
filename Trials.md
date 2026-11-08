@@ -4,7 +4,7 @@ Once you have seen an ending (Sealed, Absorbed or Set Down the Tools), the **Tri
 
 ## Opening the Trials
 
-- **From the Journal**: a **Trials** button appears at the foot of the Objective page, next to **Comfort**, once you have seen an ending.
+- **From the Journal**: a **Trials** button appears at the foot of the Objective page once you have seen an ending.
 - **From a Trial Altar**: a block carved at the Matrix Workbench once your group has beaten the Unfinished (4 Lacquer Blocks, 1 Gold Block, 2 Shell Shards). Use it to open the Trials book.
 - **By command**: `/matriochka trials start <trial>`.
 

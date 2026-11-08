@@ -24,7 +24,7 @@ Matriochka is an alpha, at 0.4.0. The whole story can be played from the Surface
 
 **Presentation**
 
-- [Comfort options](Accessibility): screen shake, flashes, soft effects instead of Nausea and Darkness, cinematics, large attack subtitles, fewer particles, colour-blind gauge patterns, HUD plaque size and corner, a volume per kind of music.
+- [Comfort options](Accessibility): screen shake, flashes, soft effects instead of Nausea and Darkness, cinematics, large attack subtitles, fewer particles, colour-blind gauge patterns, HUD size, the souls bar, a world label, a volume per kind of music, in Options > Matriochka...
 - Boss introductions, world title cards, phase freeze-frames and camera shakes; [adaptive music](Sounds#adaptive-music) with a danger theme, heartbeat and stings.
 - A hand-made animation for every [boss attack](Boss-Attacks), phase change and fall.
 - [Visuals](Visuals): hand-painted textures in the vanilla style, emissive station faces, the light and fog of every world, eighteen particles, the optional Matriochka HD pack, Iris through vanilla light.

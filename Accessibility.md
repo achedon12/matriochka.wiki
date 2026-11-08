@@ -1,6 +1,6 @@
 # Accessibility and Comfort
 
-Every screen effect of Matriochka can be softened or turned off. Open the **Artisan's Journal** and press **Comfort** at the foot of the left page, or, with Mod Menu, use Matriochka's configure button and press **Comfort** (it works from the title screen too). The options are saved at once, per player, in `config/matriochka-client.json`; hover a line to read what it does.
+Every screen effect of Matriochka can be softened or turned off. Open the game's settings, **Options > Matriochka...** (from the title screen or the pause menu), or, with Mod Menu, use Matriochka's configure button: both open the same screen. The options are saved at once, per player, in `config/matriochka-client.json`; hover a line to read what it does.
 
 [[images/comfort/options.jpg|alt=The comfort options screen]]
 
@@ -23,6 +23,7 @@ Every screen effect of Matriochka can be softened or turned off. Open the **Arti
 | Option | Default | What it changes |
 | --- | --- | --- |
 | HUD size | x1 | The souls' count and the Nested Shell's doll beside the hearts, from x0.75 to x1.5 (the slider runs x0.5 to x2, in steps of a quarter). |
+| Souls bar | On | The souls bar above the experience bar, with the status rows raised over it. Off hides it and puts the hearts, hunger and gauges back in their usual place. |
 | World label | Off | A small label of the world you are in, kept in a corner: off, top left, top right, bottom left or bottom right. |
 | World themes | 100% | The world themes while exploring. |
 | Danger | 100% | The tense theme that takes over while creatures hunt you. |
@@ -32,9 +33,9 @@ Every screen effect of Matriochka can be softened or turned off. Open the **Arti
 
 Every music volume is a share of the game's own Music slider. The music itself is described on [Sounds and music](Sounds#adaptive-music).
 
-Since 0.9.0 there is no plaque in a corner any more, so the mod leaves the corners to other mods and clients: the souls are a thin blue bar along the top of the experience bar (under the hearts and the hunger, whose rows do not move), their count shows in blue just left of the bar when it changes, the Doll of Life's layers are three small dolls at the bar's left end, and the world's name shows as a great title when you enter it (and on the F3 screen as "Matriochka: World N - name").
+Since 0.9.0 there is no plaque in a corner any more, so the mod leaves the corners to other mods and clients: the souls have their own bar, stacked above the experience bar with a gap and always there like it (it hides with F1, in creative and in spectator, or with the Souls bar option), their count centred on it in blue as the level is on the experience bar; the hearts, armour, hunger, air, mount health and the world's gauges are raised above it, with whatever other mods draw in those rows; the Doll of Life's layers are three small dolls at the bar's left end, and the world's name shows as a great title when you enter it (and on the F3 screen as "Matriochka: World N - name").
 
-[[images/matriarch/souls_bar.webp|alt=The souls' bar over the experience bar, its count beside the level]]
+[[images/matriarch/souls_bar.webp|alt=The souls bar above the experience bar, its count centred on it]]
 [[images/matriarch/world_title.webp|alt=The world's name as a title on entering it]]
 
 ## Cinematics

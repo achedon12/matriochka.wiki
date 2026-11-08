@@ -57,4 +57,4 @@ Traveler's Backpack was checked against every progression gate. None of them loo
 
 ## Mod Menu
 
-Matriochka's entry shows its translated summary and description, links to the wiki, the Discord and the issue tracker, and its configure button opens the comfort options, the same screen as the Journal's (see [Accessibility](Accessibility)); the info screen (version, server rules, links) stays a button away in the Journal.
+Matriochka's entry shows its translated summary and description, links to the wiki, the Discord and the issue tracker, and its configure button opens the comfort options, the same screen as Options > Matriochka... (see [Accessibility](Accessibility)); the info screen (version, server rules, links) stays a button away in the Journal.
