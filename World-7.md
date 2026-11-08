@@ -94,6 +94,8 @@ Harmless creatures fill the sea. They never attack.
 
 ## Items
 
+The world's ore is the Brine Crystal, left by the world's creatures (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Abyssal Salt | dust | rare (10) | Salt Snorkel Helmet and the Sapling of the Four Seasons (World 8). |

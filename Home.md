@@ -4,14 +4,14 @@ Every block can hold a world.
 
 Matriochka is a progression mod for Minecraft Java Edition 26.1.2, 26.2 and 26.3 on Fabric, made by achedon12. Ten worlds are nested inside blocks, like the dolls the mod is named after. You craft a Seed, plant it on tilled World Soil and give it water; every later world opens with its own object and rite. The block that hatches holds a whole world, with its own rule, creatures, crafting station and boss. Beat the boss, take its core, and the way into the next world becomes possible.
 
-The mod is in alpha (0.4.0). All ten worlds and World 0, their rules, creatures, bosses, stations and progression, the three endings and the New Cycle are playable, with the mod's own sounds and adaptive music. Since 0.4.0 the Trials and their leaderboard, world events, talent trees, new gear, station automation, comfort options, cinematics, the light of each world and translations into Spanish, German and Brazilian Portuguese are in too. Models and textures are painted by code, in the vanilla style. See the [Roadmap](Roadmap) for what is missing.
+The mod is in beta (0.9.0). All ten worlds and World 0, their rules, creatures, bosses, stations and progression, the three endings and the New Cycle are playable, with the mod's own sounds and adaptive music. Since 0.4.0 the Trials and their leaderboard, world events, talent trees, new gear, station automation, comfort options, cinematics, the light of each world and translations into Spanish, German and Brazilian Portuguese are in too. Models and textures are painted by code, in the vanilla style. See the [Roadmap](Roadmap) for what is missing.
 
 ## Quick links
 
 - New player: [Getting started](Getting-Started), then [Core loop](Core-Loop).
 - Stuck on a world: open its page below.
 - Fighting a boss: [Bosses](Bosses), and every attack's tell in [Boss attacks](Boss-Attacks).
-- Growing stronger: [Equipment classes](Equipment-Classes), [Talents](Talents), [New gear](New-Gear).
+- Growing stronger: [Equipment classes](Equipment-Classes), [Talents](Talents), [New gear](New-Gear), and at the end the [world ores, the Nesting Cradle and the Matriarch Armour](World-Ores-and-the-Matriarch).
 - After the last boss: [Hidden Dolls](Hidden-Dolls), [World 0](World-0), [Endings and the New Cycle](Endings-and-New-Cycle), then the [Trials](Trials).
 - Running a server: [Commands](Commands), [Configuration](Configuration), [Multiplayer and groups](Multiplayer-and-Groups), [World events](World-Events).
 - Setting up the game: [Modpack](Modpack), [Compatibility](Compatibility), [Accessibility and comfort](Accessibility), [Translations](Translations), [Visuals](Visuals).
@@ -44,6 +44,7 @@ Before World 1 there is the Surface, your normal Minecraft world, guarded by the
 | Crafting stations | 13 |
 | Structures | 110 in the worlds (eleven per world), plus the Guardian's Sanctuary and three smaller places on the Surface |
 | Wonders | 10, one per world, each with a reliquary and a relic (see [Wonders](Wonders)) |
+| World ores | 10, one per world, each had its own way; nested in the Nesting Cradle into the Matriochkite of the Matriarch Armour (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)) |
 | Quests | 70, all optional |
 | Achievements | 100, one advancement tab per world, plus 4 in the Endings tab |
 | Journal pages | 50, five per world |

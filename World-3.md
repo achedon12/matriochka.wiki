@@ -100,6 +100,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 
 ## Items
 
+The world's ore is the Golden Ward, in the vault chests (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Dungeon Key | key | rare (10) | Opens a sealed door once. In code: Use on a Sealed Door: opens it and every sealed door block within 2 blocks. Consumed. |

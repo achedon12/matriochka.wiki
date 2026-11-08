@@ -92,6 +92,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 
 ## Items
 
+The world's ore is the Silent Stone, mined in silence (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Shadow Shard | resource | rare (10) | Base of World 5 gear. |

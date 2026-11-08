@@ -39,6 +39,10 @@ This page lists the structural blocks of the mod, the thirteen crafting stations
 | Sealed Door | World 3 dungeon door. Unbreakable; opens with a Dungeon Key (always) or a Lockpick Kit (50%). |
 | Painted Wood | Decoration. 8 Oak Planks and 1 Red Dye give 8. |
 | Lacquer Block | Decoration. 4 Painted Wood and 1 Honeycomb give 4. |
+| Nesting Cradle | Takes the ten world ores, one of each, and nests them into a Matriochkite Ingot in an eight-second ritual. Made at the Final Loom. See [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch#the-nesting-cradle). |
+| Block of Matriochkite | Nine Matriochkite Ingots; decoration with glowing gold, and a beacon base. |
+| Living Ember Vein, Silent Stone Vein, Hanging Vein, Fulgurite Crust | The ore blocks of Worlds 2, 5, 6 and 4. See [World ores](World-Ores-and-the-Matriarch#the-ten-world-ores). |
+| Time Sprout | A Time Seed planted in World 8; ripens in two minutes into a Chrono Shard. Not obtainable as an item. |
 | Trial Altar | Opens the Trials book once you have seen an ending. Made at the Matrix Workbench. See [Trials](Trials). |
 
 ## Stations

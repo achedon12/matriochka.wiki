@@ -85,6 +85,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 
 ## Items
 
+The world's ore is the Artisan's Thread; the Nesting Cradle, made at the Final Loom, nests the ten worlds' ores into the Matriochkite of the Matriarch Armour (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Artisan's Thread | thread | rare (10) | Base of the final gear. |

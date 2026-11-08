@@ -93,6 +93,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 
 ## Items
 
+The world's ore is the Heartstone, left by the Heart of the Terrain (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Terrain Fragment | resource | rare (10) | Base of World 9 gear. |

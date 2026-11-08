@@ -60,6 +60,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 
 ## Items
 
+The world's ore is the Fulgurite, where lightning fuses cloudstone or sand (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Ray Membrane | resource | common (1) | Glider cloth. |

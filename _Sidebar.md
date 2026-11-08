@@ -47,6 +47,7 @@
 - [Structures](Structures)
 - [New structures](New-Structures)
 - [Wonders](Wonders)
+- [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)
 - [Quests](Quests)
 - [Achievements](Achievements)
 - [Difficulty formulas](Difficulty-Formulas)

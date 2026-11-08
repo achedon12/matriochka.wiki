@@ -61,6 +61,8 @@ Creatures spawn naturally in the world (regular ones in groups of 1 to 3, swarms
 
 ## Items
 
+The world's ore is the Chrono Shard, ripened from a Time Seed found in the chests (see [World ores and the Matriarch Armour](World-Ores-and-the-Matriarch)).
+
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
 | Temporal Sand | dust | rare (10) | Base of World 8 gear. |

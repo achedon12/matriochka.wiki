@@ -97,6 +97,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Spore Crystal | world ore | epic (30) | World 1's ore: from Spore Blooms broken near water (about 1 in 7). See [World ores](World-Ores-and-the-Matriarch). |
 | Spores | resource | common (1) | Base of antidotes. |
 | Roots | resource | common (1) | Living wood. |
 | Sporite | gem | rare (10) | World 1 ore. |
@@ -114,6 +115,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Living Ember | world ore | epic (30) | World 2's ore: mined from a Living Ember Vein with Heat 70 or more, or it goes out into ash. See [World ores](World-Ores-and-the-Matriarch). |
 | Blazing Rock | resource | common (1) | Powerful fuel. |
 | Giant Ore | resource | rare (10) | A whole vein in one block. |
 | Ash Ingot | ingot | rare (10) | Base of World 2 gear. |
@@ -130,6 +132,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Golden Ward | world ore | epic (30) | World 3's ore: only in the world's vault chests. See [World ores](World-Ores-and-the-Matriarch). |
 | Dungeon Key | key | rare (10) | Opens a sealed door once. In code: Use on a Sealed Door: opens it and every sealed door block within 2 blocks. Consumed. |
 | Sealed Fragment | resource | rare (10) | Traps and gear. |
 | Labyrinth Map | tool | common (1) | Reveals nearby structures. In code: Right-click: names the nearest unvisited structure of the current world, its distance and direction (2 s cooldown). |
@@ -148,6 +151,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Fulgurite | world ore | epic (30) | World 4's ore: lightning fuses cloudstone or sand into a Fulgurite Crust; mine it. See [World ores](World-Ores-and-the-Matriarch). |
 | Ray Membrane | resource | common (1) | Glider cloth. |
 | Storm Essence | resource | rare (10) | Energy of the Lightning Forge. |
 | Celestial Crystal | gem | rare (10) | Gear and the Black Lantern (World 5). |
@@ -166,6 +170,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Silent Stone | world ore | epic (30) | World 5's ore: mined from a Silent Stone Vein with Noise 0, or it shatters. See [World ores](World-Ores-and-the-Matriarch). |
 | Shadow Shard | resource | rare (10) | Base of World 5 gear. |
 | Diamond Fragment | gem | epic (30) | 4 fragments make 1 diamond. In code: 4 fragments make 1 Diamond at the Dark Altar. |
 | Solar Lantern | lantern | epic (30) | 20 minutes of light. In code: Right-click: 20 minutes of Night Vision, a light (level 14) that moves with you and protection from the World 5 darkness pulses. 60 s cooldown, not consumed. |
@@ -182,6 +187,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Inverted Ore | world ore | epic (30) | World 6's ore: from a Hanging Vein under the rock; it falls upwards, catch it. See [World ores](World-Ores-and-the-Matriarch). |
 | Unstable Alloy | ingot | rare (10) | Base of World 6 gear. |
 | Inverted Crystal | gem | epic (30) | Inverter and the Abyssal Pearl (World 7). |
 | Gravity Boots | boots | epic (30) | Ignore gravity flips. In code: Feet slot. Your gravity never flips in a flipped column. |
@@ -196,6 +202,7 @@ There are ten Hidden Dolls, one in the vault chest of each world's secret struct
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Brine Crystal | world ore | epic (30) | World 7's ore: 1 in 25 from the world's creatures. See [World ores](World-Ores-and-the-Matriarch). |
 | Abyssal Salt | dust | rare (10) | Salt Snorkel Helmet and the Sapling of the Four Seasons (World 8). |
 | Nacre | gem | rare (10) | Nacre Snorkel Helmet. |
 | Abyssal Cobalt | ingot | rare (10) | Cobalt Snorkel Helmet and the Diving suit. |
@@ -216,6 +223,7 @@ The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Time Seed / Chrono Shard | world ore | rare (10) / epic (30) | World 8's ore: the seed lies in the world's chests; planted in World 8 it ripens in two minutes into the shard. See [World ores](World-Ores-and-the-Matriarch). |
 | Temporal Sand | dust | rare (10) | Base of World 8 gear. |
 | Season Fragment | gem | epic (30) | The Seismic Stake (World 9). |
 | Hourglass | hourglass | epic (30) | Slows the world cycle. In code: Right-click: pauses the World 8 fast clock for 90 s. 5 min cooldown. |
@@ -231,6 +239,7 @@ The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
+| Heartstone | world ore | epic (30) | World 9's ore: two or three from the Heart of the Terrain. See [World ores](World-Ores-and-the-Matriarch). |
 | Terrain Fragment | resource | rare (10) | Base of World 9 gear. |
 | Terrain Heart | resource | legendary (100) | The Traveller's Matryoshka (World 10). |
 | Anchor | anchor | rare (10) | Calms the ground (radius 4). In code: Right-click: for 10 minutes the ground zone under you and any zone within 4 blocks of you stay still. Consumed. |
@@ -247,7 +256,13 @@ The Diving suit has no helmet any more: the snorkel helmet takes the head slot.
 
 | Item | Kind | Rarity (souls) | Effect |
 | --- | --- | --- | --- |
-| Artisan's Thread | thread | rare (10) | Base of the final gear. |
+| Artisan's Thread | thread | rare (10) | World 10's ore, mined from Thread Spools. Base of the final gear. |
+| Matriochkite Ingot | ingot | legendary (100) | Born of the ten world ores in the Nesting Cradle. The metal of the Matriarch Armour. See [World ores](World-Ores-and-the-Matriarch). |
+| Matriochkite Nugget | ingot | epic (30) | A ninth of an ingot, at the crafting table. |
+| Matriarch Helmet | armor | legendary (100) | 6 armor, 4.5 toughness, +6 max health. 2 ingots over the Artisan Helmet. |
+| Matriarch Chestplate | armor | legendary (100) | 12 armor, 4.5 toughness, +12 max health. 3 ingots over the Artisan Chestplate. |
+| Matriarch Leggings | armor | legendary (100) | 9 armor, 4.5 toughness, +9 max health. 2 ingots over the Artisan Leggings. |
+| Matriarch Boots | armor | legendary (100) | 5 armor, 4.5 toughness, +6 max health. 1 ingot over the Artisan Boots. Whole set: the Nested Shell. |
 | Artisan's Shard | gem | legendary (100) | Upgrades the final gear. |
 | Artisan's Blade | weapon | legendary (100) | Sword-type weapon, about 40 attack damage. Gets a random class when crafted. |
 | Artisan Helmet | armor | legendary (100) | 5 armor, 4 toughness, +4 max health |
