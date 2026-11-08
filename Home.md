@@ -51,7 +51,7 @@ Before World 1 there is the Surface, your normal Minecraft world, guarded by the
 | Trials | 11: one per world and the Gauntlet of the eleven bosses, with a server leaderboard |
 | Talents | 72, three branches of four for each of the six classes |
 | World events | Invasions, 10 surges and 10 travelling merchants |
-| Languages | English, French, Spanish, German and Brazilian Portuguese |
+| Languages | English, French, Spanish, German, Brazilian Portuguese, Italian, Russian, Polish and Simplified Chinese |
 
 ## Links
 
