@@ -2,6 +2,7 @@
 
 Every screen effect of Matriochka can be softened or turned off. Open the game's settings, **Options > Matriochka...** (from the title screen or the pause menu), or, with Mod Menu, use Matriochka's configure button: both open the same screen. The options are saved at once, per player, in `config/matriochka-client.json`; hover a line to read what it does.
 
+[[images/comfort/options_menu.webp|alt=The game's Options screen with its Matriochka... button]]
 [[images/comfort/options.jpg|alt=The comfort options screen]]
 
 ## Screen
